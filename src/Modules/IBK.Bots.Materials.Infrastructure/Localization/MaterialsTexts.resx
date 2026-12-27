@@ -1,0 +1,1741 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence><xsd:element name="value" type="xsd:string" minOccurs="0" /></xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence><xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" /></xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+      <data name="materials.menu" xml:space="preserve">
+    <value>📦 Матеріали</value>
+  </data>
+  <data name="materials.action.title" xml:space="preserve">
+    <value>📦 Матеріали</value>
+  </data>
+  <data name="materials.action" xml:space="preserve">
+    <value>Що робимо на «{0}»?</value>
+  </data>
+  <data name="materials.action.next" xml:space="preserve">
+    <value>➕ — попросити матеріали, 📄 — надіслати накладну, 📋 — що з поданими.</value>
+  </data>
+  <data name="materials.action.hint" xml:space="preserve">
+    <value>Кнопки внизу 👇</value>
+  </data>
+  <data name="materials.action.new" xml:space="preserve">
+    <value>➕ Нова заявка</value>
+  </data>
+  <data name="materials.action.statuses" xml:space="preserve">
+    <value>📋 Стан заявок</value>
+  </data>
+  <data name="materials.items.title" xml:space="preserve">
+    <value>🧾 Позиції</value>
+  </data>
+  <data name="materials.items" xml:space="preserve">
+    <value>Напишіть, що потрібно, одним повідомленням:
+• за номером з відомості: 12 50. 15 200
+• або словами: скотч армований 10 шт
+Позиції розділяйте крапкою з пробілом; дробові кількості — через кому (6 1,5).</value>
+  </data>
+  <data name="materials.items.next" xml:space="preserve">
+    <value>Далі покажу картку з назвами й залишками — там можна виправити.</value>
+  </data>
+  <data name="materials.items.hint" xml:space="preserve">
+    <value>Напишіть хоча б одну позицію — «номер кількість» або словами.</value>
+  </data>
+  <data name="materials.items.sheet" xml:space="preserve">
+    <value>📖 З відомості ({0})</value>
+  </data>
+  <data name="materials.items.sheet.none" xml:space="preserve">
+    <value>Відомість для цього обʼєкта ще не завантажена — пишіть словами, це нормально.</value>
+  </data>
+  <data name="materials.items.too_many" xml:space="preserve">
+    <value>Забагато позицій — максимум {0} за одну заявку. Подайте двома.</value>
+  </data>
+  <data name="materials.items.pick" xml:space="preserve">
+    <value>Позиція {0} з {1}. Напишіть номер і кількість, наприклад «{2} 10».</value>
+  </data>
+  <data name="materials.card.where" xml:space="preserve">
+    <value>→ заявка на обʼєкт «{0}»</value>
+  </data>
+  <data name="materials.card.position" xml:space="preserve">
+    <value>{0}) {1} — {2} {3}</value>
+  </data>
+  <data name="materials.card.unknown" xml:space="preserve">
+    <value>{0}) ❓ №{1} — немає у відомості</value>
+  </data>
+  <data name="materials.card.off_sheet" xml:space="preserve">
+    <value>🔴 поза відомістю</value>
+  </data>
+  <data name="materials.card.over_plan" xml:space="preserve">
+    <value>⚠️ більше за залишок ({0})</value>
+  </data>
+  <data name="materials.card.left" xml:space="preserve">
+    <value>залишок {0}</value>
+  </data>
+  <data name="materials.card.no_unit" xml:space="preserve">
+    <value>❓ не вказано одиницю</value>
+  </data>
+  <data name="materials.card.duplicate" xml:space="preserve">
+    <value>⚠️ номер повторюється</value>
+  </data>
+  <data name="materials.card.bad_qty" xml:space="preserve">
+    <value>❓ кількість незрозуміла</value>
+  </data>
+  <data name="materials.items.unknown" xml:space="preserve">
+    <value>❓ немає у відомості: {0}. Перепишіть ці позиції словами або приберіть їх.</value>
+  </data>
+  <data name="materials.items.bad_qty" xml:space="preserve">
+    <value>❓ незрозуміла кількість: {0}. Напишіть «номер кількість» — наприклад «12 50», або словами: «цемент 10 мішків».</value>
+  </data>
+  <data name="materials.items.bad_unit" xml:space="preserve">
+    <value>❓ не та одиниця: {0}. Пишіть у тих одиницях, що у відомості, або просто «номер кількість».</value>
+  </data>
+  <data name="materials.items.bad_unit.line" xml:space="preserve">
+    <value>№{0} у відомості — {1}</value>
+  </data>
+  <data name="materials.result.created" xml:space="preserve">
+    <value>Заявку {0} передано кошториснику</value>
+  </data>
+  <data name="materials.result.next" xml:space="preserve">
+    <value>Скасувати можна, поки заявку не замовили, — у 📋 Стан заявок.</value>
+  </data>
+  <data name="materials.result.lines" xml:space="preserve">
+    <value>Позицій: {0}</value>
+  </data>
+  <data name="materials.statuses.title" xml:space="preserve">
+    <value>📋 Стан заявок</value>
+  </data>
+  <data name="materials.statuses.what" xml:space="preserve">
+    <value>Заявки на «{0}»:</value>
+  </data>
+  <data name="materials.statuses.next" xml:space="preserve">
+    <value>❌ — скасувати заявку, поки її не замовили.</value>
+  </data>
+  <data name="materials.statuses.empty" xml:space="preserve">
+    <value>Заявок на цей обʼєкт ще не було.</value>
+  </data>
+  <data name="materials.statuses.line" xml:space="preserve">
+    <value>{0} · {1} · {2}</value>
+  </data>
+  <data name="materials.statuses.item" xml:space="preserve">
+    <value>   {0} — {1} {2} · {3}</value>
+  </data>
+  <data name="materials.statuses.cancel" xml:space="preserve">
+    <value>❌ Скасувати {0}</value>
+  </data>
+  <data name="materials.statuses.hint" xml:space="preserve">
+    <value>Кнопки внизу 👇</value>
+  </data>
+  <data name="materials.statuses.expected" xml:space="preserve">
+    <value>очікується {0}</value>
+  </data>
+  <data name="materials.statuses.comment" xml:space="preserve">
+    <value>причина: {0}</value>
+  </data>
+  <data name="materials.status.new" xml:space="preserve">
+    <value>🕐 чекає погодження</value>
+  </data>
+  <data name="materials.status.approved" xml:space="preserve">
+    <value>✅ погоджено</value>
+  </data>
+  <data name="materials.status.ordered" xml:space="preserve">
+    <value>🚚 замовлено</value>
+  </data>
+  <data name="materials.status.partial" xml:space="preserve">
+    <value>📦 частково</value>
+  </data>
+  <data name="materials.status.done" xml:space="preserve">
+    <value>✔️ виконано</value>
+  </data>
+  <data name="materials.status.rejected" xml:space="preserve">
+    <value>❌ відхилено</value>
+  </data>
+  <data name="materials.status.cancelled" xml:space="preserve">
+    <value>↩️ скасовано</value>
+  </data>
+  <data name="materials.toast.cancelled" xml:space="preserve">
+    <value>Заявку скасовано</value>
+  </data>
+  <data name="materials.toast.nothing" xml:space="preserve">
+    <value>Скасовувати вже нічого — з позиціями почали працювати.</value>
+  </data>
+  <data name="materials.toast.expired" xml:space="preserve">
+    <value>Цю заявку вже опрацьовано.</value>
+  </data>
+  <data name="materials.approval.what" xml:space="preserve">
+    <value>Заявка {0} з обʼєкта «{1}»</value>
+  </data>
+  <data name="materials.approval.next" xml:space="preserve">
+    <value>📅 Дата доставки — одна на всю заявку або по позиціях; ❌ — відхилити з причиною.</value>
+  </data>
+  <data name="materials.approval.line" xml:space="preserve">
+    <value>{0}) {1} — {2} {3}{4}</value>
+  </data>
+  <data name="materials.approval.from" xml:space="preserve">
+    <value>Подав: {0}, {1}</value>
+  </data>
+  <data name="materials.approval.decided" xml:space="preserve">
+    <value>Рішення: {0}</value>
+  </data>
+  <data name="materials.import.done" xml:space="preserve">
+    <value>Відомість обʼєкта «{0}» оновлено: версія {1}, позицій {2}.</value>
+  </data>
+  <data name="materials.import.first" xml:space="preserve">
+    <value>Перша відомість для цього обʼєкта — порівнювати нема з чим.</value>
+  </data>
+  <data name="materials.import.same" xml:space="preserve">
+    <value>Позиції ті самі, що й у попередній версії, — нічого не змінилося.</value>
+  </data>
+  <data name="materials.import.added" xml:space="preserve">
+    <value>Додано: {0}</value>
+  </data>
+  <data name="materials.import.changed" xml:space="preserve">
+    <value>Змінено: {0}</value>
+  </data>
+  <data name="materials.import.vanished" xml:space="preserve">
+    <value>Зникло: {0}</value>
+  </data>
+  <data name="materials.import.skipped" xml:space="preserve">
+    <value>Пропущено рядків: {0}, дублів номерів: {1}.</value>
+  </data>
+  <data name="materials.import.failed" xml:space="preserve">
+    <value>Не вдалося прочитати файл: {0}</value>
+  </data>
+  <data name="materials.import.not_xlsx" xml:space="preserve">
+    <value>це не файл .xlsx, або він пошкоджений. Збережіть відомість в Excel як «Книга Excel (.xlsx)» і надішліть ще раз.</value>
+  </data>
+  <data name="materials.import.no_header" xml:space="preserve">
+    <value>не знайшов рядка із заголовками «Найменування» і «К-сть». Це точно відомість ресурсів?</value>
+  </data>
+  <data name="materials.import.no_positions" xml:space="preserve">
+    <value>під заголовком немає жодного рядка з кількістю більше нуля.</value>
+  </data>
+  <data name="materials.import.what" xml:space="preserve">
+    <value>Надішліть .xlsx з відомістю ресурсів обʼєкта «{0}».</value>
+  </data>
+  <data name="materials.import.next" xml:space="preserve">
+    <value>Потрібні лише колонки «Найменування» і «К-сть» — решту знайду сам.</value>
+  </data>
+  <data name="materials.import.hint" xml:space="preserve">
+    <value>Очікую файл .xlsx 👇</value>
+  </data>
+  <data name="materials.import.title" xml:space="preserve">
+    <value>📖 Відомість</value>
+  </data>
+  <data name="materials.ordered.date.skip" xml:space="preserve">
+    <value>Без дати</value>
+  </data>
+  <data name="materials.ordered.date.in7" xml:space="preserve">
+    <value>+7 днів ({0})</value>
+  </data>
+  <data name="materials.ordered.date.in3" xml:space="preserve">
+    <value>+3 дні ({0})</value>
+  </data>
+  <data name="materials.ordered.date.error" xml:space="preserve">
+    <value>Не розумію дату. Напишіть дд.мм — наприклад {0}.</value>
+  </data>
+  <data name="materials.ordered.date.past" xml:space="preserve">
+    <value>Ця дата вже минула. Коли чекати — сьогодні чи пізніше? Наприклад {0}.</value>
+  </data>
+  <data name="materials.op.import_sheet" xml:space="preserve">
+    <value>📖 Завантажити відомість</value>
+  </data>
+  <data name="materials.event.created" xml:space="preserve">
+    <value>Заявку створено.</value>
+  </data>
+  <data name="materials.monitoring.created" xml:space="preserve">
+    <value>Нова заявка</value>
+  </data>
+  <data name="materials.event.approved" xml:space="preserve">
+    <value>Заявку погоджено.</value>
+  </data>
+  <data name="materials.monitoring.approved" xml:space="preserve">
+    <value>Заявку погоджено кошторисником</value>
+  </data>
+  <data name="materials.event.rejected" xml:space="preserve">
+    <value>Заявку відхилено.</value>
+  </data>
+  <data name="materials.monitoring.rejected" xml:space="preserve">
+    <value>Заявку відхилено кошторисником</value>
+  </data>
+  <data name="materials.event.cancelled" xml:space="preserve">
+    <value>Заявку скасовано.</value>
+  </data>
+  <data name="materials.monitoring.cancelled" xml:space="preserve">
+    <value>Заявку скасовано прорабом</value>
+  </data>
+  <data name="materials.event.sheet_imported" xml:space="preserve">
+    <value>Відомість оновлено.</value>
+  </data>
+  <data name="materials.monitoring.sheet_imported" xml:space="preserve">
+    <value>Відомість ресурсів оновлено</value>
+  </data>
+  <data name="materials.action.invoice" xml:space="preserve">
+    <value>📄 Накладна</value>
+  </data>
+  <data name="materials.ack.invoice" xml:space="preserve">
+    <value>📥 Прийняв накладну. Розпізнаю і передам кошториснику.</value>
+  </data>
+  <data name="materials.invoice.request.title" xml:space="preserve">
+    <value>Заявка</value>
+  </data>
+  <data name="materials.invoice.request" xml:space="preserve">
+    <value>До якої заявки ця накладна? Об'єкт: {0}.</value>
+  </data>
+  <data name="materials.invoice.request.next" xml:space="preserve">
+    <value>Далі надішлете фото документа.</value>
+  </data>
+  <data name="materials.invoice.request.hint" xml:space="preserve">
+    <value>Оберіть заявку кнопкою нижче.</value>
+  </data>
+  <data name="materials.invoice.request.one" xml:space="preserve">
+    <value>{0} · {1}</value>
+  </data>
+  <data name="materials.invoice.request.none" xml:space="preserve">
+    <value>📦 Без заявки</value>
+  </data>
+  <data name="materials.invoice.request.words" xml:space="preserve">
+    <value>✍️ Без документа</value>
+  </data>
+  <data name="materials.invoice.photo.title" xml:space="preserve">
+    <value>Фото</value>
+  </data>
+  <data name="materials.invoice.photo" xml:space="preserve">
+    <value>Надішліть фото накладної — одне або кілька, по одному чи альбомом. Кілька накладних до цієї заявки — теж сюди.</value>
+  </data>
+  <data name="materials.invoice.photo.next" xml:space="preserve">
+    <value>Коли все — ✅ Надіслати: розпізнаю і передам кошториснику на перевірку.</value>
+  </data>
+  <data name="materials.invoice.photo.hint" xml:space="preserve">
+    <value>Потрібне фото документа.</value>
+  </data>
+  <data name="materials.invoice.photo.storage" xml:space="preserve">
+    <value>Зараз не можу прийняти фото — немає місця на диску. Повідомте кошторисника.</value>
+  </data>
+  <data name="materials.invoice.photo.duplicate" xml:space="preserve">
+    <value>Це фото вже надсилали — документ {0}.</value>
+  </data>
+  <data name="materials.invoice.item.title" xml:space="preserve">
+    <value>Що привезли</value>
+  </data>
+  <data name="materials.invoice.item" xml:space="preserve">
+    <value>Що привезли? Оберіть позицію із заявок цього об'єкта.</value>
+  </data>
+  <data name="materials.invoice.item.empty" xml:space="preserve">
+    <value>На цьому об'єкті зараз нічого не очікується. Надішліть накладну фото або зверніться до кошторисника.</value>
+  </data>
+  <data name="materials.invoice.item.next" xml:space="preserve">
+    <value>Далі скажете кількість.</value>
+  </data>
+  <data name="materials.invoice.item.hint" xml:space="preserve">
+    <value>Оберіть позицію кнопкою нижче.</value>
+  </data>
+  <data name="materials.invoice.item.one" xml:space="preserve">
+    <value>{0} — {1} {2}</value>
+  </data>
+  <data name="materials.invoice.qty.title" xml:space="preserve">
+    <value>Кількість</value>
+  </data>
+  <data name="materials.invoice.qty" xml:space="preserve">
+    <value>Скільки привезли? {0}, очікується {1} {2}.</value>
+  </data>
+  <data name="materials.invoice.qty.next" xml:space="preserve">
+    <value>Далі покажу картку для підтвердження.</value>
+  </data>
+  <data name="materials.invoice.qty.hint" xml:space="preserve">
+    <value>Напишіть число — наприклад 12 або 12,5.</value>
+  </data>
+  <data name="materials.invoice.card.request" xml:space="preserve">
+    <value>До заявки: {0}</value>
+  </data>
+  <data name="materials.invoice.card.unrequested" xml:space="preserve">
+    <value>Без заявки — кошторисник вирішить, куди її віднести</value>
+  </data>
+  <data name="materials.invoice.card.pages" xml:space="preserve">
+    <value>Сторінок: {0}</value>
+  </data>
+  <data name="materials.invoice.card.words" xml:space="preserve">
+    <value>{0} — {1} {2} (без документа)</value>
+  </data>
+  <data name="materials.invoice.accepted" xml:space="preserve">
+    <value>📥 Накладну прийнято: {0}.</value>
+  </data>
+  <data name="materials.invoice.accepted.next" xml:space="preserve">
+    <value>Розпізнаю і передам кошториснику на перевірку; про результат повідомлю.</value>
+  </data>
+  <data name="materials.delivery.doc" xml:space="preserve">
+    <value>📄 Накладна {0} від {1}</value>
+  </data>
+  <data name="materials.delivery.nodoc" xml:space="preserve">
+    <value>📄 Документ {0}</value>
+  </data>
+  <data name="materials.delivery.sent" xml:space="preserve">
+    <value>📥 {0}: розпізнано, у кошторисника на перевірці.</value>
+  </data>
+  <data name="materials.delivery.sent.next" xml:space="preserve">
+    <value>Кошторисник перевірить і проведе; результат прийде повідомленням.</value>
+  </data>
+  <data name="materials.delivery.unreadable" xml:space="preserve">
+    <value>😕 Не вдалося прочитати документ.</value>
+  </data>
+  <data name="materials.delivery.unreadable.next" xml:space="preserve">
+    <value>Сфотографуйте ще раз при кращому світлі або надішліть «✍️ Без документа».</value>
+  </data>
+  <data name="materials.delivery.posted" xml:space="preserve">
+    <value>✔️ Накладну {0} проведено.</value>
+  </data>
+  <data name="materials.delivery.posted.next" xml:space="preserve">
+    <value>Матеріал зараховано на об'єкт.</value>
+  </data>
+  <data name="materials.delivery.posted.request" xml:space="preserve">
+    <value>{0}: {1}</value>
+  </data>
+  <data name="materials.delivery.posted.line" xml:space="preserve">
+    <value>{0} — поставлено {1} із {2} {3}</value>
+  </data>
+  <data name="materials.delivery.total" xml:space="preserve">
+    <value>Сума документа: {0}</value>
+  </data>
+  <data name="materials.delivery.total_mismatch" xml:space="preserve">
+    <value>⚠️ Сума документа {0}, а рядки дають {1}</value>
+  </data>
+  <data name="materials.delivery.line" xml:space="preserve">
+    <value>{0} · {1} · {2}</value>
+  </data>
+  <data name="materials.delivery.at.recognizing" xml:space="preserve">
+    <value>розпізнаю</value>
+  </data>
+  <data name="materials.delivery.at.awaiting_office" xml:space="preserve">
+    <value>у кошторисника</value>
+  </data>
+  <data name="materials.delivery.at.posted" xml:space="preserve">
+    <value>проведено</value>
+  </data>
+  <data name="materials.delivery.at.rejected" xml:space="preserve">
+    <value>відхилено</value>
+  </data>
+  <data name="materials.delivery.at.unreadable" xml:space="preserve">
+    <value>не прочитано</value>
+  </data>
+  <data name="materials.line.ok" xml:space="preserve">
+    <value>✔ {0} — {1}</value>
+  </data>
+  <data name="materials.line.shortage" xml:space="preserve">
+    <value>⚠️ {0} — {1} (недовіз {2})</value>
+  </data>
+  <data name="materials.line.surplus" xml:space="preserve">
+    <value>⚠️ {0} — {1} (більше на {2})</value>
+  </data>
+  <data name="materials.line.substitution" xml:space="preserve">
+    <value>🔄 {0} — {1} (замість «{2}»)</value>
+  </data>
+  <data name="materials.line.question" xml:space="preserve">
+    <value>❓ {0} — {1}</value>
+  </data>
+  <data name="materials.line.more" xml:space="preserve">
+    <value>… і ще {0} рядків</value>
+  </data>
+  <data name="materials.match.exact" xml:space="preserve">
+    <value>збіг із заявкою</value>
+  </data>
+  <data name="materials.match.dictionary" xml:space="preserve">
+    <value>вже знайоме написання</value>
+  </data>
+  <data name="materials.match.substitution" xml:space="preserve">
+    <value>аналог «{0}», підтверджений раніше</value>
+  </data>
+  <data name="materials.match.similar" xml:space="preserve">
+    <value>схоже на заявку ({0}%)</value>
+  </data>
+  <data name="materials.match.unknown" xml:space="preserve">
+    <value>у заявці такого нема</value>
+  </data>
+  <data name="materials.match.unordered" xml:space="preserve">
+    <value>схоже на «{0}», але цього не замовляли</value>
+  </data>
+  <data name="materials.match.words" xml:space="preserve">
+    <value>зі слів прораба</value>
+  </data>
+  <data name="materials.question.choose" xml:space="preserve">
+    <value>Що це за позиція: «{0}»?</value>
+  </data>
+  <data name="materials.question.unordered" xml:space="preserve">
+    <value>«{0}» — це заміна для «{1}»?</value>
+  </data>
+  <data name="materials.review.from" xml:space="preserve">
+    <value>Від {0}, {1}</value>
+  </data>
+  <data name="materials.review.what" xml:space="preserve">
+    <value>Накладна {0} · {1}</value>
+  </data>
+  <data name="materials.review.what_words" xml:space="preserve">
+    <value>Без документа: {0} · {1}</value>
+  </data>
+  <data name="materials.review.what_unrequested" xml:space="preserve">
+    <value>Незамовлена поставка {0} · {1}</value>
+  </data>
+  <data name="materials.review.next" xml:space="preserve">
+    <value>Проведіть, виправте рядки (✏️) або відхиліть із причиною.</value>
+  </data>
+  <data name="materials.review.open_questions" xml:space="preserve">
+    <value>Є рядки з ❓ ({0}) — провести без відповіді на них не можна. ✏️ Виправити: віднесіть кожен до рядка заявки або «Не враховувати»; або відхиліть накладну з причиною.</value>
+  </data>
+  <data name="materials.review.no_price" xml:space="preserve">
+    <value>Без ціни не проводжу (налаштування office.allow_post_without_price вимкнене). Впишіть ціну через ✏️ Виправити або відхиліть.</value>
+  </data>
+  <data name="materials.review.decided" xml:space="preserve">
+    <value>Рішення: {0}</value>
+  </data>
+  <data name="materials.notify.posted" xml:space="preserve">
+    <value>✔️ Накладну {0} проведено. {1}</value>
+  </data>
+  <data name="materials.event.delivery_read" xml:space="preserve">
+    <value>Накладну розпізнано.</value>
+  </data>
+  <data name="materials.monitoring.delivery_read" xml:space="preserve">
+    <value>Накладну розпізнано і зіставлено із заявкою</value>
+  </data>
+  <data name="materials.event.delivery_unreadable" xml:space="preserve">
+    <value>Не вдалося прочитати накладну.</value>
+  </data>
+  <data name="materials.monitoring.delivery_unreadable" xml:space="preserve">
+    <value>Накладну не вдалося прочитати — прораба попросили пересфотографувати</value>
+  </data>
+  <data name="materials.event.delivery_refused" xml:space="preserve">
+    <value>Накладну відхилено.</value>
+  </data>
+  <data name="materials.monitoring.delivery_refused" xml:space="preserve">
+    <value>Накладну відхилено</value>
+  </data>
+  <data name="materials.event.delivery_posted" xml:space="preserve">
+    <value>Накладну проведено.</value>
+  </data>
+  <data name="materials.monitoring.delivery_posted" xml:space="preserve">
+    <value>Накладну проведено, поставку зараховано</value>
+  </data>
+  <data name="materials.app.requests.title" xml:space="preserve">
+    <value>📋 Заявки</value>
+  </data>
+  <data name="materials.app.requests.lead" xml:space="preserve">
+    <value>Об'єктів: {0} · рядків: {1}. Натисніть на заголовок, щоб відсортувати.</value>
+  </data>
+  <data name="materials.app.requests.empty" xml:space="preserve">
+    <value>Відкритих заявок нема.</value>
+  </data>
+  <data name="materials.app.column.object" xml:space="preserve">
+    <value>Об'єкт</value>
+  </data>
+  <data name="materials.app.column.request" xml:space="preserve">
+    <value>Заявка</value>
+  </data>
+  <data name="materials.app.column.name" xml:space="preserve">
+    <value>Найменування</value>
+  </data>
+  <data name="materials.app.column.ordered" xml:space="preserve">
+    <value>Замовлено</value>
+  </data>
+  <data name="materials.app.column.delivered" xml:space="preserve">
+    <value>Прийшло</value>
+  </data>
+  <data name="materials.app.column.left" xml:space="preserve">
+    <value>Лишилось</value>
+  </data>
+  <data name="materials.app.column.status" xml:space="preserve">
+    <value>Стан</value>
+  </data>
+  <data name="materials.op.manual_delivery" xml:space="preserve">
+    <value>🚚 Поставка вручну</value>
+  </data>
+  <data name="materials.manual.item.title" xml:space="preserve">
+    <value>Поставка вручну</value>
+  </data>
+  <data name="materials.manual.item" xml:space="preserve">
+    <value>Що привезли? Оберіть позицію заявки.</value>
+  </data>
+  <data name="materials.manual.item.empty" xml:space="preserve">
+    <value>На цьому об'єкті немає відкритих позицій — нема що проводити.</value>
+  </data>
+  <data name="materials.manual.item.next" xml:space="preserve">
+    <value>Натисніть позицію.</value>
+  </data>
+  <data name="materials.manual.item.hint" xml:space="preserve">
+    <value>Оберіть позицію кнопкою.</value>
+  </data>
+  <data name="materials.manual.qty.title" xml:space="preserve">
+    <value>Кількість</value>
+  </data>
+  <data name="materials.manual.qty" xml:space="preserve">
+    <value>{0}: залишок за заявкою {1} {2}. Скільки привезли?</value>
+  </data>
+  <data name="materials.manual.qty.next" xml:space="preserve">
+    <value>Введіть число.</value>
+  </data>
+  <data name="materials.manual.qty.hint" xml:space="preserve">
+    <value>Кількість — число, більше за нуль.</value>
+  </data>
+  <data name="materials.manual.price.title" xml:space="preserve">
+    <value>Ціна</value>
+  </data>
+  <data name="materials.manual.price" xml:space="preserve">
+    <value>Ціна за {0}, грн.</value>
+  </data>
+  <data name="materials.manual.price.next" xml:space="preserve">
+    <value>Введіть суму або пропустіть.</value>
+  </data>
+  <data name="materials.manual.price.next_required" xml:space="preserve">
+    <value>Введіть ціну — без неї цю поставку не провести.</value>
+  </data>
+  <data name="materials.manual.price.skip" xml:space="preserve">
+    <value>⏭ Без ціни</value>
+  </data>
+  <data name="materials.manual.price.required" xml:space="preserve">
+    <value>Для цієї поставки ціна обов'язкова.</value>
+  </data>
+  <data name="materials.manual.price.hint" xml:space="preserve">
+    <value>Ціна — число, наприклад 125.50.</value>
+  </data>
+  <data name="materials.manual.doc.title" xml:space="preserve">
+    <value>Документ</value>
+  </data>
+  <data name="materials.manual.doc" xml:space="preserve">
+    <value>Хто привіз і за яким документом? Наприклад: Будпостач, РН-4512</value>
+  </data>
+  <data name="materials.manual.doc.next" xml:space="preserve">
+    <value>Введіть текст або пропустіть.</value>
+  </data>
+  <data name="materials.manual.doc.long" xml:space="preserve">
+    <value>Задовго: постачальник до {0} знаків, номер документа до {1}. Напишіть коротше — «Будпостач, РН-4512».</value>
+  </data>
+  <data name="materials.manual.doc.skip" xml:space="preserve">
+    <value>⏭ Без документа</value>
+  </data>
+  <data name="materials.manual.done" xml:space="preserve">
+    <value>Поставку {0} проведено: {1}.</value>
+  </data>
+  <data name="materials.manual.done.next" xml:space="preserve">
+    <value>Залишок за заявкою оновлено.</value>
+  </data>
+  <data name="materials.match.office" xml:space="preserve">
+    <value>проведено кошторисником вручну</value>
+  </data>
+  <data name="materials.import.too_long" xml:space="preserve">
+    <value>У файлі більше ніж {0} рядків — це не відомість ресурсів або не той файл. Надішліть відомість одного об'єкта.</value>
+  </data>
+  <data name="materials.decision.title" xml:space="preserve">
+    <value>Дата доставки</value>
+  </data>
+  <data name="materials.decision.what" xml:space="preserve">
+    <value>Коли чекати заявку {0}?</value>
+  </data>
+  <data name="materials.decision.next" xml:space="preserve">
+    <value>Одна дата — на всю заявку; 📋 По позиціях — своя дата для кожної позиції. Можна написати дд.мм.</value>
+  </data>
+  <data name="materials.decision.per_line" xml:space="preserve">
+    <value>📋 По позиціях</value>
+  </data>
+  <data name="materials.decision.line" xml:space="preserve">
+    <value>{0} — коли чекати?</value>
+  </data>
+  <data name="materials.decision.line.next" xml:space="preserve">
+    <value>Позиція {0} з {1}. Дата кнопкою або дд.мм; ❌ Не замовляти — з причиною.</value>
+  </data>
+  <data name="materials.decision.not_ordered" xml:space="preserve">
+    <value>❌ Не замовляти</value>
+  </data>
+  <data name="materials.decision.reason" xml:space="preserve">
+    <value>Чому не замовляємо «{0}»? Напишіть коротко — прораб це прочитає.</value>
+  </data>
+  <data name="materials.decision.reason.next" xml:space="preserve">
+    <value>Далі — наступна позиція.</value>
+  </data>
+  <data name="materials.decision.reason.hint" xml:space="preserve">
+    <value>Напишіть причину — хоча б кілька слів.</value>
+  </data>
+  <data name="materials.decision.summary" xml:space="preserve">
+    <value>Перевірте рішення по заявці {0}:</value>
+  </data>
+  <data name="materials.decision.summary.next" xml:space="preserve">
+    <value>✅ Підтвердити — записати й повідомити прораба; 🔁 Спочатку — пройти позиції ще раз.</value>
+  </data>
+  <data name="materials.decision.summary.hint" xml:space="preserve">
+    <value>Натисніть ✅ Підтвердити або 🔁 Спочатку.</value>
+  </data>
+  <data name="materials.decision.confirm" xml:space="preserve">
+    <value>✅ Підтвердити</value>
+  </data>
+  <data name="materials.decision.restart" xml:space="preserve">
+    <value>🔁 Спочатку</value>
+  </data>
+  <data name="materials.decision.choice.day" xml:space="preserve">
+    <value>{0} — 📅 {1}</value>
+  </data>
+  <data name="materials.decision.choice.skip" xml:space="preserve">
+    <value>{0} — без дати</value>
+  </data>
+  <data name="materials.decision.choice.no" xml:space="preserve">
+    <value>{0} — ❌ не замовляти: {1}</value>
+  </data>
+  <data name="materials.decision.done" xml:space="preserve">
+    <value>📅 Заявку {0} погоджено.</value>
+  </data>
+  <data name="materials.decision.done.rejected" xml:space="preserve">
+    <value>❌ Заявку {0} не замовлено — жодної позиції.</value>
+  </data>
+  <data name="materials.decision.done.next" xml:space="preserve">
+    <value>Прораб отримав повідомлення.</value>
+  </data>
+  <data name="materials.decision.gone" xml:space="preserve">
+    <value>Цю заявку вже вирішено або скасовано.</value>
+  </data>
+  <data name="materials.approval.date_btn" xml:space="preserve">
+    <value>📅 Дата доставки</value>
+  </data>
+  <data name="materials.approval.settled.approved" xml:space="preserve">
+    <value>📅 Погодив {0}, {1}</value>
+  </data>
+  <data name="materials.approval.settled.corrected" xml:space="preserve">
+    <value>📅 Погодив частково {0}, {1}</value>
+  </data>
+  <data name="materials.approval.line.day" xml:space="preserve">
+    <value>📅 {0}</value>
+  </data>
+  <data name="materials.approval.line.skip" xml:space="preserve">
+    <value>📅 без дати</value>
+  </data>
+  <data name="materials.approval.line.no" xml:space="preserve">
+    <value>❌ {0}</value>
+  </data>
+  <data name="materials.decided.day" xml:space="preserve">
+    <value>{0} — очікується {1}</value>
+  </data>
+  <data name="materials.decided.skip" xml:space="preserve">
+    <value>{0} — дату повідомлять</value>
+  </data>
+  <data name="materials.decided.no" xml:space="preserve">
+    <value>❌ {0} — не замовлено: {1}</value>
+  </data>
+  <data name="materials.notify.decided" xml:space="preserve">
+    <value>🚚 Заявку {0} погоджено.</value>
+  </data>
+  <data name="materials.notify.decided.none" xml:space="preserve">
+    <value>❌ Заявку {0} не замовлено.</value>
+  </data>
+  <data name="materials.notify.decided.next" xml:space="preserve">
+    <value>Коли привезуть — надішліть фото накладної: 📦 Матеріали → 📄 Накладна.</value>
+  </data>
+  <data name="materials.op.close_request" xml:space="preserve">
+    <value>🔒 Закрити заявку</value>
+  </data>
+  <data name="materials.close.title" xml:space="preserve">
+    <value>Закрити заявку</value>
+  </data>
+  <data name="materials.close.what" xml:space="preserve">
+    <value>Яку заявку закрити? Закриваються позиції, які не довезли повністю.</value>
+  </data>
+  <data name="materials.close.empty" xml:space="preserve">
+    <value>На цьому об'єкті немає заявок, які можна закрити.</value>
+  </data>
+  <data name="materials.close.next" xml:space="preserve">
+    <value>Далі — що поставлено і причина.</value>
+  </data>
+  <data name="materials.close.hint" xml:space="preserve">
+    <value>Оберіть заявку кнопкою нижче.</value>
+  </data>
+  <data name="materials.close.one" xml:space="preserve">
+    <value>{0} · {1}</value>
+  </data>
+  <data name="materials.close.reason" xml:space="preserve">
+    <value>Заявка {0}. Чому закриваємо? Напишіть коротко — прораб це прочитає.</value>
+  </data>
+  <data name="materials.close.reason.next" xml:space="preserve">
+    <value>Далі — перевірка і 🔒 Закрити.</value>
+  </data>
+  <data name="materials.close.reason.hint" xml:space="preserve">
+    <value>Напишіть причину — хоча б кілька слів.</value>
+  </data>
+  <data name="materials.close.line" xml:space="preserve">
+    <value>{0} — поставлено {1} із {2} {3}</value>
+  </data>
+  <data name="materials.close.confirm" xml:space="preserve">
+    <value>Закрити заявку {0}? Що не довезли — вже не чекаємо.</value>
+  </data>
+  <data name="materials.close.confirm.next" xml:space="preserve">
+    <value>🔒 Закрити — записати й повідомити прораба.</value>
+  </data>
+  <data name="materials.close.confirm.hint" xml:space="preserve">
+    <value>Натисніть 🔒 Закрити або ◀️ Назад.</value>
+  </data>
+  <data name="materials.close.reason_line" xml:space="preserve">
+    <value>Причина: {0}</value>
+  </data>
+  <data name="materials.close.btn" xml:space="preserve">
+    <value>🔒 Закрити</value>
+  </data>
+  <data name="materials.close.done" xml:space="preserve">
+    <value>🔒 Заявку {0} закрито.</value>
+  </data>
+  <data name="materials.close.done.next" xml:space="preserve">
+    <value>Прораб отримав повідомлення.</value>
+  </data>
+  <data name="materials.close.nothing" xml:space="preserve">
+    <value>Закривати вже нічого — заявку довезли або закрили.</value>
+  </data>
+  <data name="materials.notify.closed" xml:space="preserve">
+    <value>🔒 Заявку {0} закрито: {1}. Поставлено: {2}.</value>
+  </data>
+  <data name="materials.statuses.closed" xml:space="preserve">
+    <value>закрито: поставлено {0} із {1} {2}</value>
+  </data>
+  <data name="materials.event.closed" xml:space="preserve">
+    <value>Заявку закрито вручну.</value>
+  </data>
+  <data name="materials.monitoring.closed" xml:space="preserve">
+    <value>Заявку закрито вручну</value>
+  </data>
+  <data name="materials.invoice.photo.more" xml:space="preserve">
+    <value>Отримано фото: {0}. Надішліть ще або натисніть ✅ Надіслати.</value>
+  </data>
+  <data name="materials.invoice.photo.more.hint" xml:space="preserve">
+    <value>Надішліть ще фото або натисніть ✅ Надіслати.</value>
+  </data>
+  <data name="materials.invoice.photo.send" xml:space="preserve">
+    <value>✅ Надіслати ({0})</value>
+  </data>
+  <data name="materials.invoice.photo.clear" xml:space="preserve">
+    <value>🗑 Почати спочатку</value>
+  </data>
+  <data name="materials.invoice.photo.limit" xml:space="preserve">
+    <value>Більше {0} фото за раз не приймаю. Натисніть ✅ Надіслати, а решту надішліть окремо.</value>
+  </data>
+  <data name="materials.delivery.sent.manual" xml:space="preserve">
+    <value>📥 {0}: розпізнати не вдалося — кошторисник внесе рядки вручну.</value>
+  </data>
+  <data name="materials.delivery.papers" xml:space="preserve">
+    <value>📄 {0}: накладних — {1}</value>
+  </data>
+  <data name="materials.delivery.paper" xml:space="preserve">
+    <value>📄 Документ {0} (без номера)</value>
+  </data>
+  <data name="materials.delivery.posted.nodoc" xml:space="preserve">
+    <value>✔️ Поставку {0} проведено.</value>
+  </data>
+  <data name="materials.delivery.posted.many" xml:space="preserve">
+    <value>✔️ Накладні {0} проведено.</value>
+  </data>
+  <data name="materials.notify.posted.nodoc" xml:space="preserve">
+    <value>✔️ Поставку {0} проведено. {1}</value>
+  </data>
+  <data name="materials.notify.posted.many" xml:space="preserve">
+    <value>✔️ Накладні {0} проведено. {1}</value>
+  </data>
+  <data name="materials.review.no_lines" xml:space="preserve">
+    <value>⚠️ Рядків немає: розпізнавання було недоступне. Внесіть їх через ✏️ Виправити або відхиліть.</value>
+  </data>
+  <data name="materials.review.no_lines.refuse" xml:space="preserve">
+    <value>Проводити нічого: рядків немає. Внесіть їх через ✏️ Виправити або відхиліть накладну.</value>
+  </data>
+  <data name="materials.correction.title" xml:space="preserve">
+    <value>Виправлення накладної</value>
+  </data>
+  <data name="materials.correction.what" xml:space="preserve">
+    <value>{0}: відкрийте форму — до якого рядка заявки віднести кожен рядок, скільки і за якою ціною; рядок, якого бракує, — унизу форми.</value>
+  </data>
+  <data name="materials.correction.next" xml:space="preserve">
+    <value>Нічого не записую, доки ви не натиснете ✅ Провести.</value>
+  </data>
+  <data name="materials.correction.open" xml:space="preserve">
+    <value>📝 Відкрити форму</value>
+  </data>
+  <data name="materials.correction.no_app" xml:space="preserve">
+    <value>Форма відкривається в Mini App, а його адресу не налаштовано. Проведіть або відхиліть накладну з картки.</value>
+  </data>
+  <data name="materials.correction.hint" xml:space="preserve">
+    <value>Натисніть 📝 Відкрити форму внизу 👇</value>
+  </data>
+  <data name="materials.correction.unreadable" xml:space="preserve">
+    <value>Не вдалося прочитати форму — відкрийте її ще раз.</value>
+  </data>
+  <data name="materials.correction.errors" xml:space="preserve">
+    <value>Виправте у формі:
+{0}</value>
+  </data>
+  <data name="materials.correction.err.choice" xml:space="preserve">
+    <value>рядок {0} «{1}»: оберіть рядок заявки або «Не враховувати»</value>
+  </data>
+  <data name="materials.correction.err.qty" xml:space="preserve">
+    <value>рядок {0} «{1}»: кількість — число більше нуля</value>
+  </data>
+  <data name="materials.correction.err.price" xml:space="preserve">
+    <value>рядок {0} «{1}»: ціна — число, наприклад 152,50</value>
+  </data>
+  <data name="materials.correction.err.new" xml:space="preserve">
+    <value>новий рядок {0}: потрібні назва, кількість і рядок заявки; ціна — числом</value>
+  </data>
+  <data name="materials.correction.err.comment" xml:space="preserve">
+    <value>коментар — не довше {0} знаків</value>
+  </data>
+  <data name="materials.correction.review" xml:space="preserve">
+    <value>{0}: що буде проведено</value>
+  </data>
+  <data name="materials.correction.review.next" xml:space="preserve">
+    <value>✅ Провести — запишу і повідомлю прораба; ✏️ Ще раз — назад до форми.</value>
+  </data>
+  <data name="materials.correction.review.hint" xml:space="preserve">
+    <value>Оберіть кнопкою: ✅ Провести або ✏️ Ще раз 👇</value>
+  </data>
+  <data name="materials.correction.confirm" xml:space="preserve">
+    <value>✅ Провести</value>
+  </data>
+  <data name="materials.correction.again" xml:space="preserve">
+    <value>✏️ Ще раз</value>
+  </data>
+  <data name="materials.correction.line.ok" xml:space="preserve">
+    <value>✔ {0} — {1} → {2}</value>
+  </data>
+  <data name="materials.correction.line.changed" xml:space="preserve">
+    <value>✏️ {0} — {1} → {2}</value>
+  </data>
+  <data name="materials.correction.line.excluded" xml:space="preserve">
+    <value>🚫 {0} — {1}: не враховується</value>
+  </data>
+  <data name="materials.correction.line.open" xml:space="preserve">
+    <value>❓ {0} — {1}: не вирішено</value>
+  </data>
+  <data name="materials.correction.line.added" xml:space="preserve">
+    <value>➕ {0} — {1} → {2}</value>
+  </data>
+  <data name="materials.correction.substitution" xml:space="preserve">
+    <value> (заміна)</value>
+  </data>
+  <data name="materials.correction.total" xml:space="preserve">
+    <value>Разом до проведення: {0}</value>
+  </data>
+  <data name="materials.correction.comment" xml:space="preserve">
+    <value>Коментар: {0}</value>
+  </data>
+  <data name="materials.correction.comment.default" xml:space="preserve">
+    <value>Виправлено кошторисником</value>
+  </data>
+  <data name="materials.correction.excluded.default" xml:space="preserve">
+    <value>Не враховано кошторисником</value>
+  </data>
+  <data name="materials.correction.added.default" xml:space="preserve">
+    <value>Додано кошторисником</value>
+  </data>
+  <data name="materials.correction.done" xml:space="preserve">
+    <value>✔️ {0} проведено.</value>
+  </data>
+  <data name="materials.correction.done.corrected" xml:space="preserve">
+    <value>✔️ {0} проведено з виправленнями.</value>
+  </data>
+  <data name="materials.correction.done.rejected" xml:space="preserve">
+    <value>❌ {0}: жоден рядок не враховано — накладну відхилено.</value>
+  </data>
+  <data name="materials.correction.done.next" xml:space="preserve">
+    <value>Прораб отримає повідомлення.</value>
+  </data>
+  <data name="materials.correction.gone" xml:space="preserve">
+    <value>Цю накладну вже вирішено або вона змінилася — відкрийте чергу ще раз.</value>
+  </data>
+  <data name="materials.app.delivery.title" xml:space="preserve">
+    <value>Виправлення накладної</value>
+  </data>
+  <data name="materials.app.delivery.lead" xml:space="preserve">
+    <value>{0} · {1}</value>
+  </data>
+  <data name="materials.app.delivery.gone" xml:space="preserve">
+    <value>Цю накладну вже вирішено — поверніться в чат.</value>
+  </data>
+  <data name="materials.app.delivery.line" xml:space="preserve">
+    <value>{0}. {1} — {2}</value>
+  </data>
+  <data name="materials.app.delivery.question" xml:space="preserve">
+    <value>❓ не знайдено серед заявок</value>
+  </data>
+  <data name="materials.app.delivery.request" xml:space="preserve">
+    <value>Рядок заявки</value>
+  </data>
+  <data name="materials.app.delivery.choose" xml:space="preserve">
+    <value>— оберіть —</value>
+  </data>
+  <data name="materials.app.delivery.option" xml:space="preserve">
+    <value>{0} · {1} (ще {2} {3})</value>
+  </data>
+  <data name="materials.app.delivery.exclude" xml:space="preserve">
+    <value>🚫 Не враховувати</value>
+  </data>
+  <data name="materials.app.delivery.substitution" xml:space="preserve">
+    <value>Заміна — аналог замовленого</value>
+  </data>
+  <data name="materials.app.delivery.qty" xml:space="preserve">
+    <value>Кількість, {0}</value>
+  </data>
+  <data name="materials.app.delivery.qty.plain" xml:space="preserve">
+    <value>Кількість</value>
+  </data>
+  <data name="materials.app.delivery.price" xml:space="preserve">
+    <value>Ціна за одиницю, грн з ПДВ</value>
+  </data>
+  <data name="materials.app.delivery.price.hint" xml:space="preserve">
+    <value>Порожнє — без ціни.</value>
+  </data>
+  <data name="materials.app.delivery.added" xml:space="preserve">
+    <value>➕ Рядок, якого бракує ({0})</value>
+  </data>
+  <data name="materials.app.delivery.added.hint" xml:space="preserve">
+    <value>Якщо модель пропустила рядок або не прочитала накладну. Порожні рядки не враховуються.</value>
+  </data>
+  <data name="materials.app.delivery.name" xml:space="preserve">
+    <value>Назва, як у накладній</value>
+  </data>
+  <data name="materials.app.delivery.unit" xml:space="preserve">
+    <value>Одиниця</value>
+  </data>
+  <data name="materials.app.delivery.unit.hint" xml:space="preserve">
+    <value>Порожнє — як у рядку заявки.</value>
+  </data>
+  <data name="materials.app.delivery.comment.title" xml:space="preserve">
+    <value>Коментар</value>
+  </data>
+  <data name="materials.app.delivery.comment" xml:space="preserve">
+    <value>Для прораба (необов'язково)</value>
+  </data>
+  <data name="materials.app.delivery.comment.hint" xml:space="preserve">
+    <value>Його побачить прораб разом із рішенням.</value>
+  </data>
+  <data name="materials.app.delivery.submit" xml:space="preserve">
+    <value>Готово → у чат</value>
+  </data>
+  <data name="materials.app.delivery.required" xml:space="preserve">
+    <value>Заповніть це поле</value>
+  </data>
+  <data name="materials.app.delivery.note" xml:space="preserve">
+    <value>Нічого не записується, доки ви не натиснете ✅ Провести в чаті.</value>
+  </data>
+  <data name="materials.app.delivery.more" xml:space="preserve">
+    <value>Ще рядків: {0} — у цій формі їх немає, вони підуть як є; виправити їх можна наступною формою (✏️ Ще раз).</value>
+  </data>
+  <data name="materials.review.not_a_paper" xml:space="preserve">
+    <value>📷 Фото {0} — не накладна: рядків з нього немає.</value>
+  </data>
+  <data name="materials.card.pos" xml:space="preserve">
+    <value>поз. {0} · {1}</value>
+  </data>
+  <data name="materials.card.price" xml:space="preserve">
+    <value> × {0}</value>
+  </data>
+  <data name="materials.approval.total" xml:space="preserve">
+    <value>Разом за відомістю: {0}</value>
+  </data>
+  <data name="materials.approval.total.off" xml:space="preserve">
+    <value> + {0} поз. поза відомістю</value>
+  </data>
+  <data name="materials.manual.date.title" xml:space="preserve">
+    <value>Дата</value>
+  </data>
+  <data name="materials.manual.date" xml:space="preserve">
+    <value>Коли привезли?</value>
+  </data>
+  <data name="materials.manual.date.next" xml:space="preserve">
+    <value>Оберіть кнопкою або напишіть дату: дд.мм.</value>
+  </data>
+  <data name="materials.manual.date.today" xml:space="preserve">
+    <value>Сьогодні ({0})</value>
+  </data>
+  <data name="materials.manual.date.yesterday" xml:space="preserve">
+    <value>Вчора ({0})</value>
+  </data>
+  <data name="materials.manual.date.hint" xml:space="preserve">
+    <value>Дата — дд.мм, наприклад {0}.</value>
+  </data>
+  <data name="materials.manual.date.future" xml:space="preserve">
+    <value>Цей день ще не настав — поставку вносять, коли її привезли. Сьогодні {0}.</value>
+  </data>
+  <data name="materials.result.more" xml:space="preserve">
+    <value>➕ Ще заявка</value>
+  </data>
+  <data name="materials.toast.busy" xml:space="preserve">
+    <value>Спершу завершіть те, що почали.</value>
+  </data>
+  <data name="materials.action.repeat" xml:space="preserve">
+    <value>🔁 Повторити останню</value>
+  </data>
+  <data name="materials.op.request_limit" xml:space="preserve">
+    <value>💰 Ліміт заявки</value>
+  </data>
+  <data name="materials.limit.title" xml:space="preserve">
+    <value>Ліміт заявки</value>
+  </data>
+  <data name="materials.limit.what" xml:space="preserve">
+    <value>Ліміт однієї заявки на «{0}»: зараз {1}.
+
+Заявку понад ліміт кошторисник побачить з позначкою ⚠️; прораб про ліміт не знає.</value>
+  </data>
+  <data name="materials.limit.next" xml:space="preserve">
+    <value>Надішліть суму в гривнях — наприклад 50000 або 12 500,50 — або ♾ Без ліміту.</value>
+  </data>
+  <data name="materials.limit.none" xml:space="preserve">
+    <value>без ліміту</value>
+  </data>
+  <data name="materials.limit.none.btn" xml:space="preserve">
+    <value>♾ Без ліміту</value>
+  </data>
+  <data name="materials.limit.hint" xml:space="preserve">
+    <value>Не схоже на суму. Напишіть гривні числом, більше нуля й не більше {0}, — наприклад 50000 або 12 500,50.</value>
+  </data>
+  <data name="materials.limit.done" xml:space="preserve">
+    <value>💰 Ліміт заявки на «{0}»: {1}.</value>
+  </data>
+  <data name="materials.limit.done.next" xml:space="preserve">
+    <value>Діє для нових заявок і для тих, що чекають рішення.</value>
+  </data>
+  <data name="materials.limit.failed" xml:space="preserve">
+    <value>Не вдалося зберегти ліміт. Спробуйте ще раз.</value>
+  </data>
+  <data name="materials.approval.over_limit" xml:space="preserve">
+    <value>⚠️ Перевищено ліміт заявки: {0} при ліміті {1}</value>
+  </data>
+  <data name="materials.op.import_act" xml:space="preserve">
+    <value>📑 Акт</value>
+  </data>
+  <data name="materials.op.report" xml:space="preserve">
+    <value>📊 Звіти</value>
+  </data>
+  <data name="materials.event.act_imported" xml:space="preserve">
+    <value>Акт завантажено</value>
+  </data>
+  <data name="materials.monitoring.act_imported" xml:space="preserve">
+    <value>акт завантажено</value>
+  </data>
+  <data name="materials.act.title" xml:space="preserve">
+    <value>📑 Акт</value>
+  </data>
+  <data name="materials.act.no.what" xml:space="preserve">
+    <value>Номер акта виконаних робіт по «{0}» — наприклад 3 або Акт №3.</value>
+  </data>
+  <data name="materials.act.no.next" xml:space="preserve">
+    <value>Той самий номер, завантажений ще раз, замінить попередні рядки цього акта.</value>
+  </data>
+  <data name="materials.act.no.hint" xml:space="preserve">
+    <value>Напишіть номер акта — до {0} символів.</value>
+  </data>
+  <data name="materials.act.date.what" xml:space="preserve">
+    <value>Дата акта {0}?</value>
+  </data>
+  <data name="materials.act.date.next" xml:space="preserve">
+    <value>Напишіть дд.мм або натисніть «Сьогодні».</value>
+  </data>
+  <data name="materials.act.file.what" xml:space="preserve">
+    <value>Надішліть .xlsx відомості ресурсів до акта {0} від {1} по «{2}».</value>
+  </data>
+  <data name="materials.act.file.next" xml:space="preserve">
+    <value>Той самий шаблон, що й відомість: «№ поз.», «Найменування», «Од.», «К-сть». Кількість — за цим актом, не наростаючим підсумком.</value>
+  </data>
+  <data name="materials.act.hint" xml:space="preserve">
+    <value>Очікую файл .xlsx 👇</value>
+  </data>
+  <data name="materials.act.done" xml:space="preserve">
+    <value>📑 Акт {0} від {1} по «{2}»: позицій {3}.</value>
+  </data>
+  <data name="materials.act.done.next" xml:space="preserve">
+    <value>Звіт по матеріалах уже рахує його як заактоване.</value>
+  </data>
+  <data name="materials.act.replaced" xml:space="preserve">
+    <value>Попереднє завантаження цього акта замінено.</value>
+  </data>
+  <data name="materials.act.off_sheet" xml:space="preserve">
+    <value>Позицій не з відомості (зараховано за назвою): {0}.</value>
+  </data>
+  <data name="materials.report.title" xml:space="preserve">
+    <value>📊 Звіт</value>
+  </data>
+  <data name="materials.report.preparing" xml:space="preserve">
+    <value>Готую звіт…</value>
+  </data>
+  <data name="materials.report.done" xml:space="preserve">
+    <value>📊 Звіт по матеріалах на «{0}» надіслано файлом.</value>
+  </data>
+  <data name="materials.report.done.next" xml:space="preserve">
+    <value>На першому аркуші — підсумок і позиції, далі заявки, отримання, акти і відомість.</value>
+  </data>
+  <data name="materials.report.empty" xml:space="preserve">
+    <value>По «{0}» ще немає ні відомості, ні заявок — звіт порожній.</value>
+  </data>
+  <data name="materials.report.unavailable" xml:space="preserve">
+    <value>Файл звіту зараз не створити: у цій збірці немає рендерера таблиць.</value>
+  </data>
+  <data name="materials.report.failed" xml:space="preserve">
+    <value>Не вдалося надіслати звіт. Спробуйте ще раз.</value>
+  </data>
+  <data name="materials.report.positions" xml:space="preserve">
+    <value>Матеріали по обʼєкту: план, замовлено, отримано, заактовано</value>
+  </data>
+  <data name="materials.report.requests" xml:space="preserve">
+    <value>Заявки на матеріали</value>
+  </data>
+  <data name="materials.report.receipts" xml:space="preserve">
+    <value>Отримання за видатковими</value>
+  </data>
+  <data name="materials.report.acts" xml:space="preserve">
+    <value>Акти: заактовані матеріали</value>
+  </data>
+  <data name="materials.report.workbook.title" xml:space="preserve">
+    <value>ЗВІТ ПО МАТЕРІАЛАХ НА ОБʼЄКТІ</value>
+  </data>
+  <data name="materials.report.workbook.subtitle" xml:space="preserve">
+    <value>Обʼєкт: {0} · Дата звіту: {1} · Суми — як у видаткових</value>
+  </data>
+  <data name="materials.report.sheet.summary" xml:space="preserve">
+    <value>Звіт</value>
+  </data>
+  <data name="materials.report.sheet.requests" xml:space="preserve">
+    <value>Заявки</value>
+  </data>
+  <data name="materials.report.sheet.receipts" xml:space="preserve">
+    <value>Отримання</value>
+  </data>
+  <data name="materials.report.sheet.acts" xml:space="preserve">
+    <value>Акти</value>
+  </data>
+  <data name="materials.report.sheet.estimate" xml:space="preserve">
+    <value>ПВР</value>
+  </data>
+  <data name="materials.report.block.sheet" xml:space="preserve">
+    <value>1. МАТЕРІАЛИ ЗА ПВР</value>
+  </data>
+  <data name="materials.report.block.off_sheet" xml:space="preserve">
+    <value>2. МАТЕРІАЛИ ПОЗА ПВР — замовлені й завезені, у ПВР їх немає</value>
+  </data>
+  <data name="materials.report.summary.left_sheet" xml:space="preserve">
+    <value>Незаактовані матеріали за ПВР, грн</value>
+  </data>
+  <data name="materials.report.summary.left_off_sheet" xml:space="preserve">
+    <value>Незаактовані матеріали поза ПВР, грн</value>
+  </data>
+  <data name="materials.report.summary.left_total" xml:space="preserve">
+    <value>РАЗОМ незаактованих матеріалів на обʼєкті, грн</value>
+  </data>
+  <data name="materials.report.summary.bought" xml:space="preserve">
+    <value>Закуплено матеріалів усього, грн</value>
+  </data>
+  <data name="materials.report.summary.over_plan" xml:space="preserve">
+    <value>Позицій з перебором понад ПВР</value>
+  </data>
+  <data name="materials.report.summary.acted_over" xml:space="preserve">
+    <value>Позицій «заактовано більше, ніж завезено»</value>
+  </data>
+  <data name="materials.report.summary.expected" xml:space="preserve">
+    <value>Позицій, що очікують поставки</value>
+  </data>
+  <data name="materials.report.summary.rule" xml:space="preserve">
+    <value>Сер. ціна закупівлі — середньозважена по проведених видаткових позиції. Сума залишку = залишок на обʼєкті × сер. ціна. Відхилення ціни — сер. ціна проти кошторисної.</value>
+  </data>
+  <data name="materials.app.report.title" xml:space="preserve">
+    <value>📊 Звіт по матеріалах</value>
+  </data>
+  <data name="materials.app.report.pick" xml:space="preserve">
+    <value>Оберіть об'єкт.</value>
+  </data>
+  <data name="materials.app.report.none" xml:space="preserve">
+    <value>У вас немає об'єктів, по яких можна скласти звіт.</value>
+  </data>
+  <data name="materials.app.report.nothing" xml:space="preserve">
+    <value>Записів нема.</value>
+  </data>
+  <data name="materials.app.report.download" xml:space="preserve">
+    <value>⬇️ Завантажити .xlsx</value>
+  </data>
+  <data name="materials.app.report.back" xml:space="preserve">
+    <value>◀️ До списку звітів</value>
+  </data>
+  <data name="materials.app.sheet.title" xml:space="preserve">
+    <value>📖 Відомість обʼєкта</value>
+  </data>
+  <data name="materials.app.sheet.lead" xml:space="preserve">
+    <value>{0}: версія {1} від {2}, позицій {3}.</value>
+  </data>
+  <data name="materials.app.sheet.empty" xml:space="preserve">
+    <value>По «{0}» відомість ще не завантажена.</value>
+  </data>
+  <data name="materials.app.sheet.pos" xml:space="preserve">
+    <value>№</value>
+  </data>
+  <data name="materials.app.sheet.name" xml:space="preserve">
+    <value>Найменування</value>
+  </data>
+  <data name="materials.app.sheet.unit" xml:space="preserve">
+    <value>Од.</value>
+  </data>
+  <data name="materials.card.exhausted" xml:space="preserve">
+    <value>⛔ закінчився</value>
+  </data>
+  <data name="materials.import.positions" xml:space="preserve">
+    <value>✏️ Позиції</value>
+  </data>
+  <data name="materials.import.positions.hint" xml:space="preserve">
+    <value>Або «✏️ Позиції» — вилучити позицію, позначити «закінчився», повернути чи додати нову під вільним номером.</value>
+  </data>
+  <data name="materials.import.positions.no_app" xml:space="preserve">
+    <value>Редагування позицій доступне в Mini App — він ще не опублікований.</value>
+  </data>
+  <data name="materials.sheet.form.unreadable" xml:space="preserve">
+    <value>Не вдалося прочитати відповідь форми. Відкрийте «✏️ Позиції» ще раз.</value>
+  </data>
+  <data name="materials.sheet.removed" xml:space="preserve">
+    <value>🗑 №{0} {1} — вилучено з відомості. Заявки на нього лишаються як є; номер вільний для нової позиції.</value>
+  </data>
+  <data name="materials.sheet.exhausted" xml:space="preserve">
+    <value>⛔ №{0} {1} — позначено: закінчився. Заявка прораба на нього пройде з прапорцем ⛔.</value>
+  </data>
+  <data name="materials.sheet.restored" xml:space="preserve">
+    <value>↩️ №{0} {1} — повернуто у відомість.</value>
+  </data>
+  <data name="materials.sheet.added" xml:space="preserve">
+    <value>➕ №{0} {1} — додано до відомості: {2} {3}.</value>
+  </data>
+  <data name="materials.sheet.number_taken" xml:space="preserve">
+    <value>Номер {0} уже зайнятий позицією відомості — спершу вилучіть її або оберіть інший номер.</value>
+  </data>
+  <data name="materials.sheet.no_sheet" xml:space="preserve">
+    <value>У обʼєкта ще немає відомості — спершу надішліть файл .xlsx.</value>
+  </data>
+  <data name="materials.sheet.unchanged" xml:space="preserve">
+    <value>Позиція вже в цьому стані — нічого не змінено.</value>
+  </data>
+  <data name="materials.sheet.gone" xml:space="preserve">
+    <value>Такої позиції в поточній відомості немає.</value>
+  </data>
+  <data name="materials.sheet.add.invalid" xml:space="preserve">
+    <value>Перевірте форму: номер (до 32 знаків), найменування і кількість більша за нуль обовʼязкові; ціна — число в гривнях.</value>
+  </data>
+  <data name="materials.app.sheet.state" xml:space="preserve">
+    <value>Стан</value>
+  </data>
+  <data name="materials.app.sheet.state.removed" xml:space="preserve">
+    <value>вилучено</value>
+  </data>
+  <data name="materials.app.sheet.state.exhausted" xml:space="preserve">
+    <value>закінчився</value>
+  </data>
+  <data name="materials.app.sheet.add" xml:space="preserve">
+    <value>➕ Додати позицію</value>
+  </data>
+  <data name="materials.app.sheet.edit.note" xml:space="preserve">
+    <value>Натисніть рядок, щоб вилучити позицію, позначити «закінчився» або повернути її.</value>
+  </data>
+  <data name="materials.app.sheet.back" xml:space="preserve">
+    <value>◀️ До відомості</value>
+  </data>
+  <data name="materials.app.sheet.position.title" xml:space="preserve">
+    <value>Позиція відомості</value>
+  </data>
+  <data name="materials.app.sheet.position.lead" xml:space="preserve">
+    <value>№{0} · {1} — {2} {3}</value>
+  </data>
+  <data name="materials.app.sheet.position.state" xml:space="preserve">
+    <value>Зараз: {0}.</value>
+  </data>
+  <data name="materials.app.sheet.action" xml:space="preserve">
+    <value>Що зробити</value>
+  </data>
+  <data name="materials.app.sheet.action.remove" xml:space="preserve">
+    <value>🗑 Вилучити з відомості</value>
+  </data>
+  <data name="materials.app.sheet.action.exhaust" xml:space="preserve">
+    <value>⛔ Позначити: закінчився</value>
+  </data>
+  <data name="materials.app.sheet.action.restore" xml:space="preserve">
+    <value>↩️ Повернути у відомість</value>
+  </data>
+  <data name="materials.app.sheet.add.title" xml:space="preserve">
+    <value>Нова позиція</value>
+  </data>
+  <data name="materials.app.sheet.add.pos" xml:space="preserve">
+    <value>№ позиції</value>
+  </data>
+  <data name="materials.app.sheet.add.pos.hint" xml:space="preserve">
+    <value>Вільний номер — наприклад, номер вилученої позиції або новий: 48, 12.1.</value>
+  </data>
+  <data name="materials.app.sheet.add.name" xml:space="preserve">
+    <value>Найменування</value>
+  </data>
+  <data name="materials.app.sheet.add.unit" xml:space="preserve">
+    <value>Одиниця</value>
+  </data>
+  <data name="materials.app.sheet.add.unit.hint" xml:space="preserve">
+    <value>шт, мішок, т, м…</value>
+  </data>
+  <data name="materials.app.sheet.add.qty" xml:space="preserve">
+    <value>Кількість за планом</value>
+  </data>
+  <data name="materials.app.sheet.add.price" xml:space="preserve">
+    <value>Ціна за одиницю, грн</value>
+  </data>
+  <data name="materials.app.sheet.add.price.hint" xml:space="preserve">
+    <value>Необовʼязково; порожнє — без ціни.</value>
+  </data>
+  <data name="materials.app.sheet.form.submit" xml:space="preserve">
+    <value>Зберегти</value>
+  </data>
+  <data name="materials.app.sheet.form.required" xml:space="preserve">
+    <value>Заповніть обовʼязкові поля.</value>
+  </data>
+  <data name="materials.app.sheet.form.note" xml:space="preserve">
+    <value>Після збереження сторінка закриється, а бот напише в чаті, що змінилося.</value>
+  </data>
+  <data name="materials.event.sheet_edited" xml:space="preserve">
+    <value>Відомість змінено вручну.</value>
+  </data>
+  <data name="materials.monitoring.sheet_edited" xml:space="preserve">
+    <value>Відомість ресурсів змінено вручну</value>
+  </data>
+  <data name="materials.items.pick_button" xml:space="preserve">
+    <value>📋 Обрати з відомості</value>
+  </data>
+  <data name="materials.items.use_list" xml:space="preserve">
+    <value>Оберіть позиції у списку — кнопка 📋 внизу. Там є пошук, ваші часті позиції і «Немає у відомості? Додати позиції».</value>
+  </data>
+  <data name="materials.items.pick.unreadable" xml:space="preserve">
+    <value>Не вдалося прочитати вибір зі списку. Відкрийте список ще раз.</value>
+  </data>
+  <data name="materials.items.pick.empty" xml:space="preserve">
+    <value>У списку нічого не вибрано.</value>
+  </data>
+  <data name="materials.app.pick.title" xml:space="preserve">
+    <value>Нова заявка</value>
+  </data>
+  <data name="materials.app.pick.lead" xml:space="preserve">
+    <value>{0} · відомість v{1}</value>
+  </data>
+  <data name="materials.app.pick.lead.no_sheet" xml:space="preserve">
+    <value>{0} · відомості ще немає — додайте позиції словами.</value>
+  </data>
+  <data name="materials.app.pick.no_object" xml:space="preserve">
+    <value>Обʼєкт не вибрано. Поверніться в чат і почніть заявку спочатку.</value>
+  </data>
+  <data name="materials.app.pick.note" xml:space="preserve">
+    <value>Після «Далі» бот покаже картку на перевірку — там можна виправити.</value>
+  </data>
+  <data name="materials.app.pick.search" xml:space="preserve">
+    <value>Пошук у відомості</value>
+  </data>
+  <data name="materials.app.pick.all" xml:space="preserve">
+    <value>Усі поля</value>
+  </data>
+  <data name="materials.app.pick.no" xml:space="preserve">
+    <value>№</value>
+  </data>
+  <data name="materials.app.pick.name" xml:space="preserve">
+    <value>Назва</value>
+  </data>
+  <data name="materials.app.pick.found" xml:space="preserve">
+    <value>Знайдено {0} з {1}</value>
+  </data>
+  <data name="materials.app.pick.frequent" xml:space="preserve">
+    <value>Часто замовляєте:</value>
+  </data>
+  <data name="materials.app.pick.ordered" xml:space="preserve">
+    <value>Замовлено: {0} {1}</value>
+  </data>
+  <data name="materials.app.pick.exhausted" xml:space="preserve">
+    <value>закінчився</value>
+  </data>
+  <data name="materials.app.pick.sheet_group" xml:space="preserve">
+    <value>З відомості</value>
+  </data>
+  <data name="materials.app.pick.off_group" xml:space="preserve">
+    <value>Поза відомістю</value>
+  </data>
+  <data name="materials.app.pick.off_link" xml:space="preserve">
+    <value>Немає у відомості? Додати позицію</value>
+  </data>
+  <data name="materials.app.pick.off_placeholder" xml:space="preserve">
+    <value>скотч армований</value>
+  </data>
+  <data name="materials.app.pick.off_hint" xml:space="preserve">
+    <value>Додана позиція зʼявиться в списку «Поза відомістю» — там можна змінити кількість і виправити назву.</value>
+  </data>
+  <data name="materials.app.pick.off_add" xml:space="preserve">
+    <value>Додати до списку</value>
+  </data>
+  <data name="materials.app.pick.nothing" xml:space="preserve">
+    <value>Нічого не знайдено — спробуйте інше слово або додайте позицію нижче.</value>
+  </data>
+  <data name="materials.app.pick.none_chosen" xml:space="preserve">
+    <value>Нічого не вибрано</value>
+  </data>
+  <data name="materials.app.pick.chosen" xml:space="preserve">
+    <value>Вибрано {0} поз.</value>
+  </data>
+  <data name="materials.app.pick.next" xml:space="preserve">
+    <value>Далі</value>
+  </data>
+  <data name="materials.app.pick.too_many" xml:space="preserve">
+    <value>Не більше {0} позицій</value>
+  </data>
+  <data name="materials.app.pick.bad_qty" xml:space="preserve">
+    <value>Кількість — число не менше нуля</value>
+  </data>
+  <data name="materials.app.pick.too_long" xml:space="preserve">
+    <value>Забагато тексту в позиціях поза відомістю — скоротіть назви або розділіть заявку на дві.</value>
+  </data>
+  <data name="materials.app.column.date" xml:space="preserve">
+    <value>Дата</value>
+  </data>
+  <data name="materials.app.column.expected" xml:space="preserve">
+    <value>Очікується</value>
+  </data>
+  <data name="materials.app.requests.mine.title" xml:space="preserve">
+    <value>📋 Стан заявок</value>
+  </data>
+  <data name="materials.app.requests.mine.lead" xml:space="preserve">
+    <value>{0} · заявок: {1} · позицій: {2}. Натисніть на заголовок, щоб відсортувати.</value>
+  </data>
+  <data name="materials.app.requests.mine.empty" xml:space="preserve">
+    <value>Заявок на цей обʼєкт ще не було.</value>
+  </data>
+  <data name="materials.app.requests.cancel.note" xml:space="preserve">
+    <value>Заявку, яку ще не замовили, можна скасувати — натисніть на її рядок.</value>
+  </data>
+  <data name="materials.app.cancel.title" xml:space="preserve">
+    <value>❌ Скасувати заявку</value>
+  </data>
+  <data name="materials.app.cancel.lead" xml:space="preserve">
+    <value>Заявка {0} від {1}</value>
+  </data>
+  <data name="materials.app.cancel.lines" xml:space="preserve">
+    <value>Позиції</value>
+  </data>
+  <data name="materials.app.cancel.confirm" xml:space="preserve">
+    <value>Так, скасувати цю заявку</value>
+  </data>
+  <data name="materials.app.cancel.submit" xml:space="preserve">
+    <value>❌ Скасувати</value>
+  </data>
+  <data name="materials.app.cancel.note" xml:space="preserve">
+    <value>Після скасування сторінка закриється, а бот напише в чаті, що заявку скасовано.</value>
+  </data>
+  <data name="materials.app.cancel.back" xml:space="preserve">
+    <value>◀️ До стану заявок</value>
+  </data>
+  <data name="materials.app.cancel.gone" xml:space="preserve">
+    <value>Цю заявку вже не можна скасувати — її немає або її вже замовили.</value>
+  </data>
+  <data name="materials.action.cancel.unreadable" xml:space="preserve">
+    <value>Не вдалося прочитати відповідь сторінки. Відкрийте «📋 Стан заявок» ще раз.</value>
+  </data>
+  <data name="materials.action.cancel.unconfirmed" xml:space="preserve">
+    <value>Заявку не скасовано: увімкніть перемикач підтвердження на сторінці.</value>
+  </data>
+  <data name="materials.app.pick.off_name" xml:space="preserve">
+    <value>Назва матеріалу</value>
+  </data>
+  <data name="materials.app.pick.off_qty" xml:space="preserve">
+    <value>Кількість</value>
+  </data>
+  <data name="materials.app.pick.off_unit" xml:space="preserve">
+    <value>Одиниця</value>
+  </data>
+  <data name="materials.app.pick.off_bad_name" xml:space="preserve">
+    <value>Напишіть назву матеріалу</value>
+  </data>
+  <data name="materials.app.pick.off_whole" xml:space="preserve">
+    <value>Для «{0}» — ціле число</value>
+  </data>
+  <data name="materials.invoice.way.title" xml:space="preserve">
+    <value>📄 Накладна</value>
+  </data>
+  <data name="materials.invoice.way" xml:space="preserve">
+    <value>Накладна до {0}. Як передати?</value>
+  </data>
+  <data name="materials.invoice.way.next" xml:space="preserve">
+    <value>📷 Фото — сфотографувати накладну, як раніше. 📝 Вказати позиції — відмітити, що прийшло, без фото.</value>
+  </data>
+  <data name="materials.invoice.way.photo" xml:space="preserve">
+    <value>📷 Фото</value>
+  </data>
+  <data name="materials.invoice.way.form" xml:space="preserve">
+    <value>📝 Вказати позиції</value>
+  </data>
+  <data name="materials.invoice.way.hint" xml:space="preserve">
+    <value>Кнопки внизу 👇</value>
+  </data>
+  <data name="materials.invoice.way.unreadable" xml:space="preserve">
+    <value>Не вдалося прочитати відповідь сторінки. Натисніть «📝 Вказати позиції» ще раз.</value>
+  </data>
+  <data name="materials.invoice.way.unrequested" xml:space="preserve">
+    <value>без заявки</value>
+  </data>
+  <data name="materials.form.request_gone" xml:space="preserve">
+    <value>Заявки вже немає або до неї не можна додати поставку. Почніть спочатку.</value>
+  </data>
+  <data name="materials.form.line_gone" xml:space="preserve">
+    <value>У заявці немає такої позиції. Відкрийте сторінку ще раз.</value>
+  </data>
+  <data name="materials.form.bad_qty" xml:space="preserve">
+    <value>Кількість для «{0}» — число більше нуля.</value>
+  </data>
+  <data name="materials.form.bad_line" xml:space="preserve">
+    <value>Позиція «{0}»: потрібні назва і кількість більше нуля.</value>
+  </data>
+  <data name="materials.form.empty" xml:space="preserve">
+    <value>Нічого не вибрано — відмітьте, що прийшло.</value>
+  </data>
+  <data name="materials.form.too_many" xml:space="preserve">
+    <value>Не більше {0} позицій за раз.</value>
+  </data>
+  <data name="materials.form.plan_prices" xml:space="preserve">
+    <value>Ціни — планові, з відомості.</value>
+  </data>
+  <data name="materials.match.form" xml:space="preserve">
+    <value>вказав прораб</value>
+  </data>
+  <data name="materials.match.form_instead" xml:space="preserve">
+    <value>заміна «{0}» — вказав прораб</value>
+  </data>
+  <data name="materials.form.office.what" xml:space="preserve">
+    <value>🤖 Проведено автоматично: {0} · заявка {1} · {2}</value>
+  </data>
+  <data name="materials.form.office.next" xml:space="preserve">
+    <value>Прораб відмітив, що прийшло. Усі позиції — з заявки, в межах замовленого, ціни планові. Якщо щось не так — скасуйте проведення.</value>
+  </data>
+  <data name="materials.form.office.line" xml:space="preserve">
+    <value>{0} — {1} {2} · {3}</value>
+  </data>
+  <data name="materials.form.office.total" xml:space="preserve">
+    <value>Разом за плановими цінами: {0} · надіслав {1}</value>
+  </data>
+  <data name="materials.form.office.reverse" xml:space="preserve">
+    <value>↩️ Скасувати проведення</value>
+  </data>
+  <data name="materials.form.reverse.not_posted" xml:space="preserve">
+    <value>Цю поставку не проведено ({0}) — скасовувати нічого.</value>
+  </data>
+  <data name="materials.form.reverse.nothing" xml:space="preserve">
+    <value>Скасовувати вже нічого.</value>
+  </data>
+  <data name="materials.form.reverse.reason" xml:space="preserve">
+    <value>Скасував кошторисник: {0}</value>
+  </data>
+  <data name="materials.form.reverse.done" xml:space="preserve">
+    <value>↩️ Проведення {0} скасовано. Позиції заявки знову відкриті.</value>
+  </data>
+  <data name="materials.notify.reversed" xml:space="preserve">
+    <value>↩️ Проведення поставки {0} скасовано ({1}). Якщо матеріал справді прийшов — надішліть поставку ще раз.</value>
+  </data>
+  <data name="materials.app.deliver.title" xml:space="preserve">
+    <value>📦 Що прийшло</value>
+  </data>
+  <data name="materials.app.deliver.lead" xml:space="preserve">
+    <value>{0} від {1} · {2}</value>
+  </data>
+  <data name="materials.app.deliver.lead.unrequested" xml:space="preserve">
+    <value>Без заявки · {0}</value>
+  </data>
+  <data name="materials.app.deliver.request_gone" xml:space="preserve">
+    <value>Заявки вже немає або до неї не можна додати поставку. Поверніться в чат і почніть спочатку.</value>
+  </data>
+  <data name="materials.app.deliver.search" xml:space="preserve">
+    <value>Пошук у заявці</value>
+  </data>
+  <data name="materials.app.deliver.request_group" xml:space="preserve">
+    <value>З заявки</value>
+  </data>
+  <data name="materials.app.deliver.off_group" xml:space="preserve">
+    <value>Поза заявкою</value>
+  </data>
+  <data name="materials.app.deliver.off_link" xml:space="preserve">
+    <value>Привезли те, чого немає в заявці? Додати позицію</value>
+  </data>
+  <data name="materials.app.deliver.off_hint" xml:space="preserve">
+    <value>Позиція зʼявиться в списку «Поза заявкою». Якщо є хоч одна така позиція, поставку перевірить кошторисник.</value>
+  </data>
+  <data name="materials.app.deliver.nothing" xml:space="preserve">
+    <value>Нічого не знайдено — спробуйте інше слово або додайте позицію нижче.</value>
+  </data>
+  <data name="materials.app.deliver.chosen" xml:space="preserve">
+    <value>Прийшло {0} поз.</value>
+  </data>
+  <data name="materials.app.deliver.next" xml:space="preserve">
+    <value>Надіслати</value>
+  </data>
+  <data name="materials.app.deliver.received" xml:space="preserve">
+    <value>Прийшло {0} із {1}</value>
+  </data>
+  <data name="materials.app.deliver.left" xml:space="preserve">
+    <value>лишилось {0} →</value>
+  </data>
+  <data name="materials.app.deliver.complete" xml:space="preserve">
+    <value>повністю</value>
+  </data>
+  <data name="materials.app.deliver.money" xml:space="preserve">
+    <value>Вартість за весь матеріал, ₴</value>
+  </data>
+  <data name="materials.app.deliver.bad_money" xml:space="preserve">
+    <value>Вартість — число, наприклад 1240 або 1240,50</value>
+  </data>
+  <data name="materials.app.deliver.instead" xml:space="preserve">
+    <value>Замість позиції з заявки</value>
+  </data>
+  <data name="materials.app.deliver.instead_none" xml:space="preserve">
+    <value>— не заміна —</value>
+  </data>
+  <data name="materials.app.deliver.note" xml:space="preserve">
+    <value>Усі позиції з заявки й у межах замовленого — поставку буде проведено автоматично, кошторисник отримає повідомлення. Інакше її перевірить кошторисник.</value>
+  </data>
+  <data name="materials.app.deliver.note.review" xml:space="preserve">
+    <value>Поставку перевірить кошторисник перед проведенням.</value>
+  </data>
+  <data name="materials.delivery.at.reversed" xml:space="preserve">
+    <value>проведення скасовано</value>
+  </data>
+  <data name="materials.event.delivery_reversed" xml:space="preserve">
+    <value>Проведення поставки скасовано кошторисником.</value>
+  </data>
+  <data name="materials.monitoring.delivery_reversed" xml:space="preserve">
+    <value>Проведення поставки скасовано, позиції заявки знову відкриті</value>
+  </data>
+  <data name="materials.delivery.sent.form" xml:space="preserve">
+    <value>📥 {0}: передано кошторисникові на перевірку.</value>
+  </data>
+</root>

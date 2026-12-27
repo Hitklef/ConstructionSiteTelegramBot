@@ -1,0 +1,35 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!-- The AI module (plan/11, ARCHITECTURE §1): the Claude Code runtime, typed tasks with versioned prompts, the ai_runs
+       ledger and its budget, and the vision pipeline (ImageMagick + Tesseract) with its document profiles. -->
+
+  <PropertyGroup>
+    <RootNamespace>IBK.Bots.Ai</RootNamespace>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.Extensions.Configuration.Abstractions" />
+    <PackageReference Include="Microsoft.Extensions.DependencyInjection.Abstractions" />
+    <PackageReference Include="Microsoft.Extensions.Hosting.Abstractions" />
+    <PackageReference Include="Microsoft.Extensions.Logging.Abstractions" />
+    <PackageReference Include="Microsoft.Extensions.Options" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <!-- Prompts are versioned embedded resources: Prompts/<module>/<task>.v<N>.md (plan/11 §4) -->
+    <EmbeddedResource Include="Prompts\**\*.md" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\IBK.Bots.Core.Abstractions\IBK.Bots.Core.Abstractions.csproj" />
+    <ProjectReference Include="..\IBK.Bots.Core.Data\IBK.Bots.Core.Data.csproj" />
+    <ProjectReference Include="..\IBK.Bots.Core\IBK.Bots.Core.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <InternalsVisibleTo Include="IBK.Bots.Ai.Tests" />
+    <InternalsVisibleTo Include="IBK.Bots.Testing" />
+    <InternalsVisibleTo Include="IBK.Bots.Security.Tests" />
+  </ItemGroup>
+
+</Project>

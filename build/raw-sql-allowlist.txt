@@ -1,0 +1,3 @@
+# Justified exceptions to the raw-SQL build check (Directory.Build.targets, SECURITY §2, part 24).
+# One per line: <path relative to the project file, forward slashes>|<why the string cannot be parameterised>
+# The list is meant to stay empty; a name here is a review item, not a convenience.

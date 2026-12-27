@@ -1,0 +1,1190 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence><xsd:element name="value" type="xsd:string" minOccurs="0" /></xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence><xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" /></xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="admin.menu" xml:space="preserve">
+    <value>⚙️ Адмін</value>
+  </data>
+  <data name="admin.menu.title" xml:space="preserve">
+    <value>Адмінка</value>
+  </data>
+  <data name="admin.menu.what" xml:space="preserve">
+    <value>Що робимо?</value>
+  </data>
+  <data name="admin.menu.next" xml:space="preserve">
+    <value>Далі — екран розділу.</value>
+  </data>
+  <data name="admin.menu.hint" xml:space="preserve">
+    <value>Оберіть розділ кнопкою.</value>
+  </data>
+  <data name="admin.menu.objects" xml:space="preserve">
+    <value>🏗 Об'єкти</value>
+  </data>
+  <data name="admin.menu.people" xml:space="preserve">
+    <value>👷 Люди</value>
+  </data>
+  <data name="admin.menu.access" xml:space="preserve">
+    <value>🔐 Доступи</value>
+  </data>
+  <data name="admin.menu.rules" xml:space="preserve">
+    <value>🔔 Нагадування</value>
+  </data>
+  <data name="admin.menu.logs" xml:space="preserve">
+    <value>📜 Логи</value>
+  </data>
+  <data name="admin.menu.status" xml:space="preserve">
+    <value>📡 Стан</value>
+  </data>
+  <data name="admin.menu.settings" xml:space="preserve">
+    <value>⚙️ Налаштування</value>
+  </data>
+  <data name="admin.none" xml:space="preserve">
+    <value>нема</value>
+  </data>
+  <data name="admin.error.unknown" xml:space="preserve">
+    <value>Не вдалося. Спробуйте ще раз.</value>
+  </data>
+  <data name="admin.error.users.phone_taken" xml:space="preserve">
+    <value>Такий телефон уже є в іншої людини.</value>
+  </data>
+  <data name="admin.error.users.phone_invalid" xml:space="preserve">
+    <value>Це не схоже на номер телефону.</value>
+  </data>
+  <data name="admin.error.users.not_found" xml:space="preserve">
+    <value>Такої людини нема.</value>
+  </data>
+  <data name="admin.error.users.role_unknown" xml:space="preserve">
+    <value>Такої ролі нема.</value>
+  </data>
+  <data name="admin.error.objects.code_taken" xml:space="preserve">
+    <value>Такий код уже зайнятий.</value>
+  </data>
+  <data name="admin.error.objects.code_invalid" xml:space="preserve">
+    <value>Код може містити літери, цифри, «-» і «_».</value>
+  </data>
+  <data name="admin.error.objects.not_found" xml:space="preserve">
+    <value>Такого об'єкта нема.</value>
+  </data>
+  <data name="admin.error.settings.unknown_key" xml:space="preserve">
+    <value>Такого налаштування нема.</value>
+  </data>
+  <data name="admin.error.settings.value_invalid" xml:space="preserve">
+    <value>Значення не підходить під тип.</value>
+  </data>
+  <data name="admin.error.invites.already_bound" xml:space="preserve">
+    <value>Ця людина вже запустила бота.</value>
+  </data>
+  <data name="admin.error.invites.user_not_found" xml:space="preserve">
+    <value>Такої людини нема.</value>
+  </data>
+  <data name="admin.error.reminders.days_invalid" xml:space="preserve">
+    <value>Оберіть хоча б один день.</value>
+  </data>
+  <data name="admin.error.reminders.kind_unknown" xml:space="preserve">
+    <value>Такого виду нагадування нема.</value>
+  </data>
+  <data name="admin.objects.title" xml:space="preserve">
+    <value>Об'єкти</value>
+  </data>
+  <data name="admin.objects.what" xml:space="preserve">
+    <value>Об'єктів: {0}.</value>
+  </data>
+  <data name="admin.objects.next" xml:space="preserve">
+    <value>📋 Усі об'єкти — список у Mini App: рядок відкриває форму об'єкта. ➕ Новий об'єкт — створити.</value>
+  </data>
+  <data name="admin.objects.hint" xml:space="preserve">
+    <value>Кнопки внизу екрана: 📋 — список, ➕ — новий об'єкт.</value>
+  </data>
+  <data name="admin.objects.gone" xml:space="preserve">
+    <value>Цього об'єкта більше нема.</value>
+  </data>
+  <data name="admin.objects.new" xml:space="preserve">
+    <value>➕ Новий об'єкт</value>
+  </data>
+  <data name="admin.objects.all" xml:space="preserve">
+    <value>📋 Усі об'єкти</value>
+  </data>
+  <data name="admin.objects.edit" xml:space="preserve">
+    <value>✏️ Редагувати</value>
+  </data>
+  <data name="admin.objects.edit.title" xml:space="preserve">
+    <value>Зміни</value>
+  </data>
+  <data name="admin.objects.edit.what" xml:space="preserve">
+    <value>{0} — перевірте зміни.</value>
+  </data>
+  <data name="admin.objects.edit.next" xml:space="preserve">
+    <value>✅ Зберегти — записати; ✏️ Редагувати внизу — відкрити форму ще раз; ❌ Скасувати — без змін.</value>
+  </data>
+  <data name="admin.objects.edit.save" xml:space="preserve">
+    <value>✅ Зберегти</value>
+  </data>
+  <data name="admin.objects.edit.hint" xml:space="preserve">
+    <value>Натисніть ✅ Зберегти або ❌ Скасувати — або ✏️ Редагувати внизу екрана.</value>
+  </data>
+  <data name="admin.objects.card.next" xml:space="preserve">
+    <value>✏️ Редагувати внизу екрана відкриває форму — там назва, код, прораби і стан.</value>
+  </data>
+  <data name="admin.objects.card.hint" xml:space="preserve">
+    <value>Змінити — ✏️ Редагувати внизу екрана.</value>
+  </data>
+  <data name="admin.objects.card.code" xml:space="preserve">
+    <value>Код: {0}</value>
+  </data>
+  <data name="admin.objects.card.active" xml:space="preserve">
+    <value>Стан: працює</value>
+  </data>
+  <data name="admin.objects.card.archived" xml:space="preserve">
+    <value>Стан: відключений</value>
+  </data>
+  <data name="admin.objects.card.foremen" xml:space="preserve">
+    <value>Прораби: {0}</value>
+  </data>
+  <data name="admin.objects.new.title" xml:space="preserve">
+    <value>Новий об'єкт</value>
+  </data>
+  <data name="admin.objects.new.name.hint" xml:space="preserve">
+    <value>Назва — від 2 до 200 символів.</value>
+  </data>
+  <data name="admin.objects.new.code.hint" xml:space="preserve">
+    <value>Код — 2–16 символів: літери, цифри, «-», «_».</value>
+  </data>
+  <data name="admin.people.title" xml:space="preserve">
+    <value>Люди</value>
+  </data>
+  <data name="admin.people.what" xml:space="preserve">
+    <value>Людей: {0}.</value>
+  </data>
+  <data name="admin.people.next" xml:space="preserve">
+    <value>📋 Усі люди — список у Mini App: рядок відкриває форму людини. ➕ Нова людина — додати.</value>
+  </data>
+  <data name="admin.people.hint" xml:space="preserve">
+    <value>Кнопки внизу екрана: 📋 — список, ➕ — нова людина.</value>
+  </data>
+  <data name="admin.people.gone" xml:space="preserve">
+    <value>Цієї людини більше нема.</value>
+  </data>
+  <data name="admin.people.new" xml:space="preserve">
+    <value>➕ Нова людина</value>
+  </data>
+  <data name="admin.people.all" xml:space="preserve">
+    <value>📋 Усі люди</value>
+  </data>
+  <data name="admin.people.edit" xml:space="preserve">
+    <value>✏️ Редагувати</value>
+  </data>
+  <data name="admin.people.edit.title" xml:space="preserve">
+    <value>Зміни</value>
+  </data>
+  <data name="admin.people.edit.what" xml:space="preserve">
+    <value>{0} — перевірте зміни.</value>
+  </data>
+  <data name="admin.people.edit.next" xml:space="preserve">
+    <value>✅ Зберегти — записати; ✏️ Редагувати внизу — відкрити форму ще раз; ❌ Скасувати — без змін.</value>
+  </data>
+  <data name="admin.people.edit.save" xml:space="preserve">
+    <value>✅ Зберегти</value>
+  </data>
+  <data name="admin.people.edit.hint" xml:space="preserve">
+    <value>Натисніть ✅ Зберегти або ❌ Скасувати — або ✏️ Редагувати внизу екрана.</value>
+  </data>
+  <data name="admin.people.invite" xml:space="preserve">
+    <value>📲 Запросити</value>
+  </data>
+  <data name="admin.people.invite.again" xml:space="preserve">
+    <value>🔁 Надіслати ще раз</value>
+  </data>
+  <data name="admin.people.monitor" xml:space="preserve">
+    <value>🔗 Лінк у групу моніторингу</value>
+  </data>
+  <data name="admin.people.invite.ready" xml:space="preserve">
+    <value>Перешліть це посилання людині:
+{0}</value>
+  </data>
+  <data name="admin.people.invite.no_username" xml:space="preserve">
+    <value>Бот ще не назвався в Telegram — посилання буде після першого запуску.</value>
+  </data>
+  <data name="admin.people.monitor.queued" xml:space="preserve">
+    <value>Посилання в чат моніторингу надіслано.</value>
+  </data>
+  <data name="admin.people.card.next" xml:space="preserve">
+    <value>✏️ Редагувати внизу екрана відкриває форму — там усі поля і стан.</value>
+  </data>
+  <data name="admin.people.card.hint" xml:space="preserve">
+    <value>Оберіть дію кнопкою.</value>
+  </data>
+  <data name="admin.people.card.phone" xml:space="preserve">
+    <value>Телефон: {0}</value>
+  </data>
+  <data name="admin.people.card.active" xml:space="preserve">
+    <value>Стан: працює</value>
+  </data>
+  <data name="admin.people.card.disabled" xml:space="preserve">
+    <value>Стан: відключений</value>
+  </data>
+  <data name="admin.people.card.objects" xml:space="preserve">
+    <value>Об'єкти: {0}</value>
+  </data>
+  <data name="admin.people.card.bound" xml:space="preserve">
+    <value>Бот: приєднався</value>
+  </data>
+  <data name="admin.people.card.invited" xml:space="preserve">
+    <value>Бот: запрошено {0}, ще не приєднався</value>
+  </data>
+  <data name="admin.people.card.not_invited" xml:space="preserve">
+    <value>Бот: ще не запрошено</value>
+  </data>
+  <data name="admin.people.new.title" xml:space="preserve">
+    <value>Нова людина</value>
+  </data>
+  <data name="admin.people.new.name.hint" xml:space="preserve">
+    <value>ПІБ — від 2 до 200 символів.</value>
+  </data>
+  <data name="admin.access.title" xml:space="preserve">
+    <value>Доступи</value>
+  </data>
+  <data name="admin.access.what" xml:space="preserve">
+    <value>Хто бачить витрати, табель і матеріали.</value>
+  </data>
+  <data name="admin.access.next" xml:space="preserve">
+    <value>📋 Усі доступи — модулі в Mini App: рядок відкриває форму доступу модуля.</value>
+  </data>
+  <data name="admin.access.hint" xml:space="preserve">
+    <value>Відкрийте 📋 Усі доступи внизу екрана.</value>
+  </data>
+  <data name="admin.access.scope.what" xml:space="preserve">
+    <value>{0}: кому доступний модуль.</value>
+  </data>
+  <data name="admin.access.scope.next" xml:space="preserve">
+    <value>✏️ Редагувати внизу екрана відкриває форму з усіма перемикачами.</value>
+  </data>
+  <data name="admin.access.scope.hint" xml:space="preserve">
+    <value>Натисніть ✏️ Редагувати внизу екрана.</value>
+  </data>
+  <data name="admin.access.global.on" xml:space="preserve">
+    <value>Глобально: увімкнено</value>
+  </data>
+  <data name="admin.access.global.off" xml:space="preserve">
+    <value>Глобально: вимкнено</value>
+  </data>
+  <data name="admin.access.edit" xml:space="preserve">
+    <value>✏️ Редагувати</value>
+  </data>
+  <data name="admin.access.all" xml:space="preserve">
+    <value>📋 Усі доступи</value>
+  </data>
+  <data name="admin.access.edit.what" xml:space="preserve">
+    <value>{0} — перевірте зміни доступу.</value>
+  </data>
+  <data name="admin.access.edit.next" xml:space="preserve">
+    <value>✅ Зберегти — записати; ✏️ Редагувати внизу — форма ще раз; ❌ Скасувати — без змін. Зміни діють з наступного повідомлення.</value>
+  </data>
+  <data name="admin.access.edit.hint" xml:space="preserve">
+    <value>Натисніть ✅ Зберегти або ❌ Скасувати — або ✏️ Редагувати внизу екрана.</value>
+  </data>
+  <data name="admin.access.saved" xml:space="preserve">
+    <value>✅ Збережено.</value>
+  </data>
+  <data name="admin.access.card.objects_on" xml:space="preserve">
+    <value>✅ Об'єкти увімкнено: {0}</value>
+  </data>
+  <data name="admin.access.card.objects_off" xml:space="preserve">
+    <value>🚫 Об'єкти вимкнено: {0}</value>
+  </data>
+  <data name="admin.access.card.people_on" xml:space="preserve">
+    <value>✅ Прораби увімкнено: {0}</value>
+  </data>
+  <data name="admin.access.card.people_off" xml:space="preserve">
+    <value>🚫 Прораби вимкнено: {0}</value>
+  </data>
+  <data name="admin.rules.title" xml:space="preserve">
+    <value>Нагадування</value>
+  </data>
+  <data name="admin.rules.what" xml:space="preserve">
+    <value>Правил: {0}.</value>
+  </data>
+  <data name="admin.rules.next" xml:space="preserve">
+    <value>📋 Усі правила — список у Mini App: рядок відкриває правило (запустити, зупинити, прибрати). ➕ Нове правило — форма нового.</value>
+  </data>
+  <data name="admin.rules.hint" xml:space="preserve">
+    <value>Кнопки внизу екрана: 📋 — список, ➕ — нове правило.</value>
+  </data>
+  <data name="admin.rules.deleted" xml:space="preserve">
+    <value>Правило прибрано.</value>
+  </data>
+  <data name="admin.rules.gone" xml:space="preserve">
+    <value>Цього правила вже немає — відкрийте список ще раз.</value>
+  </data>
+  <data name="admin.rules.status.what" xml:space="preserve">
+    <value>Правило і його новий стан:</value>
+  </data>
+  <data name="admin.rules.status.next" xml:space="preserve">
+    <value>✅ Зберегти — записати; ✏️ Редагувати внизу — відкрити форму ще раз; ❌ Скасувати — без змін.</value>
+  </data>
+  <data name="admin.rules.status.new" xml:space="preserve">
+    <value>Новий стан: {0}</value>
+  </data>
+  <data name="admin.rules.status.hint" xml:space="preserve">
+    <value>✅ Зберегти або ❌ Скасувати — кнопками під карткою.</value>
+  </data>
+  <data name="admin.rules.status.saved" xml:space="preserve">
+    <value>Стан правила збережено.</value>
+  </data>
+  <data name="admin.rules.status.active" xml:space="preserve">
+    <value>✅ працює</value>
+  </data>
+  <data name="admin.rules.status.paused" xml:space="preserve">
+    <value>⏸ зупинене</value>
+  </data>
+  <data name="admin.rules.status.deleted" xml:space="preserve">
+    <value>🗑 прибрати</value>
+  </data>
+  <data name="admin.rules.new" xml:space="preserve">
+    <value>➕ Нове правило</value>
+  </data>
+  <data name="admin.rules.all" xml:space="preserve">
+    <value>📋 Усі правила</value>
+  </data>
+  <data name="admin.rules.line" xml:space="preserve">
+    <value>{0} {1} · {2} · {3} · {4}</value>
+  </data>
+  <data name="admin.rules.new.title" xml:space="preserve">
+    <value>Нове правило</value>
+  </data>
+  <data name="admin.rules.kind.hint" xml:space="preserve">
+    <value>Такого виду нагадування нема — відкрийте форму ще раз.</value>
+  </data>
+  <data name="admin.rules.kind.staffing_missing" xml:space="preserve">
+    <value>Табель не подано</value>
+  </data>
+  <data name="admin.rules.scope.hint" xml:space="preserve">
+    <value>Кому нагадувати — об'єкт чи прораб; відкрийте форму ще раз.</value>
+  </data>
+  <data name="admin.rules.scope.object" xml:space="preserve">
+    <value>🏗 Об'єкт</value>
+  </data>
+  <data name="admin.rules.scope.user" xml:space="preserve">
+    <value>👷 Прораб</value>
+  </data>
+  <data name="admin.rules.target.hint" xml:space="preserve">
+    <value>Оберіть у формі об'єкт або прораба, про кого правило.</value>
+  </data>
+  <data name="admin.rules.time.hint" xml:space="preserve">
+    <value>Час у формі має бути як 16:00.</value>
+  </data>
+  <data name="admin.rules.days.hint" xml:space="preserve">
+    <value>У формі позначте хоча б один день.</value>
+  </data>
+  <data name="admin.rules.days.every" xml:space="preserve">
+    <value>щодня</value>
+  </data>
+  <data name="admin.rules.days.weekdays" xml:space="preserve">
+    <value>у будні</value>
+  </data>
+  <data name="admin.rules.day.1" xml:space="preserve">
+    <value>Пн</value>
+  </data>
+  <data name="admin.rules.day.2" xml:space="preserve">
+    <value>Вт</value>
+  </data>
+  <data name="admin.rules.day.3" xml:space="preserve">
+    <value>Ср</value>
+  </data>
+  <data name="admin.rules.day.4" xml:space="preserve">
+    <value>Чт</value>
+  </data>
+  <data name="admin.rules.day.5" xml:space="preserve">
+    <value>Пт</value>
+  </data>
+  <data name="admin.rules.day.6" xml:space="preserve">
+    <value>Сб</value>
+  </data>
+  <data name="admin.rules.day.7" xml:space="preserve">
+    <value>Нд</value>
+  </data>
+  <data name="admin.rules.confirm.next" xml:space="preserve">
+    <value>✅ Створити — записати правило; ✏️ Редагувати внизу — відкрити форму ще раз; ❌ Скасувати — без змін.</value>
+  </data>
+  <data name="admin.rules.confirm.hint" xml:space="preserve">
+    <value>Натисніть ✅ Створити або ❌ Скасувати — або ✏️ Редагувати внизу екрана.</value>
+  </data>
+  <data name="admin.rules.create" xml:space="preserve">
+    <value>✅ Створити</value>
+  </data>
+  <data name="admin.rules.created" xml:space="preserve">
+    <value>✅ Правило створено.</value>
+  </data>
+  <data name="admin.rules.edit" xml:space="preserve">
+    <value>✏️ Редагувати</value>
+  </data>
+  <data name="admin.rules.summary.object" xml:space="preserve">
+    <value>Прорабам об'єкта {0} о {1} {2}, {3}.</value>
+  </data>
+  <data name="admin.rules.summary.user" xml:space="preserve">
+    <value>{0} о {1} {2}, {3}.</value>
+  </data>
+  <data name="admin.rules.only_missing" xml:space="preserve">
+    <value>якщо ще не подано</value>
+  </data>
+  <data name="admin.rules.always" xml:space="preserve">
+    <value>завжди</value>
+  </data>
+  <data name="admin.logs.title" xml:space="preserve">
+    <value>Логи</value>
+  </data>
+  <data name="admin.logs.what" xml:space="preserve">
+    <value>Що шукаємо?</value>
+  </data>
+  <data name="admin.logs.next" xml:space="preserve">
+    <value>📋 Журнал — останні попередження й помилки в Mini App; 🔎 За кодом — запис за кодом, який назвала людина.</value>
+  </data>
+  <data name="admin.logs.hint" xml:space="preserve">
+    <value>Оберіть кнопкою.</value>
+  </data>
+  <data name="admin.logs.by_code" xml:space="preserve">
+    <value>🔎 За кодом</value>
+  </data>
+  <data name="admin.logs.all" xml:space="preserve">
+    <value>📋 Журнал</value>
+  </data>
+  <data name="admin.logs.by_code.title" xml:space="preserve">
+    <value>Пошук за кодом</value>
+  </data>
+  <data name="admin.logs.by_code.what" xml:space="preserve">
+    <value>Напишіть код, який назвала людина — наприклад EX-3F7K.</value>
+  </data>
+  <data name="admin.logs.by_code.next" xml:space="preserve">
+    <value>Далі — сам запис.</value>
+  </data>
+  <data name="admin.logs.by_code.hint" xml:space="preserve">
+    <value>Це не схоже на код. Приклад: EX-3F7K.</value>
+  </data>
+  <data name="admin.logs.by_code.none" xml:space="preserve">
+    <value>Запису з таким кодом нема.</value>
+  </data>
+  <data name="admin.logs.at" xml:space="preserve">
+    <value>Коли: {0}</value>
+  </data>
+  <data name="admin.logs.level" xml:space="preserve">
+    <value>Рівень: {0}</value>
+  </data>
+  <data name="admin.logs.module" xml:space="preserve">
+    <value>Модуль: {0}</value>
+  </data>
+  <data name="admin.logs.message" xml:space="preserve">
+    <value>Що: {0}</value>
+  </data>
+  <data name="admin.logs.event" xml:space="preserve">
+    <value>Подія: {0}</value>
+  </data>
+  <data name="admin.logs.exception" xml:space="preserve">
+    <value>Помилка: {0}</value>
+  </data>
+  <data name="admin.logs.chain" xml:space="preserve">
+    <value>Ланцюжок ({0}):</value>
+  </data>
+  <data name="admin.settings.title" xml:space="preserve">
+    <value>Налаштування</value>
+  </data>
+  <data name="admin.settings.what" xml:space="preserve">
+    <value>Налаштувань: {0}.</value>
+  </data>
+  <data name="admin.settings.next" xml:space="preserve">
+    <value>📋 Усі налаштування — список у Mini App: рядок відкриває форму ключа.</value>
+  </data>
+  <data name="admin.settings.hint" xml:space="preserve">
+    <value>Відкрийте 📋 Усі налаштування внизу екрана.</value>
+  </data>
+  <data name="admin.settings.gone" xml:space="preserve">
+    <value>Такого налаштування нема.</value>
+  </data>
+  <data name="admin.settings.card.value" xml:space="preserve">
+    <value>Значення: {0}</value>
+  </data>
+  <data name="admin.settings.card.type" xml:space="preserve">
+    <value>Тип: {0}</value>
+  </data>
+  <data name="admin.settings.card.overrides" xml:space="preserve">
+    <value>Перевизначень: {0}</value>
+  </data>
+  <data name="admin.settings.card.no_description" xml:space="preserve">
+    <value>Опису для цього ключа ще ніхто не написав.</value>
+  </data>
+  <data name="admin.settings.card.next" xml:space="preserve">
+    <value>✏️ Змінити внизу екрана відкриває форму.</value>
+  </data>
+  <data name="admin.settings.card.hint" xml:space="preserve">
+    <value>Натисніть ✏️ Змінити внизу екрана.</value>
+  </data>
+  <data name="admin.settings.edit" xml:space="preserve">
+    <value>✏️ Змінити</value>
+  </data>
+  <data name="admin.settings.all" xml:space="preserve">
+    <value>📋 Усі налаштування</value>
+  </data>
+  <data name="admin.settings.edit.what" xml:space="preserve">
+    <value>{0} — перевірте нове значення.</value>
+  </data>
+  <data name="admin.settings.edit.next" xml:space="preserve">
+    <value>✅ Зберегти — записати; ✏️ Змінити внизу — форма ще раз; ❌ Скасувати — без змін.</value>
+  </data>
+  <data name="admin.settings.edit.new" xml:space="preserve">
+    <value>Нове значення: {0}</value>
+  </data>
+  <data name="admin.settings.edit.hint" xml:space="preserve">
+    <value>Натисніть ✅ Зберегти або ❌ Скасувати — або ✏️ Змінити внизу екрана.</value>
+  </data>
+  <data name="admin.settings.saved" xml:space="preserve">
+    <value>✅ Збережено.</value>
+  </data>
+  <data name="admin.settings.value.hint" xml:space="preserve">
+    <value>Значення має бути типу {0}. Відкрийте форму ще раз.</value>
+  </data>
+  <data name="admin.status.title" xml:space="preserve">
+    <value>Стан</value>
+  </data>
+  <data name="admin.status.what" xml:space="preserve">
+    <value>Що з системою просто зараз.</value>
+  </data>
+  <data name="admin.status.next" xml:space="preserve">
+    <value>Далі — «◀️ Назад».</value>
+  </data>
+  <data name="admin.status.ready" xml:space="preserve">
+    <value>Процес: працює</value>
+  </data>
+  <data name="admin.status.not_ready" xml:space="preserve">
+    <value>Процес: не готовий ({0})</value>
+  </data>
+  <data name="admin.status.jobs" xml:space="preserve">
+    <value>Черга робіт: {0}, зірваних: {1}, наступна {2}</value>
+  </data>
+  <data name="admin.status.outbox" xml:space="preserve">
+    <value>Повідомлень у черзі: {0}</value>
+  </data>
+  <data name="admin.status.approvals" xml:space="preserve">
+    <value>Рішень чекає: {0}</value>
+  </data>
+  <data name="admin.status.errors" xml:space="preserve">
+    <value>Помилок за добу: {0}</value>
+  </data>
+  <data name="admin.status.ai" xml:space="preserve">
+    <value>AI за місяць: ${0}</value>
+  </data>
+  <data name="admin.status.drafts" xml:space="preserve">
+    <value>Незавершених діалогів: {0}</value>
+  </data>
+  <data name="admin.status.degraded" xml:space="preserve">
+    <value>Проблеми: {0}</value>
+  </data>
+  <data name="admin.status.drafts.title" xml:space="preserve">
+    <value>Хто зараз посеред розмови:</value>
+  </data>
+  <data name="admin.status.draft" xml:space="preserve">
+    <value>{0} · {1} · з {2}</value>
+  </data>
+  <data name="admin.status.draft.stranger" xml:space="preserve">
+    <value>(ще не представився)</value>
+  </data>
+  <data name="admin.status.reset" xml:space="preserve">
+    <value>🧹 Скинути: {0}</value>
+  </data>
+  <data name="admin.status.reset.done" xml:space="preserve">
+    <value>Розмову скинуто — людина побачить меню.</value>
+  </data>
+  <data name="admin.status.reset.none" xml:space="preserve">
+    <value>Ця людина вже не в розмові.</value>
+  </data>
+  <data name="admin.status.reset.gone" xml:space="preserve">
+    <value>Цієї людини більше нема.</value>
+  </data>
+  <data name="admin.app.logs.title" xml:space="preserve">
+    <value>📜 Журнал</value>
+  </data>
+  <data name="admin.app.logs.lead" xml:space="preserve">
+    <value>За останні {0} дн. Натисніть на заголовок, щоб відсортувати.</value>
+  </data>
+  <data name="admin.app.logs.empty" xml:space="preserve">
+    <value>За цими фільтрами записів нема.</value>
+  </data>
+  <data name="admin.app.logs.at" xml:space="preserve">
+    <value>Коли</value>
+  </data>
+  <data name="admin.app.logs.level" xml:space="preserve">
+    <value>Рівень</value>
+  </data>
+  <data name="admin.app.logs.module" xml:space="preserve">
+    <value>Модуль</value>
+  </data>
+  <data name="admin.app.logs.code" xml:space="preserve">
+    <value>Код</value>
+  </data>
+  <data name="admin.app.logs.message" xml:space="preserve">
+    <value>Що сталося</value>
+  </data>
+  <data name="admin.app.people.title" xml:space="preserve">
+    <value>👷 Люди</value>
+  </data>
+  <data name="admin.app.people.lead" xml:space="preserve">
+    <value>Усього: {0}.</value>
+  </data>
+  <data name="admin.app.people.empty" xml:space="preserve">
+    <value>Поки що нікого.</value>
+  </data>
+  <data name="admin.app.people.name" xml:space="preserve">
+    <value>ПІБ</value>
+  </data>
+  <data name="admin.app.people.phone" xml:space="preserve">
+    <value>Телефон</value>
+  </data>
+  <data name="admin.app.people.role" xml:space="preserve">
+    <value>Роль</value>
+  </data>
+  <data name="admin.app.people.state" xml:space="preserve">
+    <value>Стан</value>
+  </data>
+  <data name="admin.app.people.objects" xml:space="preserve">
+    <value>Об'єкти</value>
+  </data>
+  <data name="admin.app.people.working" xml:space="preserve">
+    <value>працює</value>
+  </data>
+  <data name="admin.app.people.invited" xml:space="preserve">
+    <value>запрошено</value>
+  </data>
+  <data name="admin.app.people.disabled" xml:space="preserve">
+    <value>відключений</value>
+  </data>
+  <data name="admin.app.objects.title" xml:space="preserve">
+    <value>🏗 Об'єкти</value>
+  </data>
+  <data name="admin.app.objects.lead" xml:space="preserve">
+    <value>Усього: {0}.</value>
+  </data>
+  <data name="admin.app.objects.empty" xml:space="preserve">
+    <value>Поки що жодного.</value>
+  </data>
+  <data name="admin.app.form.submit" xml:space="preserve">
+    <value>Готово → у чат</value>
+  </data>
+  <data name="admin.app.form.required" xml:space="preserve">
+    <value>Заповніть це поле</value>
+  </data>
+  <data name="admin.app.form.note" xml:space="preserve">
+    <value>Нічого не зберігається, поки ви не підтвердите картку в чаті.</value>
+  </data>
+  <data name="admin.app.person.title" xml:space="preserve">
+    <value>Нова людина</value>
+  </data>
+  <data name="admin.app.person.edit.title" xml:space="preserve">
+    <value>Редагування людини</value>
+  </data>
+  <data name="admin.app.person.lead" xml:space="preserve">
+    <value>Заповніть поля і натисніть кнопку внизу — картка з'явиться в чаті.</value>
+  </data>
+  <data name="admin.app.person.name" xml:space="preserve">
+    <value>ПІБ</value>
+  </data>
+  <data name="admin.app.person.name.hint" xml:space="preserve">
+    <value>Прізвище та ім'я, 2–200 символів</value>
+  </data>
+  <data name="admin.app.person.phone" xml:space="preserve">
+    <value>Телефон</value>
+  </data>
+  <data name="admin.app.person.phone.hint" xml:space="preserve">
+    <value>+380501234567 або 0501234567</value>
+  </data>
+  <data name="admin.app.person.phone.optional" xml:space="preserve">
+    <value>Не обов'язково: акаунт Telegram відомий</value>
+  </data>
+  <data name="admin.app.person.roles" xml:space="preserve">
+    <value>Ролі</value>
+  </data>
+  <data name="admin.app.person.roles.hint" xml:space="preserve">
+    <value>Хоча б одна</value>
+  </data>
+  <data name="admin.app.person.objects" xml:space="preserve">
+    <value>Об'єкти</value>
+  </data>
+  <data name="admin.app.person.objects.hint" xml:space="preserve">
+    <value>Для прораба і кошторисника. З «усі об'єкти» вище окремі позначки не потрібні</value>
+  </data>
+  <data name="admin.app.person.language" xml:space="preserve">
+    <value>Мова бота</value>
+  </data>
+  <data name="admin.app.person.active" xml:space="preserve">
+    <value>Працює (вимкніть, щоб відключити)</value>
+  </data>
+  <data name="admin.app.person.active.hint" xml:space="preserve">
+    <value>Відключена людина не бачить бота; нічого не видаляється.</value>
+  </data>
+  <data name="admin.app.object.title" xml:space="preserve">
+    <value>Новий об'єкт</value>
+  </data>
+  <data name="admin.app.object.edit.title" xml:space="preserve">
+    <value>Редагування об'єкта</value>
+  </data>
+  <data name="admin.app.object.lead" xml:space="preserve">
+    <value>Заповніть поля і натисніть кнопку внизу — картка з'явиться в чаті.</value>
+  </data>
+  <data name="admin.app.object.name" xml:space="preserve">
+    <value>Назва</value>
+  </data>
+  <data name="admin.app.object.name.hint" xml:space="preserve">
+    <value>Так, як його знають на роботі, 2–200 символів</value>
+  </data>
+  <data name="admin.app.object.code" xml:space="preserve">
+    <value>Код</value>
+  </data>
+  <data name="admin.app.object.code.hint" xml:space="preserve">
+    <value>Порожній — складеться з назви. 2–16 латинських літер чи цифр, «-», «_»; з нього складаються номери заявок</value>
+  </data>
+  <data name="admin.app.object.code.edit.hint" xml:space="preserve">
+    <value>2–16 латинських літер чи цифр, «-», «_». Номери заявок будуються з нього</value>
+  </data>
+  <data name="admin.app.object.foremen" xml:space="preserve">
+    <value>Прораби</value>
+  </data>
+  <data name="admin.app.object.foremen.hint" xml:space="preserve">
+    <value>Хто працює на об'єкті; 🌐 — працює на всіх і так</value>
+  </data>
+  <data name="admin.app.object.active" xml:space="preserve">
+    <value>Працює (вимкніть, щоб відключити)</value>
+  </data>
+  <data name="admin.app.object.active.hint" xml:space="preserve">
+    <value>Відключений об'єкт зникає з виборів; історія лишається.</value>
+  </data>
+  <data name="admin.app.rule.title" xml:space="preserve">
+    <value>Нове правило нагадування</value>
+  </data>
+  <data name="admin.app.rule.lead" xml:space="preserve">
+    <value>Заповніть поля і натисніть кнопку внизу — речення правила з'явиться в чаті.</value>
+  </data>
+  <data name="admin.app.rule.kind" xml:space="preserve">
+    <value>Про що нагадувати</value>
+  </data>
+  <data name="admin.app.rule.scope" xml:space="preserve">
+    <value>Кому</value>
+  </data>
+  <data name="admin.app.rule.scope.hint" xml:space="preserve">
+    <value>Усім прорабам об'єкта — або одній людині</value>
+  </data>
+  <data name="admin.app.rule.object" xml:space="preserve">
+    <value>Об'єкт (якщо «Об'єкт»)</value>
+  </data>
+  <data name="admin.app.rule.user" xml:space="preserve">
+    <value>Прораб (якщо «Прораб»)</value>
+  </data>
+  <data name="admin.app.rule.time" xml:space="preserve">
+    <value>Час</value>
+  </data>
+  <data name="admin.app.rule.time.hint" xml:space="preserve">
+    <value>ГГ:ХХ, наприклад 16:00</value>
+  </data>
+  <data name="admin.app.rule.days" xml:space="preserve">
+    <value>Дні</value>
+  </data>
+  <data name="admin.app.rule.only_missing.hint" xml:space="preserve">
+    <value>Хто вже подав — нагадування не отримує</value>
+  </data>
+  <data name="admin.app.rule.status" xml:space="preserve">
+    <value>Стан</value>
+  </data>
+  <data name="admin.app.rule.status.hint" xml:space="preserve">
+    <value>«Прибрати» — це стан: правило зникає зі списку, історія лишається.</value>
+  </data>
+  <data name="admin.app.rule.edit.title" xml:space="preserve">
+    <value>Правило</value>
+  </data>
+  <data name="admin.app.rules.title" xml:space="preserve">
+    <value>Нагадування</value>
+  </data>
+  <data name="admin.app.rules.lead" xml:space="preserve">
+    <value>Правил: {0}. Рядок відкриває правило.</value>
+  </data>
+  <data name="admin.app.rules.state" xml:space="preserve">
+    <value>Стан</value>
+  </data>
+  <data name="admin.app.rules.target" xml:space="preserve">
+    <value>Кому</value>
+  </data>
+  <data name="admin.app.rules.empty" xml:space="preserve">
+    <value>Правил ще немає — ➕ Нове правило в чаті.</value>
+  </data>
+  <data name="admin.app.setting.title" xml:space="preserve">
+    <value>Налаштування</value>
+  </data>
+  <data name="admin.app.setting.key" xml:space="preserve">
+    <value>Ключ</value>
+  </data>
+  <data name="admin.app.setting.value" xml:space="preserve">
+    <value>Значення</value>
+  </data>
+  <data name="admin.app.setting.value.hint" xml:space="preserve">
+    <value>Тип: {0}</value>
+  </data>
+  <data name="admin.app.settings.title" xml:space="preserve">
+    <value>Налаштування</value>
+  </data>
+  <data name="admin.app.settings.lead" xml:space="preserve">
+    <value>Ключів: {0}. Рядок відкриває форму ключа.</value>
+  </data>
+  <data name="admin.app.settings.overrides" xml:space="preserve">
+    <value>Винятків</value>
+  </data>
+  <data name="admin.app.settings.about" xml:space="preserve">
+    <value>Що це</value>
+  </data>
+  <data name="admin.app.settings.empty" xml:space="preserve">
+    <value>Каталог налаштувань порожній.</value>
+  </data>
+  <data name="admin.app.access.title" xml:space="preserve">
+    <value>Доступ</value>
+  </data>
+  <data name="admin.app.access.lead" xml:space="preserve">
+    <value>Перемикач — для всіх; списки — винятки по об'єктах і прорабах. Непозначений рядок іде за замовчуванням.</value>
+  </data>
+  <data name="admin.app.access.list.lead" xml:space="preserve">
+    <value>Рядок відкриває форму доступу модуля.</value>
+  </data>
+  <data name="admin.app.access.on" xml:space="preserve">
+    <value>увімкнено</value>
+  </data>
+  <data name="admin.app.access.off" xml:space="preserve">
+    <value>вимкнено</value>
+  </data>
+  <data name="admin.app.access.module" xml:space="preserve">
+    <value>Модуль</value>
+  </data>
+  <data name="admin.app.access.global" xml:space="preserve">
+    <value>Увімкнено для всіх</value>
+  </data>
+  <data name="admin.app.access.global.hint" xml:space="preserve">
+    <value>Діє там, де нема винятку нижче</value>
+  </data>
+  <data name="admin.app.access.objects_on" xml:space="preserve">
+    <value>✅ Увімкнено на об'єктах</value>
+  </data>
+  <data name="admin.app.access.objects_off" xml:space="preserve">
+    <value>🚫 Вимкнено на об'єктах</value>
+  </data>
+  <data name="admin.app.access.people_on" xml:space="preserve">
+    <value>✅ Увімкнено прорабам</value>
+  </data>
+  <data name="admin.app.access.people.hint" xml:space="preserve">
+    <value>Налаштування людини сильніше за об'єкт</value>
+  </data>
+  <data name="admin.app.access.people_off" xml:space="preserve">
+    <value>🚫 Вимкнено прорабам</value>
+  </data>
+  <data name="admin.app.objects.name" xml:space="preserve">
+    <value>Назва</value>
+  </data>
+  <data name="admin.app.objects.code" xml:space="preserve">
+    <value>Код</value>
+  </data>
+  <data name="admin.app.objects.state" xml:space="preserve">
+    <value>Стан</value>
+  </data>
+  <data name="admin.app.objects.foremen" xml:space="preserve">
+    <value>Прораби</value>
+  </data>
+  <data name="admin.app.objects.active" xml:space="preserve">
+    <value>працює</value>
+  </data>
+  <data name="admin.app.objects.archived" xml:space="preserve">
+    <value>відключений</value>
+  </data>
+  <data name="admin.event.object_created" xml:space="preserve">
+    <value>Створено об'єкт</value>
+  </data>
+  <data name="admin.event.person_created" xml:space="preserve">
+    <value>Створено людину</value>
+  </data>
+  <data name="admin.event.invite_issued" xml:space="preserve">
+    <value>Видано запрошення</value>
+  </data>
+  <data name="admin.event.access_changed" xml:space="preserve">
+    <value>Змінено доступ</value>
+  </data>
+  <data name="admin.event.setting_changed" xml:space="preserve">
+    <value>Змінено налаштування</value>
+  </data>
+  <data name="admin.event.rule_created" xml:space="preserve">
+    <value>Створено правило нагадувань</value>
+  </data>
+  <data name="admin.event.draft_reset" xml:space="preserve">
+    <value>Скинуто розмову</value>
+  </data>
+  <data name="admin.monitoring.object_created" xml:space="preserve">
+    <value>🏗 Новий об'єкт</value>
+  </data>
+  <data name="admin.monitoring.person_created" xml:space="preserve">
+    <value>👷 Нова людина</value>
+  </data>
+  <data name="admin.monitoring.invite_issued" xml:space="preserve">
+    <value>📲 Запрошення</value>
+  </data>
+  <data name="admin.monitoring.access_changed" xml:space="preserve">
+    <value>🔐 Доступ змінено</value>
+  </data>
+  <data name="admin.monitoring.setting_changed" xml:space="preserve">
+    <value>⚙️ Налаштування змінено</value>
+  </data>
+  <data name="admin.monitoring.rule_created" xml:space="preserve">
+    <value>🔔 Нове правило</value>
+  </data>
+  <data name="admin.monitoring.draft_reset" xml:space="preserve">
+    <value>🧹 Розмову скинуто</value>
+  </data>
+  <data name="admin.form.empty" xml:space="preserve">
+    <value>—</value>
+  </data>
+  <data name="admin.people.saved" xml:space="preserve">
+    <value>✅ Збережено.</value>
+  </data>
+  <data name="admin.people.card.roles" xml:space="preserve">
+    <value>Ролі: {0}</value>
+  </data>
+  <data name="admin.people.card.all_objects" xml:space="preserve">
+    <value>🌐 усі (і нові)</value>
+  </data>
+  <data name="admin.people.card.self" xml:space="preserve">
+    <value>Це ви. На картці можна змінити все, крім своєї ролі адміністратора та вимкнення, — це робить інший адміністратор.</value>
+  </data>
+  <data name="admin.people.phone.hint" xml:space="preserve">
+    <value>Це не схоже на номер. Приклад: +380501234567.</value>
+  </data>
+  <data name="admin.people.objects.all" xml:space="preserve">
+    <value>🌐 Усі об'єкти (і нові)</value>
+  </data>
+  <data name="admin.people.objects.all.about" xml:space="preserve">
+    <value>«Усі» — це кожен об'єкт, і ті, що з'являться згодом. Нагадувань про окремі об'єкти така людина не отримує.</value>
+  </data>
+  <data name="admin.people.form.what" xml:space="preserve">
+    <value>Перевірте картку. Ролі — кнопками нижче; решта полів — ✏️ Редагувати внизу екрана.</value>
+  </data>
+  <data name="admin.people.form.next" xml:space="preserve">
+    <value>✅ Створити — коли все правильно; ❌ Скасувати — вийти без змін.</value>
+  </data>
+  <data name="admin.people.form.name" xml:space="preserve">
+    <value>👤 ПІБ: {0}</value>
+  </data>
+  <data name="admin.people.form.phone" xml:space="preserve">
+    <value>📞 Телефон: {0}</value>
+  </data>
+  <data name="admin.people.form.phone.optional" xml:space="preserve">
+    <value>— (не обов'язково, акаунт відомий)</value>
+  </data>
+  <data name="admin.people.form.telegram.contact" xml:space="preserve">
+    <value>✈️ Telegram: приєднається одразу {0}</value>
+  </data>
+  <data name="admin.people.form.telegram.invite" xml:space="preserve">
+    <value>✈️ Telegram: запрошення — на картці після збереження{0}</value>
+  </data>
+  <data name="admin.people.form.roles" xml:space="preserve">
+    <value>🎭 Ролі: {0}</value>
+  </data>
+  <data name="admin.people.form.objects" xml:space="preserve">
+    <value>🏗 Об'єкти: {0}</value>
+  </data>
+  <data name="admin.people.form.cancel" xml:space="preserve">
+    <value>❌ Скасувати</value>
+  </data>
+  <data name="admin.people.form.phone_taken" xml:space="preserve">
+    <value>Цей номер уже має «{0}». Відкрийте картку цієї людини в списку — або надішліть інший номер.</value>
+  </data>
+  <data name="admin.people.form.telegram_taken" xml:space="preserve">
+    <value>Цей Telegram уже прив'язаний до «{0}».</value>
+  </data>
+  <data name="admin.people.form.user_filled" xml:space="preserve">
+    <value>✅ Взято з Telegram: ім'я й акаунт заповнено. Телефон можна не вказувати.</value>
+  </data>
+  <data name="admin.people.form.need_name" xml:space="preserve">
+    <value>Спершу надішліть ПІБ.</value>
+  </data>
+  <data name="admin.people.form.need_phone" xml:space="preserve">
+    <value>Спершу надішліть номер телефону.</value>
+  </data>
+  <data name="admin.people.form.need_role" xml:space="preserve">
+    <value>Позначте хоча б одну роль.</value>
+  </data>
+  <data name="admin.people.created.invite" xml:space="preserve">
+    <value>✅ Людину додано. Надішліть їй запрошення кнопкою 📲 Запросити.</value>
+  </data>
+  <data name="admin.people.created.bound" xml:space="preserve">
+    <value>✅ Людину додано й прив'язано до її Telegram — щойно вона відкриє бота, побачить своє меню.</value>
+  </data>
+  <data name="admin.objects.saved" xml:space="preserve">
+    <value>✅ Збережено.</value>
+  </data>
+  <data name="admin.objects.created" xml:space="preserve">
+    <value>✅ Об'єкт створено.</value>
+  </data>
+  <data name="admin.objects.form.what" xml:space="preserve">
+    <value>Перевірте й натисніть ✅ Створити. Змінити щось — ✏️ Редагувати внизу екрана.</value>
+  </data>
+  <data name="admin.objects.form.next" xml:space="preserve">
+    <value>❌ Скасувати — вийти без змін.</value>
+  </data>
+  <data name="admin.objects.form.name" xml:space="preserve">
+    <value>🏗 Назва: {0}</value>
+  </data>
+  <data name="admin.objects.form.code" xml:space="preserve">
+    <value>🔤 Код: {0}</value>
+  </data>
+  <data name="admin.objects.form.code.auto" xml:space="preserve">
+    <value>🔤 Код: {0} (з назви)</value>
+  </data>
+  <data name="admin.objects.form.numbers" xml:space="preserve">
+    <value>🔢 Номери заявок: {0}…</value>
+  </data>
+  <data name="admin.objects.form.foremen" xml:space="preserve">
+    <value>👷 Прораби: {0}</value>
+  </data>
+  <data name="admin.objects.form.create" xml:space="preserve">
+    <value>✅ Створити</value>
+  </data>
+  <data name="admin.objects.form.cancel" xml:space="preserve">
+    <value>❌ Скасувати</value>
+  </data>
+  <data name="admin.objects.form.open" xml:space="preserve">
+    <value>✏️ Заповнити форму</value>
+  </data>
+  <data name="admin.objects.form.ask" xml:space="preserve">
+    <value>Заповніть форму нового об'єкта — кнопка внизу екрана.</value>
+  </data>
+  <data name="admin.objects.form.ask.no_app" xml:space="preserve">
+    <value>Новий об'єкт створюється через форму Mini App.</value>
+  </data>
+  <data name="admin.objects.form.ask.next" xml:space="preserve">
+    <value>Далі — картка нового об'єкта й ✅ Створити.</value>
+  </data>
+  <data name="admin.objects.form.ask.hint" xml:space="preserve">
+    <value>Натисніть ✏️ Заповнити форму внизу екрана.</value>
+  </data>
+  <data name="admin.objects.form.hint" xml:space="preserve">
+    <value>Натисніть ✅ Створити або ❌ Скасувати — або ✏️ Редагувати внизу екрана.</value>
+  </data>
+  <data name="admin.objects.form.form_filled" xml:space="preserve">
+    <value>✅ Заповнено з форми.</value>
+  </data>
+  <data name="admin.objects.form.name_taken" xml:space="preserve">
+    <value>Об'єкт «{0}» уже є (код {1}). Надішліть іншу назву.</value>
+  </data>
+  <data name="admin.objects.form.code_taken" xml:space="preserve">
+    <value>Код {0} уже має об'єкт «{1}». Надішліть інший код.</value>
+  </data>
+  <data name="admin.objects.form.need_name" xml:space="preserve">
+    <value>Спершу надішліть назву.</value>
+  </data>
+  <data name="admin.objects.form.no_code" xml:space="preserve">
+    <value>Код із назви скласти не вдалося — надішліть його: 2–16 латинських літер чи цифр.</value>
+  </data>
+  <data name="admin.error.users.roles_empty" xml:space="preserve">
+    <value>У людини має лишитися хоча б одна роль. Щоб прибрати людину з бота, відключіть її.</value>
+  </data>
+  <data name="admin.error.users.cannot_drop_own_admin" xml:space="preserve">
+    <value>Свою роль адміністратора зняти не можна — це може зробити інший адміністратор.</value>
+  </data>
+  <data name="admin.error.users.cannot_disable_self" xml:space="preserve">
+    <value>Себе відключити не можна — це може зробити інший адміністратор.</value>
+  </data>
+  <data name="admin.error.users.telegram_taken" xml:space="preserve">
+    <value>Цей Telegram уже прив'язаний до іншої людини.</value>
+  </data>
+  <data name="admin.error.objects.name_taken" xml:space="preserve">
+    <value>Об'єкт з такою назвою вже є.</value>
+  </data>
+  <data name="admin.event.roles_changed" xml:space="preserve">
+    <value>Змінено ролі</value>
+  </data>
+  <data name="admin.monitoring.roles_changed" xml:space="preserve">
+    <value>🎭 Ролі змінено</value>
+  </data>
+  <data name="admin.people.form.pick" xml:space="preserve">
+    <value>📇 Обрати в Telegram</value>
+  </data>
+  <data name="admin.people.form.manual" xml:space="preserve">
+    <value>✏️ Ручний ввід</value>
+  </data>
+  <data name="admin.people.form.ask" xml:space="preserve">
+    <value>Оберіть людину з контактів Telegram — або заповніть форму вручну. Обидві кнопки внизу екрана.</value>
+  </data>
+  <data name="admin.people.form.ask.pick_only" xml:space="preserve">
+    <value>Оберіть людину з контактів Telegram — кнопка внизу екрана.</value>
+  </data>
+  <data name="admin.people.form.ask.next" xml:space="preserve">
+    <value>Далі — картка нової людини: ролі, перевірка, ✅ Створити.</value>
+  </data>
+  <data name="admin.people.form.ask.hint" xml:space="preserve">
+    <value>Натисніть кнопку внизу екрана: 📇 Обрати в Telegram або ✏️ Ручний ввід.</value>
+  </data>
+  <data name="admin.people.form.hint" xml:space="preserve">
+    <value>Позначте ролі кнопками під карткою, потім ✅ Створити; ✏️ Редагувати внизу відкриє форму.</value>
+  </data>
+  <data name="admin.people.form.create" xml:space="preserve">
+    <value>✅ Створити</value>
+  </data>
+  <data name="admin.people.form.form_filled" xml:space="preserve">
+    <value>✅ Заповнено з форми.</value>
+  </data>
+  <data name="admin.form.cancelled" xml:space="preserve">
+    <value>Скасовано — нічого не записано.</value>
+  </data>
+  <data name="admin.form.no_app" xml:space="preserve">
+    <value>⚠️ Mini App не опубліковано, тому форми недоступні (runbook, розділ 6).</value>
+  </data>
+  <data name="admin.form.unreadable" xml:space="preserve">
+    <value>Форму не вдалося прочитати. Відкрийте її ще раз і надішліть.</value>
+  </data>
+  <data name="admin.menu.me" xml:space="preserve">
+    <value>👤 Мій профіль</value>
+  </data>
+  <data name="admin.people.card.language" xml:space="preserve">
+    <value>Мова: {0}</value>
+  </data>
+</root>

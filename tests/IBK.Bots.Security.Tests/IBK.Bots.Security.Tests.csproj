@@ -1,0 +1,38 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!-- SECURITY §8, part 24: the cross-cutting security and resilience suite. It proves the platform's promises — no
+       delete, no injection, no flood, no runaway process, no secret in a log — against a real PostgreSQL and the real
+       tools where they exist; every module part from 13 on adds its own subclass of the contract suites in Testing. -->
+  <PropertyGroup>
+    <RootNamespace>IBK.Bots.Security.Tests</RootNamespace>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.EntityFrameworkCore" />
+    <PackageReference Include="Microsoft.Extensions.Configuration" />
+    <PackageReference Include="Microsoft.Extensions.DependencyInjection" />
+    <PackageReference Include="Microsoft.NET.Test.Sdk" />
+    <PackageReference Include="Npgsql" />
+    <PackageReference Include="Serilog" />
+    <PackageReference Include="xunit" />
+    <PackageReference Include="xunit.runner.visualstudio" PrivateAssets="all" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Using Include="Xunit" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <!-- The prompt of the probe task the AI breaker test runs (PromptRegistry loads it from the task's assembly). -->
+    <EmbeddedResource Include="Prompts\**\*.md" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\src\Platform\IBK.Bots.Core.Abstractions\IBK.Bots.Core.Abstractions.csproj" />
+    <ProjectReference Include="..\..\src\Platform\IBK.Bots.Core\IBK.Bots.Core.csproj" />
+    <ProjectReference Include="..\..\src\Platform\IBK.Bots.Core.Data\IBK.Bots.Core.Data.csproj" />
+    <ProjectReference Include="..\..\src\Platform\IBK.Bots.Ai\IBK.Bots.Ai.csproj" />
+    <ProjectReference Include="..\IBK.Bots.Testing\IBK.Bots.Testing.csproj" />
+  </ItemGroup>
+
+</Project>

@@ -1,0 +1,11 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!-- The materials module's use-case layer (plan/15 §5): what a resource sheet, a request and its items are, and
+       the stores the infrastructure implements over schema `materials`. Nothing here knows Telegram or a database. -->
+
+  <ItemGroup>
+    <ProjectReference Include="..\IBK.Bots.Materials.Domain\IBK.Bots.Materials.Domain.csproj" />
+    <ProjectReference Include="..\..\Platform\IBK.Bots.Core.Abstractions\IBK.Bots.Core.Abstractions.csproj" />
+  </ItemGroup>
+
+</Project>

@@ -1,0 +1,8 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!-- The materials rules that are true whatever the bot looks like (plan/15 §5): how a foreman's line of text
+       becomes positions and quantities, what the number of a request is, and which status a request item is in
+       given what has happened to it. Pure rules (RequestTextParser, the v_request_items
+       precedence, the AVK sheet reader); no package or project references. -->
+
+</Project>

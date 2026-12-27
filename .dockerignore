@@ -1,0 +1,28 @@
+# Only what the image build needs reaches the Docker context.
+**/bin/
+**/obj/
+**/.vs/
+.git/
+.github/
+.gitattributes
+.gitignore
+.claude-handoff/
+# agent working documents (git-ignored anyway)
+AGENT_GUIDE.md
+plan/
+todo/
+# not part of the image: tests, deploy files, documentation
+tests/
+deploy/*
+# …except the ImageMagick policy the image installs (part 11)
+!deploy/imagemagick-policy.xml
+*.md
+# secrets never enter an image: local settings and env files are mounted, not baked in
+.env
+.env.*
+!.env.example
+**/appsettings.*.Local.json
+**/appsettings.Local.json
+# local runtime data
+data/
+logs/

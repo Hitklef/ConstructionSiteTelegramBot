@@ -1,0 +1,22 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!-- The Admin module (plan/18): one role, one menu, and everything an administrator of this system has to be able
+       to do without a database client. It is a viewer and a writer of other people's data and owns none of its own —
+       no schema, no migration, no store — so it has no Domain and no Application project either: every seam it needs
+       (IUserAdministration, IObjectAdministration, ISettingsAdministration, IReminderRules, IInvites, AppLogStore)
+       is a Core contract, and an Application project between it and them would hold nothing but its own name. -->
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.Extensions.Configuration.Abstractions" />
+    <PackageReference Include="Microsoft.Extensions.DependencyInjection.Abstractions" />
+    <PackageReference Include="Microsoft.Extensions.Logging.Abstractions" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\Platform\IBK.Bots.Core.Abstractions\IBK.Bots.Core.Abstractions.csproj" />
+    <ProjectReference Include="..\..\Platform\IBK.Bots.Core\IBK.Bots.Core.csproj" />
+    <!-- The log screens read core.app_log, whose one reader is AppLogStore (part 06). -->
+    <ProjectReference Include="..\..\Platform\IBK.Bots.Core.Data\IBK.Bots.Core.Data.csproj" />
+  </ItemGroup>
+
+</Project>

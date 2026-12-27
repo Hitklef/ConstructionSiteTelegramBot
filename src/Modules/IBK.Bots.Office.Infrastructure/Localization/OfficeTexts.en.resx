@@ -1,0 +1,142 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence><xsd:element name="value" type="xsd:string" minOccurs="0" /></xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence><xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" /></xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="office.menu" xml:space="preserve">
+    <value>📥 Review</value>
+  </data>
+  <data name="office.menu.title" xml:space="preserve">
+    <value>Review</value>
+  </data>
+  <data name="office.menu.what" xml:space="preserve">
+    <value>What are we doing?</value>
+  </data>
+  <data name="office.menu.next" xml:space="preserve">
+    <value>The queue shows everything waiting for a decision.</value>
+  </data>
+  <data name="office.menu.hint" xml:space="preserve">
+    <value>Choose with a button below.</value>
+  </data>
+  <data name="office.menu.queue" xml:space="preserve">
+    <value>📥 Queue</value>
+  </data>
+  <data name="office.queue.title" xml:space="preserve">
+    <value>Queue</value>
+  </data>
+  <data name="office.queue.what" xml:space="preserve">
+    <value>Choose what to look at. The button under a line opens the card that decides it.</value>
+  </data>
+  <data name="office.queue.what.empty" xml:space="preserve">
+    <value>Nothing is waiting for a decision.</value>
+  </data>
+  <data name="office.queue.next" xml:space="preserve">
+    <value>Decide with the buttons under the card; the foreman is told at once.</value>
+  </data>
+  <data name="office.queue.hint" xml:space="preserve">
+    <value>Use the button under the line you want.</value>
+  </data>
+  <data name="office.queue.waiting" xml:space="preserve">
+    <value>Waiting: {0}</value>
+  </data>
+  <data name="office.queue.autopost.on" xml:space="preserve">
+    <value>Clean delivery notes post themselves: on</value>
+  </data>
+  <data name="office.queue.autopost.off" xml:space="preserve">
+    <value>Clean delivery notes post themselves: off</value>
+  </data>
+  <data name="office.queue.empty" xml:space="preserve">
+    <value>Empty — everything is dealt with.</value>
+  </data>
+  <data name="office.queue.more" xml:space="preserve">
+    <value>▾ More</value>
+  </data>
+  <data name="office.queue.line" xml:space="preserve">
+    <value>{0} · {1} · {2} · {3}</value>
+  </data>
+  <data name="office.queue.line.unknown" xml:space="preserve">
+    <value>❔ {0} · {1} · {2} · {3}</value>
+  </data>
+  <data name="office.queue.open" xml:space="preserve">
+    <value>Open: {0} · {1}</value>
+  </data>
+  <data name="office.kind.request_approval" xml:space="preserve">
+    <value>🕐 Request</value>
+  </data>
+  <data name="office.kind.invoice_review" xml:space="preserve">
+    <value>🧾 Delivery note</value>
+  </data>
+  <data name="office.kind.delivery_by_words" xml:space="preserve">
+    <value>✍️ No document</value>
+  </data>
+  <data name="office.kind.unrequested_delivery" xml:space="preserve">
+    <value>📦 No request</value>
+  </data>
+  <data name="office.waited.now" xml:space="preserve">
+    <value>just now</value>
+  </data>
+  <data name="office.waited.hours" xml:space="preserve">
+    <value>{0} h</value>
+  </data>
+  <data name="office.waited.days" xml:space="preserve">
+    <value>{0} d</value>
+  </data>
+  <data name="office.tally" xml:space="preserve">
+    <value>Today: {0} posted, {1} refused, {2} waiting</value>
+  </data>
+  <data name="office.digest.what" xml:space="preserve">
+    <value>📊 The day's tally, {0}.</value>
+  </data>
+  <data name="office.toast.gone" xml:space="preserve">
+    <value>That cannot be shown any more — it may already be decided.</value>
+  </data>
+  <data name="office.event.digest" xml:space="preserve">
+    <value>The day's tally was sent.</value>
+  </data>
+  <data name="office.monitoring.digest" xml:space="preserve">
+    <value>The day's tally was sent to the estimators</value>
+  </data>
+</root>

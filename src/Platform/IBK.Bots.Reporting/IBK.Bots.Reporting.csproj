@@ -1,0 +1,24 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <RootNamespace>IBK.Bots.Reporting</RootNamespace>
+    <!-- Two renderers and no dependencies (plan/19 §1): the PDF and the spreadsheet are written here by hand.
+         Core never references this project; the Host is what puts the two sides together. -->
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- The one package: the service-collection contract the Host registers the two renderers through. -->
+    <PackageReference Include="Microsoft.Extensions.DependencyInjection.Abstractions" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\IBK.Bots.Core.Abstractions\IBK.Bots.Core.Abstractions.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <!-- Liberation Sans, upstream and unmodified (Fonts/OFL.txt): embedded in every PDF so Ukrainian text is drawn
+         by the document rather than by whatever the reader's device happens to have. -->
+    <EmbeddedResource Include="Fonts\LiberationSans-Regular.ttf" LogicalName="IBK.Bots.Reporting.Fonts.LiberationSans-Regular.ttf" />
+  </ItemGroup>
+
+</Project>

@@ -1,0 +1,8 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <RootNamespace>IBK.Bots.Core.Abstractions</RootNamespace>
+    <!-- Contracts and primitives only: no package dependencies, ever (ARCHITECTURE §1) -->
+  </PropertyGroup>
+
+</Project>

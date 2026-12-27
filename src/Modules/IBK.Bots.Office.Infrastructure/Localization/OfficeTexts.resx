@@ -1,0 +1,142 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence><xsd:element name="value" type="xsd:string" minOccurs="0" /></xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence><xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" /></xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="office.menu" xml:space="preserve">
+    <value>📥 Перевірка</value>
+  </data>
+  <data name="office.menu.title" xml:space="preserve">
+    <value>Перевірка</value>
+  </data>
+  <data name="office.menu.what" xml:space="preserve">
+    <value>Що робимо?</value>
+  </data>
+  <data name="office.menu.next" xml:space="preserve">
+    <value>Черга покаже все, що чекає рішення.</value>
+  </data>
+  <data name="office.menu.hint" xml:space="preserve">
+    <value>Оберіть дію кнопкою нижче.</value>
+  </data>
+  <data name="office.menu.queue" xml:space="preserve">
+    <value>📥 Черга</value>
+  </data>
+  <data name="office.queue.title" xml:space="preserve">
+    <value>Черга</value>
+  </data>
+  <data name="office.queue.what" xml:space="preserve">
+    <value>Оберіть, що подивитися. Кнопка під рядком відкриє картку з рішенням.</value>
+  </data>
+  <data name="office.queue.what.empty" xml:space="preserve">
+    <value>Нічого не чекає рішення.</value>
+  </data>
+  <data name="office.queue.next" xml:space="preserve">
+    <value>Рішення — кнопками під карткою; прораб дізнається одразу.</value>
+  </data>
+  <data name="office.queue.hint" xml:space="preserve">
+    <value>Оберіть кнопкою під потрібним рядком.</value>
+  </data>
+  <data name="office.queue.waiting" xml:space="preserve">
+    <value>Чекають: {0}</value>
+  </data>
+  <data name="office.queue.autopost.on" xml:space="preserve">
+    <value>Автопроведення чистих накладних: увімкнено</value>
+  </data>
+  <data name="office.queue.autopost.off" xml:space="preserve">
+    <value>Автопроведення чистих накладних: вимкнено</value>
+  </data>
+  <data name="office.queue.empty" xml:space="preserve">
+    <value>Порожньо — усе опрацьовано.</value>
+  </data>
+  <data name="office.queue.more" xml:space="preserve">
+    <value>▾ Ще</value>
+  </data>
+  <data name="office.queue.line" xml:space="preserve">
+    <value>{0} · {1} · {2} · {3}</value>
+  </data>
+  <data name="office.queue.line.unknown" xml:space="preserve">
+    <value>❔ {0} · {1} · {2} · {3}</value>
+  </data>
+  <data name="office.queue.open" xml:space="preserve">
+    <value>Відкрити: {0} · {1}</value>
+  </data>
+  <data name="office.kind.request_approval" xml:space="preserve">
+    <value>🕐 Заявка</value>
+  </data>
+  <data name="office.kind.invoice_review" xml:space="preserve">
+    <value>🧾 Накладна</value>
+  </data>
+  <data name="office.kind.delivery_by_words" xml:space="preserve">
+    <value>✍️ Без документа</value>
+  </data>
+  <data name="office.kind.unrequested_delivery" xml:space="preserve">
+    <value>📦 Без заявки</value>
+  </data>
+  <data name="office.waited.now" xml:space="preserve">
+    <value>щойно</value>
+  </data>
+  <data name="office.waited.hours" xml:space="preserve">
+    <value>{0} год</value>
+  </data>
+  <data name="office.waited.days" xml:space="preserve">
+    <value>{0} дн</value>
+  </data>
+  <data name="office.tally" xml:space="preserve">
+    <value>Сьогодні: проведено {0}, відхилено {1}, чекають {2}</value>
+  </data>
+  <data name="office.digest.what" xml:space="preserve">
+    <value>📊 Підсумок дня, {0}.</value>
+  </data>
+  <data name="office.toast.gone" xml:space="preserve">
+    <value>Це вже не показати — можливо, рішення вже прийняли.</value>
+  </data>
+  <data name="office.event.digest" xml:space="preserve">
+    <value>Підсумок дня надіслано.</value>
+  </data>
+  <data name="office.monitoring.digest" xml:space="preserve">
+    <value>Підсумок дня надіслано кошторисникам</value>
+  </data>
+</root>

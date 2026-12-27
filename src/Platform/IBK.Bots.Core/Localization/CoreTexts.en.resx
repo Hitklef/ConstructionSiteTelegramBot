@@ -1,0 +1,1152 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence><xsd:element name="value" type="xsd:string" minOccurs="0" /></xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence><xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" /></xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="module.core.name" xml:space="preserve">
+    <value>System</value>
+  </data>
+  <data name="module.expenses.name" xml:space="preserve">
+    <value>Expenses</value>
+  </data>
+  <data name="module.staffing.name" xml:space="preserve">
+    <value>People on site</value>
+  </data>
+  <data name="module.materials.name" xml:space="preserve">
+    <value>Materials</value>
+  </data>
+  <data name="module.office.name" xml:space="preserve">
+    <value>Estimator</value>
+  </data>
+  <data name="module.admin.name" xml:space="preserve">
+    <value>Administration</value>
+  </data>
+  <data name="role.foreman.name" xml:space="preserve">
+    <value>Foreman</value>
+  </data>
+  <data name="role.office.name" xml:space="preserve">
+    <value>Estimator</value>
+  </data>
+  <data name="role.admin.name" xml:space="preserve">
+    <value>Administrator</value>
+  </data>
+  <data name="incident.code" xml:space="preserve">
+    <value>Code: {0}</value>
+  </data>
+  <data name="incident.unknown" xml:space="preserve">
+    <value>Unknown error.</value>
+  </data>
+  <data name="incident.unknown.next" xml:space="preserve">
+    <value>Please try again. If it happens again, send the code to an administrator.</value>
+  </data>
+  <data name="monitoring.nobody" xml:space="preserve">
+    <value>system</value>
+  </data>
+  <data name="monitoring.no_object" xml:space="preserve">
+    <value>no object</value>
+  </data>
+  <data name="monitoring.repeated" xml:space="preserve">
+    <value>×{0}</value>
+  </data>
+  <data name="monitoring.digest.title" xml:space="preserve">
+    <value>Daily summary · {0}</value>
+  </data>
+  <data name="monitoring.digest.events" xml:space="preserve">
+    <value>Events: {0}, incidents: {1}</value>
+  </data>
+  <data name="monitoring.digest.no_incidents" xml:space="preserve">
+    <value>No incidents.</value>
+  </data>
+  <data name="monitoring.digest.slowest" xml:space="preserve">
+    <value>Slowest operations (p95): {0}</value>
+  </data>
+  <data name="event.core.database_unavailable" xml:space="preserve">
+    <value>Service is temporarily unavailable.</value>
+  </data>
+  <data name="event.core.database_unavailable.next" xml:space="preserve">
+    <value>Nothing was lost. Please try again in a few minutes.</value>
+  </data>
+  <data name="event.core.unhandled_failure" xml:space="preserve">
+    <value>Your request could not be processed.</value>
+  </data>
+  <data name="event.core.unhandled_failure.next" xml:space="preserve">
+    <value>Please try again. If it happens again, send the code to an administrator.</value>
+  </data>
+  <data name="event.core.startup_completed" xml:space="preserve">
+    <value>Service started.</value>
+  </data>
+  <data name="event.core.shutdown_requested" xml:space="preserve">
+    <value>Service is stopping.</value>
+  </data>
+  <data name="event.core.log_gap" xml:space="preserve">
+    <value>The log has a gap.</value>
+  </data>
+  <data name="event.core.maintenance_failed" xml:space="preserve">
+    <value>Maintenance did not run.</value>
+  </data>
+  <data name="event.core.maintenance_failed.next" xml:space="preserve">
+    <value>The next attempt runs on schedule.</value>
+  </data>
+  <data name="event.core.daily_digest" xml:space="preserve">
+    <value>Daily summary.</value>
+  </data>
+  <data name="monitoring.core.startup_completed" xml:space="preserve">
+    <value>Bot started</value>
+  </data>
+  <data name="monitoring.core.shutdown_requested" xml:space="preserve">
+    <value>Bot is stopping</value>
+  </data>
+  <data name="monitoring.core.database_unavailable" xml:space="preserve">
+    <value>The database is unavailable</value>
+  </data>
+  <data name="monitoring.core.log_gap" xml:space="preserve">
+    <value>The log was not written — the database connection was lost</value>
+  </data>
+  <data name="monitoring.core.unhandled_failure" xml:space="preserve">
+    <value>Unhandled failure</value>
+  </data>
+  <data name="monitoring.core.maintenance_failed" xml:space="preserve">
+    <value>Maintenance did not run</value>
+  </data>
+  <data name="monitoring.core.daily_digest" xml:space="preserve">
+    <value>Daily summary</value>
+  </data>
+  <data name="event.core.polling_restarted" xml:space="preserve">
+    <value>The connection to Telegram is back</value>
+  </data>
+  <data name="monitoring.core.polling_restarted" xml:space="preserve">
+    <value>Telegram polling restarted</value>
+  </data>
+  <data name="event.core.bot_unavailable" xml:space="preserve">
+    <value>The bot is temporarily offline.</value>
+  </data>
+  <data name="event.core.bot_unavailable.next" xml:space="preserve">
+    <value>We can see it and are fixing it. Try again in a few minutes.</value>
+  </data>
+  <data name="monitoring.core.bot_unavailable" xml:space="preserve">
+    <value>The bot cannot connect to Telegram</value>
+  </data>
+  <data name="event.core.update_dropped" xml:space="preserve">
+    <value>The message queue is full</value>
+  </data>
+  <data name="monitoring.core.update_dropped" xml:space="preserve">
+    <value>Updates dropped: the bot's queue is full</value>
+  </data>
+  <data name="event.core.flood_suspected" xml:space="preserve">
+    <value>Too many messages from one user</value>
+  </data>
+  <data name="monitoring.core.flood_suspected" xml:space="preserve">
+    <value>Possible abuse: the limit was exceeded three minutes in a row</value>
+  </data>
+  <data name="event.core.callback_refused" xml:space="preserve">
+    <value>This button is not yours.</value>
+  </data>
+  <data name="monitoring.core.callback_refused" xml:space="preserve">
+    <value>A button of somebody else's record was pressed — possible callback forgery</value>
+  </data>
+  <data name="event.core.handler_timeout" xml:space="preserve">
+    <value>Your request could not be handled in time.</value>
+  </data>
+  <data name="event.core.handler_timeout.next" xml:space="preserve">
+    <value>Please try again.</value>
+  </data>
+  <data name="monitoring.core.handler_timeout" xml:space="preserve">
+    <value>A handler did not finish within its budget</value>
+  </data>
+  <data name="event.core.notification_failed" xml:space="preserve">
+    <value>A message could not be delivered</value>
+  </data>
+  <data name="monitoring.core.notification_failed" xml:space="preserve">
+    <value>A notification was not delivered after every attempt</value>
+  </data>
+  <data name="flood.too_fast" xml:space="preserve">
+    <value>Too fast — please wait a minute.</value>
+  </data>
+  <data name="callback.expired" xml:space="preserve">
+    <value>Already handled</value>
+  </data>
+  <data name="nav.back" xml:space="preserve">
+    <value>◀️ Back</value>
+  </data>
+  <data name="nav.menu" xml:space="preserve">
+    <value>🏠 Menu</value>
+  </data>
+  <data name="menu.what" xml:space="preserve">
+    <value>What are we recording, {0}?</value>
+  </data>
+  <data name="menu.next" xml:space="preserve">
+    <value>Pick a button 👇</value>
+  </data>
+  <data name="menu.help" xml:space="preserve">
+    <value>❓ How it works</value>
+  </data>
+  <data name="menu.hint.text" xml:space="preserve">
+    <value>Choose what to record first 👇</value>
+  </data>
+  <data name="menu.hint.photo" xml:space="preserve">
+    <value>Photos are accepted inside a section — choose one first 👇</value>
+  </data>
+  <data name="legend" xml:space="preserve">
+    <value>🧾 a receipt or an expense · 👷 who is on site today · 📦 materials and requests. Any time: ◀️ Back, 🏠 Menu.</value>
+  </data>
+  <data name="help.what" xml:space="preserve">
+    <value>Everything is done with buttons. Pick a section in the menu; the bot then asks one thing at a time and shows you everything before it is recorded.</value>
+  </data>
+  <data name="help.version" xml:space="preserve">
+    <value>ℹ️ Version {0}</value>
+  </data>
+  <data name="help.version.built" xml:space="preserve">
+    <value>built {0}</value>
+  </data>
+  <data name="help.version.started" xml:space="preserve">
+    <value>running since {0}</value>
+  </data>
+  <data name="lang.uk" xml:space="preserve">
+    <value>Українська</value>
+  </data>
+  <data name="lang.en" xml:space="preserve">
+    <value>English</value>
+  </data>
+  <data name="lang.ru" xml:space="preserve">
+    <value>Русский</value>
+  </data>
+  <data name="lang.changed" xml:space="preserve">
+    <value>Language changed</value>
+  </data>
+  <data name="onboarding.contact.what" xml:space="preserve">
+    <value>Welcome! To begin, share your phone number.</value>
+  </data>
+  <data name="onboarding.contact.next" xml:space="preserve">
+    <value>The number is only used to find you in the list — nothing else is asked.</value>
+  </data>
+  <data name="onboarding.contact.button" xml:space="preserve">
+    <value>📱 Share my number</value>
+  </data>
+  <data name="onboarding.foreign_contact" xml:space="preserve">
+    <value>That is somebody else's contact. Use the button below — it sends your own number.</value>
+  </data>
+  <data name="onboarding.unknown_phone" xml:space="preserve">
+    <value>That number is not in the list.</value>
+  </data>
+  <data name="onboarding.unknown_phone.next" xml:space="preserve">
+    <value>Ask an administrator to add you:</value>
+  </data>
+  <data name="onboarding.welcome" xml:space="preserve">
+    <value>Welcome, {0}!</value>
+  </data>
+  <data name="draft.discarded" xml:space="preserve">
+    <value>Discarded: {0}.</value>
+  </data>
+  <data name="draft.expired" xml:space="preserve">
+    <value>You have not sent anything for a while — the unfinished «{0}» was discarded.</value>
+  </data>
+  <data name="draft.resumed" xml:space="preserve">
+    <value>↩️ Back to where you were.</value>
+  </data>
+  <data name="draft.gone" xml:space="preserve">
+    <value>That step no longer exists — please start again.</value>
+  </data>
+  <data name="draft.too_big" xml:space="preserve">
+    <value>Too much for one draft. Finish this one and start another.</value>
+  </data>
+  <data name="draft.reset_by_admin" xml:space="preserve">
+    <value>An administrator cleared the unfinished action.</value>
+  </data>
+  <data name="clarification.reminder" xml:space="preserve">
+    <value>Answer whenever you can — I am waiting.</value>
+  </data>
+  <data name="hint.buttons_only" xml:space="preserve">
+    <value>Buttons only here 👇</value>
+  </data>
+  <data name="hint.text_too_long" xml:space="preserve">
+    <value>Too long — up to {0} characters.</value>
+  </data>
+  <data name="hint.photo_not_accepted" xml:space="preserve">
+    <value>No photos here. Pick a step that takes one 👇</value>
+  </data>
+  <data name="hint.photo_too_big" xml:space="preserve">
+    <value>The photo is too big — up to {0} MB. Send a smaller one.</value>
+  </data>
+  <data name="hint.document_not_accepted" xml:space="preserve">
+    <value>No files here 👇</value>
+  </data>
+  <data name="hint.photo_too_large" xml:space="preserve">
+    <value>The photo is too large — up to {0} megapixels. Take it at the camera's normal quality.</value>
+  </data>
+  <data name="hint.document_too_big" xml:space="preserve">
+    <value>The file is too big — up to {0} MB.</value>
+  </data>
+  <data name="hint.contact_not_accepted" xml:space="preserve">
+    <value>No contact needed here 👇</value>
+  </data>
+  <data name="hint.user_not_accepted" xml:space="preserve">
+    <value>Choosing a person is not what this step needs 👇</value>
+  </data>
+  <data name="hint.form_not_accepted" xml:space="preserve">
+    <value>No form is needed here 👇</value>
+  </data>
+  <data name="hint.media_not_supported" xml:space="preserve">
+    <value>I cannot read that. Use the buttons 👇</value>
+  </data>
+  <data name="object.title" xml:space="preserve">
+    <value>Site</value>
+  </data>
+  <data name="object.what" xml:space="preserve">
+    <value>Choose the site.</value>
+  </data>
+  <data name="object.next" xml:space="preserve">
+    <value>Then the record itself.</value>
+  </data>
+  <data name="object.last" xml:space="preserve">
+    <value>↩️ {0} (last used)</value>
+  </data>
+  <data name="object.none" xml:space="preserve">
+    <value>No site is assigned to you. Please ask an administrator.</value>
+  </data>
+  <data name="object.hint" xml:space="preserve">
+    <value>Choose a site with a button 👇</value>
+  </data>
+  <data name="object.more" xml:space="preserve">
+    <value>▾ More… ({0}/{1})</value>
+  </data>
+  <data name="date.title" xml:space="preserve">
+    <value>Date</value>
+  </data>
+  <data name="date.what" xml:space="preserve">
+    <value>Which day? A button, or type it as dd.mm.</value>
+  </data>
+  <data name="date.next" xml:space="preserve">
+    <value>Then the record itself.</value>
+  </data>
+  <data name="date.today" xml:space="preserve">
+    <value>📅 Today {0}</value>
+  </data>
+  <data name="date.yesterday" xml:space="preserve">
+    <value>📅 Yesterday {0}</value>
+  </data>
+  <data name="date.format_error" xml:space="preserve">
+    <value>I did not understand the date. Format: dd.mm or dd.mm.yyyy.</value>
+  </data>
+  <data name="date.future" xml:space="preserve">
+    <value>A future date is not allowed.</value>
+  </data>
+  <data name="date.too_old" xml:space="preserve">
+    <value>Back-dating is allowed by at most {0} day(s).</value>
+  </data>
+  <data name="confirm.title" xml:space="preserve">
+    <value>Check</value>
+  </data>
+  <data name="confirm.what" xml:space="preserve">
+    <value>Please check:</value>
+  </data>
+  <data name="confirm.next" xml:space="preserve">
+    <value>✅ — record it · ✏️ — correct it · ❌ — cancel.</value>
+  </data>
+  <data name="confirm.yes" xml:space="preserve">
+    <value>✅ All correct</value>
+  </data>
+  <data name="confirm.edit" xml:space="preserve">
+    <value>✏️ Correct</value>
+  </data>
+  <data name="confirm.no" xml:space="preserve">
+    <value>❌ Cancel</value>
+  </data>
+  <data name="confirm.hint" xml:space="preserve">
+    <value>Pick a button: ✅, ✏️ or ❌.</value>
+  </data>
+  <data name="confirm.skipped" xml:space="preserve">
+    <value>Recorded without a confirmation (an administrator configured it that way).</value>
+  </data>
+  <data name="confirm.cancelled" xml:space="preserve">
+    <value>Cancelled — nothing was recorded.</value>
+  </data>
+  <data name="records.title" xml:space="preserve">
+    <value>What you sent today:</value>
+  </data>
+  <data name="records.empty" xml:space="preserve">
+    <value>Nothing sent today yet.</value>
+  </data>
+  <data name="acknowledgement" xml:space="preserve">
+    <value>Got {0}, working on it.</value>
+  </data>
+  <data name="acknowledgement.next" xml:space="preserve">
+    <value>I will send the result here.</value>
+  </data>
+  <data name="reminder.title" xml:space="preserve">
+    <value>🔔 Reminder</value>
+  </data>
+  <data name="reminder.start" xml:space="preserve">
+    <value>👷 Submit now</value>
+  </data>
+  <data name="reminder.busy" xml:space="preserve">
+    <value>You already have something unfinished. Continue it, or start the new one?</value>
+  </data>
+  <data name="reminder.keep" xml:space="preserve">
+    <value>▶️ Continue</value>
+  </data>
+  <data name="reminder.fresh" xml:space="preserve">
+    <value>🆕 Start new</value>
+  </data>
+  <data name="reminder.unavailable" xml:space="preserve">
+    <value>This is not available right now.</value>
+  </data>
+  <data name="event.core.job_failed" xml:space="preserve">
+    <value>A background job failed.</value>
+  </data>
+  <data name="event.core.job_failed.next" xml:space="preserve">
+    <value>We will look into it and run it again; nothing is waiting on you.</value>
+  </data>
+  <data name="monitoring.core.job_failed" xml:space="preserve">
+    <value>A background job was stopped after all its attempts</value>
+  </data>
+  <data name="event.core.ai_budget_exceeded" xml:space="preserve">
+    <value>The monthly recognition budget is spent.</value>
+  </data>
+  <data name="monitoring.core.ai_budget_exceeded" xml:space="preserve">
+    <value>The month's AI budget is spent — model calls are stopped until the limit is raised or the month turns</value>
+  </data>
+  <data name="event.core.ai_unavailable" xml:space="preserve">
+    <value>Recognition is temporarily unavailable.</value>
+  </data>
+  <data name="event.core.ai_unavailable.next" xml:space="preserve">
+    <value>Your data is saved; the estimator will enter it by hand, and we will tell you when recognition is back.</value>
+  </data>
+  <data name="monitoring.core.ai_unavailable" xml:space="preserve">
+    <value>Claude Code cannot be started or is not logged in — recognition is down</value>
+  </data>
+  <data name="event.core.ai_failed" xml:space="preserve">
+    <value>The model could not process the request.</value>
+  </data>
+  <data name="monitoring.core.ai_failed" xml:space="preserve">
+    <value>A model call ended in an error</value>
+  </data>
+  <data name="event.core.vision_tool_unavailable" xml:space="preserve">
+    <value>Photo pre-processing is unavailable.</value>
+  </data>
+  <data name="monitoring.core.vision_tool_unavailable" xml:space="preserve">
+    <value>Tesseract or ImageMagick cannot be started — photos go to the model without OCR</value>
+  </data>
+  <data name="event.core.drive_unavailable" xml:space="preserve">
+    <value>The file storage is temporarily unavailable.</value>
+  </data>
+  <data name="event.core.drive_unavailable.next" xml:space="preserve">
+    <value>The file is kept in the bot; it moves to the storage as soon as it answers.</value>
+  </data>
+  <data name="monitoring.core.drive_unavailable" xml:space="preserve">
+    <value>Google Drive does not answer or refuses the service account — files wait in the buffer</value>
+  </data>
+  <data name="event.core.file_upload_failed" xml:space="preserve">
+    <value>The file could not be moved to the storage.</value>
+  </data>
+  <data name="monitoring.core.file_upload_failed" xml:space="preserve">
+    <value>A file never reached Drive: no local copy and Telegram does not give it again</value>
+  </data>
+  <data name="event.core.storage_low" xml:space="preserve">
+    <value>The bot's storage is nearly full.</value>
+  </data>
+  <data name="event.core.storage_low.next" xml:space="preserve">
+    <value>Photos are not taken in for now; hand the data to the estimator or try later — the administrator is already freeing space.</value>
+  </data>
+  <data name="monitoring.core.storage_low" xml:space="preserve">
+    <value>Less than storage.min_free_mb_for_photos free on the disk — photos are refused, space has to be freed</value>
+  </data>
+  <data name="files.disk_full" xml:space="preserve">
+    <value>📦 The bot's storage is nearly full — I am not taking photos right now; the administrator already knows. Try later or hand the data to the estimator.</value>
+  </data>
+  <data name="files.folder.reports" xml:space="preserve">
+    <value>Звіти</value>
+  </data>
+  <data name="approval.approve" xml:space="preserve">
+    <value>✅ Approve</value>
+  </data>
+  <data name="approval.correct" xml:space="preserve">
+    <value>✏️ Correct</value>
+  </data>
+  <data name="approval.reject" xml:space="preserve">
+    <value>❌ Reject</value>
+  </data>
+  <data name="approval.approved_toast" xml:space="preserve">
+    <value>Approved.</value>
+  </data>
+  <data name="approval.cancelled_toast" xml:space="preserve">
+    <value>Withdrawn by its author.</value>
+  </data>
+  <data name="approval.already_decided" xml:space="preserve">
+    <value>Already decided: {0}</value>
+  </data>
+  <data name="approval.not_yours" xml:space="preserve">
+    <value>This decision is not yours to take.</value>
+  </data>
+  <data name="approval.refused" xml:space="preserve">
+    <value>This is not available right now.</value>
+  </data>
+  <data name="approval.no_correction" xml:space="preserve">
+    <value>This one can only be approved or rejected.</value>
+  </data>
+  <data name="approval.finish_first" xml:space="preserve">
+    <value>Finish what you started first.</value>
+  </data>
+  <data name="approval.gone" xml:space="preserve">
+    <value>This decision no longer applies.</value>
+  </data>
+  <data name="approval.reason" xml:space="preserve">
+    <value>Reason: {0}</value>
+  </data>
+  <data name="approval.rejected_by_you" xml:space="preserve">
+    <value>Rejected. {0} will get the reason.</value>
+  </data>
+  <data name="approval.reason.title" xml:space="preserve">
+    <value>Reason</value>
+  </data>
+  <data name="approval.reason.what" xml:space="preserve">
+    <value>Write what is wrong — whoever submitted it will read this.</value>
+  </data>
+  <data name="approval.reason.next" xml:space="preserve">
+    <value>The decision is recorded after that.</value>
+  </data>
+  <data name="approval.reason.hint" xml:space="preserve">
+    <value>A few words at least, please.</value>
+  </data>
+  <data name="approval.reason.long" xml:space="preserve">
+    <value>Too long: at most {0} characters.</value>
+  </data>
+  <data name="approval.settled.approved" xml:space="preserve">
+    <value>✅ Approved by {0}, {1}</value>
+  </data>
+  <data name="approval.settled.corrected" xml:space="preserve">
+    <value>✏️ Corrected by {0}, {1}</value>
+  </data>
+  <data name="approval.settled.rejected" xml:space="preserve">
+    <value>❌ Rejected by {0}, {1}</value>
+  </data>
+  <data name="approval.settled.cancelled" xml:space="preserve">
+    <value>Withdrawn by its author.</value>
+  </data>
+  <data name="approval.settled.expired" xml:space="preserve">
+    <value>It ran out of time.</value>
+  </data>
+  <data name="approval.settled.pending" xml:space="preserve">
+    <value>Waiting for a decision.</value>
+  </data>
+  <data name="approval.role_summary" xml:space="preserve">
+    <value>New approval (#{0}); too many recipients ({1}) — open the queue.</value>
+  </data>
+  <data name="approval.stale.title" xml:space="preserve">
+    <value>🟡 Undecided: {0}</value>
+  </data>
+  <data name="approval.stale.line" xml:space="preserve">
+    <value>· {0} #{1} from {2}, {3} → {4}</value>
+  </data>
+  <data name="approval.stale.more" xml:space="preserve">
+    <value>· and {0} more</value>
+  </data>
+  <data name="notify.progress" xml:space="preserve">
+    <value>This is taking longer than usual — one more minute.</value>
+  </data>
+  <data name="notify.comment" xml:space="preserve">
+    <value>💬 {0}</value>
+  </data>
+  <data name="notify.more" xml:space="preserve">
+    <value>…and {0} more — see the app.</value>
+  </data>
+  <data name="notify.summary.title" xml:space="preserve">
+    <value>What you sent on {0}</value>
+  </data>
+  <data name="notify.summary.next" xml:space="preserve">
+    <value>Anything unclear — write to an administrator.</value>
+  </data>
+  <data name="notify.next.received" xml:space="preserve">
+    <value>Working on it — the result comes here.</value>
+  </data>
+  <data name="notify.next.processing" xml:space="preserve">
+    <value>Working on it — the result comes here.</value>
+  </data>
+  <data name="notify.next.needs_you" xml:space="preserve">
+    <value>Your move.</value>
+  </data>
+  <data name="notify.next.awaiting_office" xml:space="preserve">
+    <value>The estimator will check it and I will tell you.</value>
+  </data>
+  <data name="notify.next.in_progress" xml:space="preserve">
+    <value>I will tell you as soon as anything moves.</value>
+  </data>
+  <data name="notify.next.done" xml:space="preserve">
+    <value>Done, nothing to do.</value>
+  </data>
+  <data name="notify.next.rejected" xml:space="preserve">
+    <value>Fix it and send it again.</value>
+  </data>
+  <data name="notify.next.failed" xml:space="preserve">
+    <value>We already know; we will try again.</value>
+  </data>
+  <data name="notify.next.cancelled" xml:space="preserve">
+    <value>Cancelled — nothing to do.</value>
+  </data>
+  <data name="service.ai.degraded" xml:space="preserve">
+    <value>🤖 Recognition is unavailable right now — the estimator will enter it by hand and I will tell you.</value>
+  </data>
+  <data name="service.drive.degraded" xml:space="preserve">
+    <value>📁 The file is kept in the bot; it moves to storage as soon as storage answers.</value>
+  </data>
+  <data name="service.telegram.degraded" xml:space="preserve">
+    <value>📡 Telegram is answering intermittently — messages will arrive late.</value>
+  </data>
+  <data name="service.storage.degraded" xml:space="preserve">
+    <value>📦 The bot's disk is nearly full — photos are not taken in right now; the administrator already knows.</value>
+  </data>
+  <data name="service.database.degraded" xml:space="preserve">
+    <value>⚠️ Slower than usual right now — nothing will be lost.</value>
+  </data>
+  <data name="report.menu" xml:space="preserve">
+    <value>📈 Reports</value>
+  </data>
+  <data name="report.title" xml:space="preserve">
+    <value>Reports</value>
+  </data>
+  <data name="report.none" xml:space="preserve">
+    <value>There are no reports for your role yet.</value>
+  </data>
+  <data name="report.pick.what" xml:space="preserve">
+    <value>Which report?</value>
+  </data>
+  <data name="report.pick.next" xml:space="preserve">
+    <value>Next — a few questions about the filters.</value>
+  </data>
+  <data name="report.pick.hint" xml:space="preserve">
+    <value>Choose a report with a button 👇</value>
+  </data>
+  <data name="report.date.what" xml:space="preserve">
+    <value>Which day? A button, or text as dd.mm.</value>
+  </data>
+  <data name="report.date.next" xml:space="preserve">
+    <value>Next — the remaining filters.</value>
+  </data>
+  <data name="report.from.what" xml:space="preserve">
+    <value>From which date? A button, or text as dd.mm.</value>
+  </data>
+  <data name="report.from.next" xml:space="preserve">
+    <value>A preset fills both dates at once.</value>
+  </data>
+  <data name="report.to.what" xml:space="preserve">
+    <value>Until which date?</value>
+  </data>
+  <data name="report.to.next" xml:space="preserve">
+    <value>Next — the remaining filters.</value>
+  </data>
+  <data name="report.to.before" xml:space="preserve">
+    <value>The end of the period is before its start.</value>
+  </data>
+  <data name="report.preset.today" xml:space="preserve">
+    <value>📅 Today {0}</value>
+  </data>
+  <data name="report.preset.month" xml:space="preserve">
+    <value>📅 This month</value>
+  </data>
+  <data name="report.preset.last_month" xml:space="preserve">
+    <value>📅 Last month</value>
+  </data>
+  <data name="report.preset.first" xml:space="preserve">
+    <value>📅 From the first record ({0})</value>
+  </data>
+  <data name="report.preset.last" xml:space="preserve">
+    <value>📅 Until the last one ({0})</value>
+  </data>
+  <data name="report.objects.what" xml:space="preserve">
+    <value>Which objects? Tick the ones you need, or “All”.</value>
+  </data>
+  <data name="report.objects.none" xml:space="preserve">
+    <value>There are no objects available to you.</value>
+  </data>
+  <data name="report.foremen.what" xml:space="preserve">
+    <value>Which foremen? Tick the ones you need, or “All”.</value>
+  </data>
+  <data name="report.foremen.none" xml:space="preserve">
+    <value>There are no foremen on those objects.</value>
+  </data>
+  <data name="report.multi.next" xml:space="preserve">
+    <value>“All” means no filter; “Done” uses the ticked ones.</value>
+  </data>
+  <data name="report.multi.hint" xml:space="preserve">
+    <value>Tick with a button, or press “All”.</value>
+  </data>
+  <data name="report.all" xml:space="preserve">
+    <value>🌐 All</value>
+  </data>
+  <data name="report.done" xml:space="preserve">
+    <value>▶ Done ({0})</value>
+  </data>
+  <data name="report.page.back" xml:space="preserve">
+    <value>⬅️</value>
+  </data>
+  <data name="report.page.next" xml:space="preserve">
+    <value>➡️</value>
+  </data>
+  <data name="report.choice.what" xml:space="preserve">
+    <value>Choose a value:</value>
+  </data>
+  <data name="report.choice.next" xml:space="preserve">
+    <value>Next — the remaining filters.</value>
+  </data>
+  <data name="report.choice.hint" xml:space="preserve">
+    <value>Choose with a button 👇</value>
+  </data>
+  <data name="report.yesno.what" xml:space="preserve">
+    <value>Yes or no?</value>
+  </data>
+  <data name="report.yesno.hint" xml:space="preserve">
+    <value>Choose “Yes” or “No”.</value>
+  </data>
+  <data name="report.yes" xml:space="preserve">
+    <value>✅ Yes</value>
+  </data>
+  <data name="report.no" xml:space="preserve">
+    <value>❌ No</value>
+  </data>
+  <data name="report.number.what" xml:space="preserve">
+    <value>Type a number.</value>
+  </data>
+  <data name="report.number.hint" xml:space="preserve">
+    <value>A number is needed, for example 100 or 12.5.</value>
+  </data>
+  <data name="report.text.what" xml:space="preserve">
+    <value>Type the text to search for.</value>
+  </data>
+  <data name="report.text.hint" xml:space="preserve">
+    <value>Text of up to 200 characters is needed.</value>
+  </data>
+  <data name="report.incident.what" xml:space="preserve">
+    <value>Type an incident code, for example EX-3F7K.</value>
+  </data>
+  <data name="report.incident.hint" xml:space="preserve">
+    <value>A code looks like EX-3F7K.</value>
+  </data>
+  <data name="report.skip" xml:space="preserve">
+    <value>⏭ Skip</value>
+  </data>
+  <data name="report.summary.what" xml:space="preserve">
+    <value>Check the filters:</value>
+  </data>
+  <data name="report.summary.next" xml:space="preserve">
+    <value>▶ — I run it · ✏️ — change · ❌ — cancel.</value>
+  </data>
+  <data name="report.summary.hint" xml:space="preserve">
+    <value>Choose with a button: ▶, ✏️ or ❌.</value>
+  </data>
+  <data name="report.run" xml:space="preserve">
+    <value>▶ Run</value>
+  </data>
+  <data name="report.edit" xml:space="preserve">
+    <value>✏️ Change</value>
+  </data>
+  <data name="report.cancel" xml:space="preserve">
+    <value>❌ Cancel</value>
+  </data>
+  <data name="report.cancelled" xml:space="preserve">
+    <value>Cancelled — the report was not run.</value>
+  </data>
+  <data name="report.empty" xml:space="preserve">
+    <value>There are no records for these filters. Change the period or the objects?</value>
+  </data>
+  <data name="report.failed" xml:space="preserve">
+    <value>The report did not run. The administrator already knows.</value>
+  </data>
+  <data name="report.timeout" xml:space="preserve">
+    <value>The report took too long. Try a narrower period.</value>
+  </data>
+  <data name="report.forbidden" xml:space="preserve">
+    <value>This report is no longer available to your role.</value>
+  </data>
+  <data name="report.gone" xml:space="preserve">
+    <value>That report is no longer available.</value>
+  </data>
+  <data name="report.done.next" xml:space="preserve">
+    <value>📄 PDF · 📊 Excel · 🔁 — run again with the same filters.</value>
+  </data>
+  <data name="report.rows" xml:space="preserve">
+    <value>Rows: {0}</value>
+  </data>
+  <data name="report.rows.truncated" xml:space="preserve">
+    <value>Rows: {0} (the first ones; the rest was cut)</value>
+  </data>
+  <data name="report.more" xml:space="preserve">
+    <value>… and {0} more</value>
+  </data>
+  <data name="report.preparing" xml:space="preserve">
+    <value>Preparing the file — it will arrive in a minute.</value>
+  </data>
+  <data name="report.format_unavailable" xml:space="preserve">
+    <value>That format is not available right now.</value>
+  </data>
+  <data name="report.filter.any_day" xml:space="preserve">
+    <value>any day</value>
+  </data>
+  <data name="report.filter.all_time" xml:space="preserve">
+    <value>all time</value>
+  </data>
+  <data name="report.filter.from" xml:space="preserve">
+    <value>from {0}</value>
+  </data>
+  <data name="report.filter.to" xml:space="preserve">
+    <value>until {0}</value>
+  </data>
+  <data name="report.filter.all_objects" xml:space="preserve">
+    <value>all objects</value>
+  </data>
+  <data name="report.filter.objects" xml:space="preserve">
+    <value>{0} objects</value>
+  </data>
+  <data name="report.filter.all_foremen" xml:space="preserve">
+    <value>all foremen</value>
+  </data>
+  <data name="report.filter.foremen" xml:space="preserve">
+    <value>{0} foremen</value>
+  </data>
+  <data name="core.report.incident" xml:space="preserve">
+    <value>🔎 Incident by code</value>
+  </data>
+  <data name="core.report.incident.about" xml:space="preserve">
+    <value>One error code and the whole chain of events around it.</value>
+  </data>
+  <data name="core.report.incident.code" xml:space="preserve">
+    <value>Type the code from the message, for example EX-3F7K.</value>
+  </data>
+  <data name="core.report.records_by_day" xml:space="preserve">
+    <value>📆 Records by day</value>
+  </data>
+  <data name="core.report.records_by_day.about" xml:space="preserve">
+    <value>How much each module recorded per day, how many people and objects, how many problems.</value>
+  </data>
+  <data name="core.report.drafts" xml:space="preserve">
+    <value>✍️ Unfinished conversations</value>
+  </data>
+  <data name="core.report.drafts.about" xml:space="preserve">
+    <value>Who is in the middle of a conversation with the bot right now, and for how long.</value>
+  </data>
+  <data name="app.home.title" xml:space="preserve">
+    <value>Workspace</value>
+  </data>
+  <data name="app.home.lead" xml:space="preserve">
+    <value>{0}, here is what you can open.</value>
+  </data>
+  <data name="app.home.nothing" xml:space="preserve">
+    <value>Nothing here for you yet — everything works in the chat.</value>
+  </data>
+  <data name="app.back.chat" xml:space="preserve">
+    <value>◀️ Back to the chat</value>
+  </data>
+  <data name="app.report.title" xml:space="preserve">
+    <value>Table</value>
+  </data>
+  <data name="app.report.pick" xml:space="preserve">
+    <value>Pick a report in the chat and press «🗂 Table» under the result.</value>
+  </data>
+  <data name="app.report.gone" xml:space="preserve">
+    <value>This report is no longer available. Run it again in the chat.</value>
+  </data>
+  <data name="app.report.empty" xml:space="preserve">
+    <value>Nothing matches these filters.</value>
+  </data>
+  <data name="app.report.truncated" xml:space="preserve">
+    <value>Not everything is shown: the report was cut at the row limit.</value>
+  </data>
+  <data name="report.table" xml:space="preserve">
+    <value>🗂 Table</value>
+  </data>
+  <data name="list.previous" xml:space="preserve">
+    <value>⬅️ Back</value>
+  </data>
+  <data name="list.next" xml:space="preserve">
+    <value>➡️ Next</value>
+  </data>
+  <data name="select.all" xml:space="preserve">
+    <value>All</value>
+  </data>
+  <data name="select.done" xml:space="preserve">
+    <value>✅ Done ({0})</value>
+  </data>
+  <data name="select.empty" xml:space="preserve">
+    <value>Nothing here yet.</value>
+  </data>
+  <data name="select.too_few" xml:space="preserve">
+    <value>Choose at least {0}.</value>
+  </data>
+  <data name="invite.accepted" xml:space="preserve">
+    <value>✅ {0} has joined the bot — your invitation was accepted.</value>
+  </data>
+  <data name="event.core.backup_done" xml:space="preserve">
+    <value>The database backup was written.</value>
+  </data>
+  <data name="event.core.backup_done.next" xml:space="preserve">
+    <value>Nothing to do — this is a service message.</value>
+  </data>
+  <data name="monitoring.core.backup_done" xml:space="preserve">
+    <value>Database backup</value>
+  </data>
+  <data name="event.core.backup_failed" xml:space="preserve">
+    <value>The database backup could not be written.</value>
+  </data>
+  <data name="event.core.backup_failed.next" xml:space="preserve">
+    <value>An administrator can already see this; tell them if it keeps happening.</value>
+  </data>
+  <data name="monitoring.core.backup_failed" xml:space="preserve">
+    <value>pg_dump failed — there is no copy for tonight; check disk space and database access</value>
+  </data>
+  <data name="chatid.what" xml:space="preserve">
+    <value>The id of this chat:</value>
+  </data>
+  <data name="chatid.next" xml:space="preserve">
+    <value>Copy it into Bots__Instances__main__MonitoringChatId in .env and restart the bot.</value>
+  </data>
+  <data name="event.core.bot_conflict" xml:space="preserve">
+    <value>The bot is temporarily unavailable.</value>
+  </data>
+  <data name="event.core.bot_conflict.next" xml:space="preserve">
+    <value>An administrator can already see this — try again in a few minutes.</value>
+  </data>
+  <data name="monitoring.core.bot_conflict" xml:space="preserve">
+    <value>Telegram answered 409: another process is polling this same token. If this is the cutover, stop the old container — this one takes over by itself</value>
+  </data>
+  <data name="flow.cannot_start" xml:space="preserve">
+    <value>That action could not be opened right now — staying on this screen.</value>
+  </data>
+  <data name="monitoring.invite" xml:space="preserve">
+    <value>You have been made an administrator. Join the monitoring group — that is where errors and the daily digest go:
+{0}
+The link works once and for 7 days.</value>
+  </data>
+  <data name="setting.draft.idle_minutes.description" xml:space="preserve">
+    <value>Minutes a half-filled draft may sit untouched before it is discarded and the person is returned to the menu with one line saying what was dropped.</value>
+  </data>
+  <data name="setting.clarification.reminder_minutes.description" xml:space="preserve">
+    <value>Minutes after which the bot repeats an unanswered question — once, and never again.</value>
+  </data>
+  <data name="setting.objects.per_page.description" xml:space="preserve">
+    <value>How many objects one page of the object picker shows (2 to 10). The rest are behind «▾ More…».</value>
+  </data>
+  <data name="setting.admin.contact_user_ids.description" xml:space="preserve">
+    <value>JSON list of system user ids (not Telegram ids) the bot names to a stranger whose phone it does not know, up to three. Empty means every administrator bound to Telegram.</value>
+  </data>
+  <data name="setting.confirm.expense_text.description" xml:space="preserve">
+    <value>Whether a foreman confirms an expense typed as text before it is written. Can be switched off for one object or one person.</value>
+  </data>
+  <data name="setting.confirm.expense_photo.description" xml:space="preserve">
+    <value>Whether a foreman confirms an expense recognised from a receipt photo before it is written. Can be switched off for one object or one person.</value>
+  </data>
+  <data name="setting.confirm.staffing.description" xml:space="preserve">
+    <value>Whether a foreman confirms the people-on-site report before it is submitted. Can be switched off for one object or one person.</value>
+  </data>
+  <data name="setting.confirm.request.description" xml:space="preserve">
+    <value>Whether a foreman confirms a materials request before it goes to the estimator. Can be switched off for one object or one person.</value>
+  </data>
+  <data name="setting.confirm.invoice.description" xml:space="preserve">
+    <value>Whether a foreman confirms a delivery reported without a document («✍️ No document») before it goes to the estimator; photos of a delivery note go with ✅ Send. Can be switched off for one object or one person.</value>
+  </data>
+  <data name="setting.access.module.expenses.description" xml:space="preserve">
+    <value>Whether foremen may use 🧾 Expenses. Off for a person removes it from their menu; off for an object hides that object in this module's picker. A person's setting beats the object's.</value>
+  </data>
+  <data name="setting.access.module.staffing.description" xml:space="preserve">
+    <value>Whether foremen may use 👷 People on site. Off for a person removes it from their menu; off for an object hides that object in this module's picker. A person's setting beats the object's.</value>
+  </data>
+  <data name="setting.access.module.materials.description" xml:space="preserve">
+    <value>Whether foremen may use 📦 Materials. Off for a person removes it from their menu; off for an object hides that object in this module's picker. A person's setting beats the object's.</value>
+  </data>
+  <data name="setting.expenses.auto_write_confidence.description" xml:space="preserve">
+    <value>Recognition confidence (0 to 1) from which an expense is written without confirmation. Below it the foreman confirms.</value>
+  </data>
+  <data name="setting.expenses.confirmation_margin.description" xml:space="preserve">
+    <value>Margin above the confidence threshold: a result that clears the threshold by less than this is still doubtful and is confirmed.</value>
+  </data>
+  <data name="setting.expenses.confirm_above_amount_kop.description" xml:space="preserve">
+    <value>Amount in kopecks above which an expense is always confirmed, whatever the recognition confidence (5000000 = 50 000 UAH).</value>
+  </data>
+  <data name="setting.expenses.total_mismatch_percent.description" xml:space="preserve">
+    <value>How many percent the sum of a receipt's lines may differ from its printed total before the receipt is doubtful.</value>
+  </data>
+  <data name="setting.expenses.cancel_window_minutes.description" xml:space="preserve">
+    <value>Minutes after writing during which a foreman may cancel his own expense with «↩️ Cancel». Can differ per object or person.</value>
+  </data>
+  <data name="setting.receipt.duplicate_window_days.description" xml:space="preserve">
+    <value>How many past days are searched for the same receipt, so one purchase is never written twice.</value>
+  </data>
+  <data name="setting.staffing.max_backdate_days.description" xml:space="preserve">
+    <value>How many days back a people-on-site report may be dated (0 — today only). Can differ per object or person.</value>
+  </data>
+  <data name="setting.staffing.cancel_window_minutes.description" xml:space="preserve">
+    <value>Minutes after submitting during which a foreman may cancel his own people-on-site report. Can differ per object or person.</value>
+  </data>
+  <data name="setting.materials.allow_unrequested.description" xml:space="preserve">
+    <value>Whether a delivery note may contain lines nobody requested. Off — such lines are refused with an explanation. Can differ per object or person.</value>
+  </data>
+  <data name="setting.materials.match_threshold.description" xml:space="preserve">
+    <value>How alike (0 to 1) a delivery-note name and a request line have to be for the bot to match them itself without asking the estimator.</value>
+  </data>
+  <data name="setting.office.auto_post.description" xml:space="preserve">
+    <value>Whether a delivery with nothing to argue about is posted the moment it is read, without waiting for the estimator. Off — the estimator posts every delivery.</value>
+  </data>
+  <data name="setting.office.allow_post_without_price.description" xml:space="preserve">
+    <value>Whether the estimator may post a delivery that has lines without a price.</value>
+  </data>
+  <data name="setting.module.max_handlers.description" xml:space="preserve">
+    <value>How many messages one module may handle at the same time. The rest wait in the queue.</value>
+  </data>
+  <data name="setting.module.max_heavy_ops.description" xml:space="preserve">
+    <value>How many heavy operations (photo and document recognition) one module may run at the same time. The next one waits.</value>
+  </data>
+  <data name="setting.dispatcher.max_handlers_total.description" xml:space="preserve">
+    <value>How many messages all modules together may handle at the same time.</value>
+  </data>
+  <data name="setting.flood.updates_per_10s.description" xml:space="preserve">
+    <value>How many messages in 10 seconds the bot accepts from one person; above it the person is asked to wait.</value>
+  </data>
+  <data name="setting.flood.photos_per_minute.description" xml:space="preserve">
+    <value>How many photos a minute the bot accepts from one person; above it the person is asked to wait.</value>
+  </data>
+  <data name="setting.flood.pending_heavy_per_user.description" xml:space="preserve">
+    <value>How many of one person's photos or documents may be in processing at once; the next is refused with a request to wait for the previous ones.</value>
+  </data>
+  <data name="setting.limits.photo_max_mb.description" xml:space="preserve">
+    <value>The largest photo, in megabytes, the bot accepts.</value>
+  </data>
+  <data name="setting.limits.photo_max_megapixels.description" xml:space="preserve">
+    <value>The largest photo, in megapixels, the bot accepts for recognition.</value>
+  </data>
+  <data name="setting.limits.document_max_mb.description" xml:space="preserve">
+    <value>The largest document (PDF, XLSX), in megabytes, the bot accepts.</value>
+  </data>
+  <data name="setting.limits.xlsx_max_rows.description" xml:space="preserve">
+    <value>The most rows a resource sheet (XLSX) may have to be imported; a longer file is refused.</value>
+  </data>
+  <data name="setting.notify.progress_after_seconds.description" xml:space="preserve">
+    <value>Seconds after a photo or document is accepted before the bot says «still working», when there is no result yet.</value>
+  </data>
+  <data name="setting.notify.coalesce_seconds.description" xml:space="preserve">
+    <value>Seconds that events about one record wait for each other so they arrive as one message (a rejection together with its reason, say).</value>
+  </data>
+  <data name="setting.notify.daily_summary.description" xml:space="preserve">
+    <value>Whether a person gets an evening summary of their day's records. Can be switched on for one person or one object.</value>
+  </data>
+  <data name="setting.notify.daily_summary_time.description" xml:space="preserve">
+    <value>What time (Kyiv) the evening summary goes out.</value>
+  </data>
+  <data name="setting.notify.admin_direct_errors.description" xml:space="preserve">
+    <value>Whether 🔴 errors are also sent privately to every administrator, in addition to the monitoring group.</value>
+  </data>
+  <data name="setting.approvals.stale_hours.description" xml:space="preserve">
+    <value>Hours without a decision after which a request or delivery note is stale: the deciders are reminded and the monitoring group is told.</value>
+  </data>
+  <data name="setting.approvals.role_chat.office.description" xml:space="preserve">
+    <value>Chat id of the estimators' group. When more than ten people are waiting to decide, cards go there as one summary instead of to each person. Empty — to each person privately.</value>
+  </data>
+  <data name="setting.files.buffer_keep_days.description" xml:space="preserve">
+    <value>How many days the local copy of a photo stays on the server after the file has reached Google Drive.</value>
+  </data>
+  <data name="setting.storage.min_free_mb_for_photos.description" xml:space="preserve">
+    <value>How many megabytes must stay free on the server's disk for the bot to accept new photos. Below it photos are refused and the monitoring group is told.</value>
+  </data>
+  <data name="setting.log.retention_days.description" xml:space="preserve">
+    <value>How many days the event log (📜 Logs) is kept. Older records are removed nightly.</value>
+  </data>
+  <data name="setting.tg_updates.retention_days.description" xml:space="preserve">
+    <value>How many days the updates received from Telegram are kept (a technical log).</value>
+  </data>
+  <data name="setting.jobs.retention_days.description" xml:space="preserve">
+    <value>How many days the history of background jobs is kept.</value>
+  </data>
+  <data name="setting.jobs.max_parallel.description" xml:space="preserve">
+    <value>How many background jobs may run at the same time.</value>
+  </data>
+  <data name="setting.notifications.retention_days.description" xml:space="preserve">
+    <value>How many days sent messages are kept in the outbox.</value>
+  </data>
+  <data name="setting.monitoring.level.description" xml:space="preserve">
+    <value>What reaches the monitoring group: errors — 🔴 errors only; standard — errors, warnings and the main events; verbose — everything.</value>
+  </data>
+  <data name="setting.monitoring.digest_time.description" xml:space="preserve">
+    <value>What time (Kyiv) the daily digest reaches the monitoring group.</value>
+  </data>
+  <data name="setting.ai.budget_usd.global.description" xml:space="preserve">
+    <value>Monthly limit on recognition (Claude) spend for all modules together, in dollars. 0 — accounting only, no cap.</value>
+  </data>
+  <data name="setting.ai.budget_usd.expenses.description" xml:space="preserve">
+    <value>Monthly limit on receipt recognition (Claude) spend for Expenses, in dollars. 0 — accounting only, no cap.</value>
+  </data>
+  <data name="setting.ai.budget_usd.materials.description" xml:space="preserve">
+    <value>Monthly limit on delivery-note recognition (Claude) spend for Materials, in dollars. 0 — accounting only, no cap.</value>
+  </data>
+  <data name="setting.monitoring.chat_id.description" xml:space="preserve">
+    <value>Id of the Telegram monitoring group that receives errors and the daily digest. Taken from .env (Bots__Instances__main__MonitoringChatId) on every start — change it there. To find it: add the bot to the group and send /chatid there. -1 = no group yet.</value>
+  </data>
+  <data name="setting.materials.invoice_max_pages.description" xml:space="preserve">
+    <value>How many photos a foreman can send in one submission of delivery notes for a request.</value>
+  </data>
+  <data name="setting.materials.foreman_sees_prices.description" xml:space="preserve">
+    <value>Whether the foreman sees the resource sheet prices on the request card.</value>
+  </data>
+  <data name="setting.materials.request_limit_kop.description" xml:space="preserve">
+    <value>The limit of one materials request in kopecks at the sheet prices; 0 means no limit. The estimator sets it per object (💰 Request limit); a request over it is marked ⚠️ on the estimator's card.</value>
+  </data>
+  <data name="app.reports.title" xml:space="preserve">
+    <value>📊 Reports</value>
+  </data>
+  <data name="app.reports.lead" xml:space="preserve">
+    <value>Pick a report.</value>
+  </data>
+  <data name="app.reports.nothing" xml:space="preserve">
+    <value>There are no reports for you here yet.</value>
+  </data>
+  <data name="app.search.placeholder" xml:space="preserve">
+    <value>Search the table</value>
+  </data>
+  <data name="app.search.all" xml:space="preserve">
+    <value>All fields</value>
+  </data>
+  <data name="app.search.found" xml:space="preserve">
+    <value>Found {0} of {1}</value>
+  </data>
+  <data name="app.search.page" xml:space="preserve">
+    <value>The search looks at this page of the table only.</value>
+  </data>
+</root>

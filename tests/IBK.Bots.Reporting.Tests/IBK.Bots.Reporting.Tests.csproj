@@ -1,0 +1,25 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!-- The two renderers written by hand in part 19: that the PDF is a PDF, that its Ukrainian text comes back out of
+       it as text, that the spreadsheet is a spreadsheet whose numbers are numbers, and that a thousand rows are drawn
+       in the time R10 allows. No database and no platform: a renderer is given a table and returns bytes. -->
+  <PropertyGroup>
+    <RootNamespace>IBK.Bots.Reporting.Tests</RootNamespace>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.NET.Test.Sdk" />
+    <PackageReference Include="xunit" />
+    <PackageReference Include="xunit.runner.visualstudio" PrivateAssets="all" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Using Include="Xunit" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\src\Platform\IBK.Bots.Core.Abstractions\IBK.Bots.Core.Abstractions.csproj" />
+    <ProjectReference Include="..\..\src\Platform\IBK.Bots.Reporting\IBK.Bots.Reporting.csproj" />
+  </ItemGroup>
+
+</Project>

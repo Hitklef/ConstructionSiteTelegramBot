@@ -1,0 +1,32 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!-- The Staffing module's tests (part 14): the name rules, the report flow and its date matrix against a real
+       PostgreSQL and the platform's fakes, the replace-and-keep semantics, "my records" and the cancel window, the
+       reminder kind, the report functions, and the module through the two contract suites. -->
+  <PropertyGroup>
+    <RootNamespace>IBK.Bots.Staffing.Tests</RootNamespace>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.Extensions.DependencyInjection" />
+    <PackageReference Include="Microsoft.NET.Test.Sdk" />
+    <PackageReference Include="Npgsql" />
+    <PackageReference Include="xunit" />
+    <PackageReference Include="xunit.runner.visualstudio" PrivateAssets="all" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Using Include="Xunit" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\src\Modules\IBK.Bots.Staffing.Domain\IBK.Bots.Staffing.Domain.csproj" />
+    <ProjectReference Include="..\..\src\Modules\IBK.Bots.Staffing.Application\IBK.Bots.Staffing.Application.csproj" />
+    <ProjectReference Include="..\..\src\Modules\IBK.Bots.Staffing.Infrastructure\IBK.Bots.Staffing.Infrastructure.csproj" />
+    <ProjectReference Include="..\..\src\Platform\IBK.Bots.Core.Abstractions\IBK.Bots.Core.Abstractions.csproj" />
+    <ProjectReference Include="..\..\src\Platform\IBK.Bots.Core\IBK.Bots.Core.csproj" />
+    <ProjectReference Include="..\..\src\Platform\IBK.Bots.Core.Data\IBK.Bots.Core.Data.csproj" />
+    <ProjectReference Include="..\IBK.Bots.Testing\IBK.Bots.Testing.csproj" />
+  </ItemGroup>
+
+</Project>

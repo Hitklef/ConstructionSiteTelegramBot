@@ -1,0 +1,35 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <RootNamespace>IBK.Bots.Ai.Tests</RootNamespace>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.Extensions.Configuration" />
+    <PackageReference Include="Microsoft.Extensions.DependencyInjection" />
+    <PackageReference Include="Microsoft.NET.Test.Sdk" />
+    <PackageReference Include="Npgsql" />
+    <PackageReference Include="xunit" />
+    <PackageReference Include="xunit.runner.visualstudio" PrivateAssets="all" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Using Include="Xunit" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <!-- The two golden images: a synthetic receipt and a synthetic invoice -->
+    <None Include="Assets\**" CopyToOutputDirectory="PreserveNewest" />
+    <!-- The echo task's template: a task without a prompt file is refused at start, so the test task has one -->
+    <EmbeddedResource Include="Prompts\**\*.md" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\src\Platform\IBK.Bots.Core.Abstractions\IBK.Bots.Core.Abstractions.csproj" />
+    <ProjectReference Include="..\..\src\Platform\IBK.Bots.Core\IBK.Bots.Core.csproj" />
+    <ProjectReference Include="..\..\src\Platform\IBK.Bots.Core.Data\IBK.Bots.Core.Data.csproj" />
+    <ProjectReference Include="..\..\src\Platform\IBK.Bots.Ai\IBK.Bots.Ai.csproj" />
+    <ProjectReference Include="..\IBK.Bots.Testing\IBK.Bots.Testing.csproj" />
+  </ItemGroup>
+
+</Project>

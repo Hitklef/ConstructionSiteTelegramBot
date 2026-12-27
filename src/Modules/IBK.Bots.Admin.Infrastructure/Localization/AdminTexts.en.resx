@@ -1,0 +1,1190 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence><xsd:element name="value" type="xsd:string" minOccurs="0" /></xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence><xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" /></xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="admin.menu" xml:space="preserve">
+    <value>⚙️ Admin</value>
+  </data>
+  <data name="admin.menu.title" xml:space="preserve">
+    <value>Admin panel</value>
+  </data>
+  <data name="admin.menu.what" xml:space="preserve">
+    <value>What are we doing?</value>
+  </data>
+  <data name="admin.menu.next" xml:space="preserve">
+    <value>Next — the section's screen.</value>
+  </data>
+  <data name="admin.menu.hint" xml:space="preserve">
+    <value>Pick a section with a button.</value>
+  </data>
+  <data name="admin.menu.objects" xml:space="preserve">
+    <value>🏗 Sites</value>
+  </data>
+  <data name="admin.menu.people" xml:space="preserve">
+    <value>👷 People</value>
+  </data>
+  <data name="admin.menu.access" xml:space="preserve">
+    <value>🔐 Access</value>
+  </data>
+  <data name="admin.menu.rules" xml:space="preserve">
+    <value>🔔 Reminders</value>
+  </data>
+  <data name="admin.menu.logs" xml:space="preserve">
+    <value>📜 Logs</value>
+  </data>
+  <data name="admin.menu.status" xml:space="preserve">
+    <value>📡 Status</value>
+  </data>
+  <data name="admin.menu.settings" xml:space="preserve">
+    <value>⚙️ Settings</value>
+  </data>
+  <data name="admin.none" xml:space="preserve">
+    <value>none</value>
+  </data>
+  <data name="admin.error.unknown" xml:space="preserve">
+    <value>That did not work. Try again.</value>
+  </data>
+  <data name="admin.error.users.phone_taken" xml:space="preserve">
+    <value>That phone already belongs to somebody else.</value>
+  </data>
+  <data name="admin.error.users.phone_invalid" xml:space="preserve">
+    <value>That does not look like a phone number.</value>
+  </data>
+  <data name="admin.error.users.not_found" xml:space="preserve">
+    <value>There is no such person.</value>
+  </data>
+  <data name="admin.error.users.role_unknown" xml:space="preserve">
+    <value>There is no such role.</value>
+  </data>
+  <data name="admin.error.objects.code_taken" xml:space="preserve">
+    <value>That code is already taken.</value>
+  </data>
+  <data name="admin.error.objects.code_invalid" xml:space="preserve">
+    <value>A code may contain letters, digits, "-" and "_".</value>
+  </data>
+  <data name="admin.error.objects.not_found" xml:space="preserve">
+    <value>There is no such site.</value>
+  </data>
+  <data name="admin.error.settings.unknown_key" xml:space="preserve">
+    <value>There is no such setting.</value>
+  </data>
+  <data name="admin.error.settings.value_invalid" xml:space="preserve">
+    <value>The value does not fit the type.</value>
+  </data>
+  <data name="admin.error.invites.already_bound" xml:space="preserve">
+    <value>This person has already started the bot.</value>
+  </data>
+  <data name="admin.error.invites.user_not_found" xml:space="preserve">
+    <value>There is no such person.</value>
+  </data>
+  <data name="admin.error.reminders.days_invalid" xml:space="preserve">
+    <value>Pick at least one day.</value>
+  </data>
+  <data name="admin.error.reminders.kind_unknown" xml:space="preserve">
+    <value>There is no such reminder kind.</value>
+  </data>
+  <data name="admin.objects.title" xml:space="preserve">
+    <value>Sites</value>
+  </data>
+  <data name="admin.objects.what" xml:space="preserve">
+    <value>Sites: {0}.</value>
+  </data>
+  <data name="admin.objects.next" xml:space="preserve">
+    <value>📋 All sites — the list in the Mini App: a row opens the site's form. ➕ New site — create one.</value>
+  </data>
+  <data name="admin.objects.hint" xml:space="preserve">
+    <value>The buttons at the bottom of the screen: 📋 — the list, ➕ — a new site.</value>
+  </data>
+  <data name="admin.objects.gone" xml:space="preserve">
+    <value>That site is gone.</value>
+  </data>
+  <data name="admin.objects.new" xml:space="preserve">
+    <value>➕ New site</value>
+  </data>
+  <data name="admin.objects.all" xml:space="preserve">
+    <value>📋 All sites</value>
+  </data>
+  <data name="admin.objects.edit" xml:space="preserve">
+    <value>✏️ Edit</value>
+  </data>
+  <data name="admin.objects.edit.title" xml:space="preserve">
+    <value>Changes</value>
+  </data>
+  <data name="admin.objects.edit.what" xml:space="preserve">
+    <value>{0} — check the changes.</value>
+  </data>
+  <data name="admin.objects.edit.next" xml:space="preserve">
+    <value>✅ Save — write it; ✏️ Edit at the bottom — open the form again; ❌ Cancel — no changes.</value>
+  </data>
+  <data name="admin.objects.edit.save" xml:space="preserve">
+    <value>✅ Save</value>
+  </data>
+  <data name="admin.objects.edit.hint" xml:space="preserve">
+    <value>Press ✅ Save or ❌ Cancel — or ✏️ Edit at the bottom of the screen.</value>
+  </data>
+  <data name="admin.objects.card.next" xml:space="preserve">
+    <value>✏️ Edit at the bottom of the screen opens the form — the name, the code, the foremen and the state.</value>
+  </data>
+  <data name="admin.objects.card.hint" xml:space="preserve">
+    <value>To change it — ✏️ Edit at the bottom of the screen.</value>
+  </data>
+  <data name="admin.objects.card.code" xml:space="preserve">
+    <value>Code: {0}</value>
+  </data>
+  <data name="admin.objects.card.active" xml:space="preserve">
+    <value>State: active</value>
+  </data>
+  <data name="admin.objects.card.archived" xml:space="preserve">
+    <value>State: archived</value>
+  </data>
+  <data name="admin.objects.card.foremen" xml:space="preserve">
+    <value>Foremen: {0}</value>
+  </data>
+  <data name="admin.objects.new.title" xml:space="preserve">
+    <value>New site</value>
+  </data>
+  <data name="admin.objects.new.name.hint" xml:space="preserve">
+    <value>A name is 2 to 200 characters.</value>
+  </data>
+  <data name="admin.objects.new.code.hint" xml:space="preserve">
+    <value>A code is 2-16 characters: letters, digits, "-", "_".</value>
+  </data>
+  <data name="admin.people.title" xml:space="preserve">
+    <value>People</value>
+  </data>
+  <data name="admin.people.what" xml:space="preserve">
+    <value>People: {0}.</value>
+  </data>
+  <data name="admin.people.next" xml:space="preserve">
+    <value>📋 All people — the list in the Mini App: a row opens the person's form. ➕ New person — add one.</value>
+  </data>
+  <data name="admin.people.hint" xml:space="preserve">
+    <value>The buttons at the bottom of the screen: 📋 — the list, ➕ — a new person.</value>
+  </data>
+  <data name="admin.people.gone" xml:space="preserve">
+    <value>That person is gone.</value>
+  </data>
+  <data name="admin.people.new" xml:space="preserve">
+    <value>➕ New person</value>
+  </data>
+  <data name="admin.people.all" xml:space="preserve">
+    <value>📋 All people</value>
+  </data>
+  <data name="admin.people.edit" xml:space="preserve">
+    <value>✏️ Edit</value>
+  </data>
+  <data name="admin.people.edit.title" xml:space="preserve">
+    <value>Changes</value>
+  </data>
+  <data name="admin.people.edit.what" xml:space="preserve">
+    <value>{0} — check the changes.</value>
+  </data>
+  <data name="admin.people.edit.next" xml:space="preserve">
+    <value>✅ Save — write it; ✏️ Edit at the bottom — open the form again; ❌ Cancel — no changes.</value>
+  </data>
+  <data name="admin.people.edit.save" xml:space="preserve">
+    <value>✅ Save</value>
+  </data>
+  <data name="admin.people.edit.hint" xml:space="preserve">
+    <value>Press ✅ Save or ❌ Cancel — or ✏️ Edit at the bottom of the screen.</value>
+  </data>
+  <data name="admin.people.invite" xml:space="preserve">
+    <value>📲 Invite</value>
+  </data>
+  <data name="admin.people.invite.again" xml:space="preserve">
+    <value>🔁 Send again</value>
+  </data>
+  <data name="admin.people.monitor" xml:space="preserve">
+    <value>🔗 Monitoring group link</value>
+  </data>
+  <data name="admin.people.invite.ready" xml:space="preserve">
+    <value>Pass this link on:
+{0}</value>
+  </data>
+  <data name="admin.people.invite.no_username" xml:space="preserve">
+    <value>The bot has not introduced itself to Telegram yet — the link appears after its first start.</value>
+  </data>
+  <data name="admin.people.monitor.queued" xml:space="preserve">
+    <value>The monitoring group link has been sent.</value>
+  </data>
+  <data name="admin.people.card.next" xml:space="preserve">
+    <value>✏️ Edit at the bottom of the screen opens the form — every field and the state are there.</value>
+  </data>
+  <data name="admin.people.card.hint" xml:space="preserve">
+    <value>Pick an action with a button.</value>
+  </data>
+  <data name="admin.people.card.phone" xml:space="preserve">
+    <value>Phone: {0}</value>
+  </data>
+  <data name="admin.people.card.active" xml:space="preserve">
+    <value>State: active</value>
+  </data>
+  <data name="admin.people.card.disabled" xml:space="preserve">
+    <value>State: switched off</value>
+  </data>
+  <data name="admin.people.card.objects" xml:space="preserve">
+    <value>Sites: {0}</value>
+  </data>
+  <data name="admin.people.card.bound" xml:space="preserve">
+    <value>Bot: joined</value>
+  </data>
+  <data name="admin.people.card.invited" xml:space="preserve">
+    <value>Bot: invited on {0}, has not joined yet</value>
+  </data>
+  <data name="admin.people.card.not_invited" xml:space="preserve">
+    <value>Bot: not invited yet</value>
+  </data>
+  <data name="admin.people.new.title" xml:space="preserve">
+    <value>New person</value>
+  </data>
+  <data name="admin.people.new.name.hint" xml:space="preserve">
+    <value>A name is 2 to 200 characters.</value>
+  </data>
+  <data name="admin.access.title" xml:space="preserve">
+    <value>Access</value>
+  </data>
+  <data name="admin.access.what" xml:space="preserve">
+    <value>Who sees expenses, staffing and materials.</value>
+  </data>
+  <data name="admin.access.next" xml:space="preserve">
+    <value>📋 All access — the modules in the Mini App: a row opens the module's access form.</value>
+  </data>
+  <data name="admin.access.hint" xml:space="preserve">
+    <value>Open 📋 All access at the bottom of the screen.</value>
+  </data>
+  <data name="admin.access.scope.what" xml:space="preserve">
+    <value>{0}: who the module is available to.</value>
+  </data>
+  <data name="admin.access.scope.next" xml:space="preserve">
+    <value>✏️ Edit at the bottom of the screen opens the form with every switch.</value>
+  </data>
+  <data name="admin.access.scope.hint" xml:space="preserve">
+    <value>Press ✏️ Edit at the bottom of the screen.</value>
+  </data>
+  <data name="admin.access.global.on" xml:space="preserve">
+    <value>Globally: on</value>
+  </data>
+  <data name="admin.access.global.off" xml:space="preserve">
+    <value>Globally: off</value>
+  </data>
+  <data name="admin.access.edit" xml:space="preserve">
+    <value>✏️ Edit</value>
+  </data>
+  <data name="admin.access.all" xml:space="preserve">
+    <value>📋 All access</value>
+  </data>
+  <data name="admin.access.edit.what" xml:space="preserve">
+    <value>{0} — check the access changes.</value>
+  </data>
+  <data name="admin.access.edit.next" xml:space="preserve">
+    <value>✅ Save — write it; ✏️ Edit at the bottom — the form again; ❌ Cancel — no changes. Changes apply from the next message.</value>
+  </data>
+  <data name="admin.access.edit.hint" xml:space="preserve">
+    <value>Press ✅ Save or ❌ Cancel — or ✏️ Edit at the bottom of the screen.</value>
+  </data>
+  <data name="admin.access.saved" xml:space="preserve">
+    <value>✅ Saved.</value>
+  </data>
+  <data name="admin.access.card.objects_on" xml:space="preserve">
+    <value>✅ Objects switched on: {0}</value>
+  </data>
+  <data name="admin.access.card.objects_off" xml:space="preserve">
+    <value>🚫 Objects switched off: {0}</value>
+  </data>
+  <data name="admin.access.card.people_on" xml:space="preserve">
+    <value>✅ Foremen switched on: {0}</value>
+  </data>
+  <data name="admin.access.card.people_off" xml:space="preserve">
+    <value>🚫 Foremen switched off: {0}</value>
+  </data>
+  <data name="admin.rules.title" xml:space="preserve">
+    <value>Reminders</value>
+  </data>
+  <data name="admin.rules.what" xml:space="preserve">
+    <value>Rules: {0}.</value>
+  </data>
+  <data name="admin.rules.next" xml:space="preserve">
+    <value>📋 All rules — the list in the Mini App: a row opens the rule (run, pause, remove). ➕ New rule — the form for a new one.</value>
+  </data>
+  <data name="admin.rules.hint" xml:space="preserve">
+    <value>The buttons at the bottom of the screen: 📋 — the list, ➕ — a new rule.</value>
+  </data>
+  <data name="admin.rules.deleted" xml:space="preserve">
+    <value>The rule is removed.</value>
+  </data>
+  <data name="admin.rules.gone" xml:space="preserve">
+    <value>This rule is no longer there — open the list again.</value>
+  </data>
+  <data name="admin.rules.status.what" xml:space="preserve">
+    <value>The rule and its new state:</value>
+  </data>
+  <data name="admin.rules.status.next" xml:space="preserve">
+    <value>✅ Save — write it; ✏️ Edit at the bottom — open the form again; ❌ Cancel — no changes.</value>
+  </data>
+  <data name="admin.rules.status.new" xml:space="preserve">
+    <value>New state: {0}</value>
+  </data>
+  <data name="admin.rules.status.hint" xml:space="preserve">
+    <value>✅ Save or ❌ Cancel — with the buttons under the card.</value>
+  </data>
+  <data name="admin.rules.status.saved" xml:space="preserve">
+    <value>The rule's state is saved.</value>
+  </data>
+  <data name="admin.rules.status.active" xml:space="preserve">
+    <value>✅ running</value>
+  </data>
+  <data name="admin.rules.status.paused" xml:space="preserve">
+    <value>⏸ paused</value>
+  </data>
+  <data name="admin.rules.status.deleted" xml:space="preserve">
+    <value>🗑 remove</value>
+  </data>
+  <data name="admin.rules.new" xml:space="preserve">
+    <value>➕ New rule</value>
+  </data>
+  <data name="admin.rules.all" xml:space="preserve">
+    <value>📋 All rules</value>
+  </data>
+  <data name="admin.rules.line" xml:space="preserve">
+    <value>{0} {1} · {2} · {3} · {4}</value>
+  </data>
+  <data name="admin.rules.new.title" xml:space="preserve">
+    <value>New rule</value>
+  </data>
+  <data name="admin.rules.kind.hint" xml:space="preserve">
+    <value>There is no such kind of reminder — open the form again.</value>
+  </data>
+  <data name="admin.rules.kind.staffing_missing" xml:space="preserve">
+    <value>Staffing report missing</value>
+  </data>
+  <data name="admin.rules.scope.hint" xml:space="preserve">
+    <value>Whom to remind — an object or a foreman; open the form again.</value>
+  </data>
+  <data name="admin.rules.scope.object" xml:space="preserve">
+    <value>🏗 Site</value>
+  </data>
+  <data name="admin.rules.scope.user" xml:space="preserve">
+    <value>👷 Foreman</value>
+  </data>
+  <data name="admin.rules.target.hint" xml:space="preserve">
+    <value>Pick the object or the foreman the rule is about in the form.</value>
+  </data>
+  <data name="admin.rules.time.hint" xml:space="preserve">
+    <value>The time in the form must look like 16:00.</value>
+  </data>
+  <data name="admin.rules.days.hint" xml:space="preserve">
+    <value>Tick at least one day in the form.</value>
+  </data>
+  <data name="admin.rules.days.every" xml:space="preserve">
+    <value>every day</value>
+  </data>
+  <data name="admin.rules.days.weekdays" xml:space="preserve">
+    <value>on weekdays</value>
+  </data>
+  <data name="admin.rules.day.1" xml:space="preserve">
+    <value>Mon</value>
+  </data>
+  <data name="admin.rules.day.2" xml:space="preserve">
+    <value>Tue</value>
+  </data>
+  <data name="admin.rules.day.3" xml:space="preserve">
+    <value>Wed</value>
+  </data>
+  <data name="admin.rules.day.4" xml:space="preserve">
+    <value>Thu</value>
+  </data>
+  <data name="admin.rules.day.5" xml:space="preserve">
+    <value>Fri</value>
+  </data>
+  <data name="admin.rules.day.6" xml:space="preserve">
+    <value>Sat</value>
+  </data>
+  <data name="admin.rules.day.7" xml:space="preserve">
+    <value>Sun</value>
+  </data>
+  <data name="admin.rules.confirm.next" xml:space="preserve">
+    <value>✅ Create — write the rule; ✏️ Edit at the bottom — open the form again; ❌ Cancel — no changes.</value>
+  </data>
+  <data name="admin.rules.confirm.hint" xml:space="preserve">
+    <value>Press ✅ Create or ❌ Cancel — or ✏️ Edit at the bottom of the screen.</value>
+  </data>
+  <data name="admin.rules.create" xml:space="preserve">
+    <value>✅ Create</value>
+  </data>
+  <data name="admin.rules.created" xml:space="preserve">
+    <value>✅ The rule is created.</value>
+  </data>
+  <data name="admin.rules.edit" xml:space="preserve">
+    <value>✏️ Edit</value>
+  </data>
+  <data name="admin.rules.summary.object" xml:space="preserve">
+    <value>To the foremen of {0} at {1} {2}, {3}.</value>
+  </data>
+  <data name="admin.rules.summary.user" xml:space="preserve">
+    <value>{0} at {1} {2}, {3}.</value>
+  </data>
+  <data name="admin.rules.only_missing" xml:space="preserve">
+    <value>only if nothing was sent</value>
+  </data>
+  <data name="admin.rules.always" xml:space="preserve">
+    <value>always</value>
+  </data>
+  <data name="admin.logs.title" xml:space="preserve">
+    <value>Logs</value>
+  </data>
+  <data name="admin.logs.what" xml:space="preserve">
+    <value>What are we looking for?</value>
+  </data>
+  <data name="admin.logs.next" xml:space="preserve">
+    <value>📋 Log — the latest warnings and errors in the Mini App; 🔎 By code — the record behind the code a person quoted.</value>
+  </data>
+  <data name="admin.logs.hint" xml:space="preserve">
+    <value>Pick with a button.</value>
+  </data>
+  <data name="admin.logs.by_code" xml:space="preserve">
+    <value>🔎 By code</value>
+  </data>
+  <data name="admin.logs.all" xml:space="preserve">
+    <value>📋 Log</value>
+  </data>
+  <data name="admin.logs.by_code.title" xml:space="preserve">
+    <value>Search by code</value>
+  </data>
+  <data name="admin.logs.by_code.what" xml:space="preserve">
+    <value>Write the code the person quoted — EX-3F7K, for example.</value>
+  </data>
+  <data name="admin.logs.by_code.next" xml:space="preserve">
+    <value>Next — the record itself.</value>
+  </data>
+  <data name="admin.logs.by_code.hint" xml:space="preserve">
+    <value>That does not look like a code. Example: EX-3F7K.</value>
+  </data>
+  <data name="admin.logs.by_code.none" xml:space="preserve">
+    <value>There is no record with that code.</value>
+  </data>
+  <data name="admin.logs.at" xml:space="preserve">
+    <value>When: {0}</value>
+  </data>
+  <data name="admin.logs.level" xml:space="preserve">
+    <value>Level: {0}</value>
+  </data>
+  <data name="admin.logs.module" xml:space="preserve">
+    <value>Module: {0}</value>
+  </data>
+  <data name="admin.logs.message" xml:space="preserve">
+    <value>What: {0}</value>
+  </data>
+  <data name="admin.logs.event" xml:space="preserve">
+    <value>Event: {0}</value>
+  </data>
+  <data name="admin.logs.exception" xml:space="preserve">
+    <value>Exception: {0}</value>
+  </data>
+  <data name="admin.logs.chain" xml:space="preserve">
+    <value>Chain ({0}):</value>
+  </data>
+  <data name="admin.settings.title" xml:space="preserve">
+    <value>Settings</value>
+  </data>
+  <data name="admin.settings.what" xml:space="preserve">
+    <value>Settings: {0}.</value>
+  </data>
+  <data name="admin.settings.next" xml:space="preserve">
+    <value>📋 All settings — the list in the Mini App: a row opens the key's form.</value>
+  </data>
+  <data name="admin.settings.hint" xml:space="preserve">
+    <value>Open 📋 All settings at the bottom of the screen.</value>
+  </data>
+  <data name="admin.settings.gone" xml:space="preserve">
+    <value>There is no such setting.</value>
+  </data>
+  <data name="admin.settings.card.value" xml:space="preserve">
+    <value>Value: {0}</value>
+  </data>
+  <data name="admin.settings.card.type" xml:space="preserve">
+    <value>Type: {0}</value>
+  </data>
+  <data name="admin.settings.card.overrides" xml:space="preserve">
+    <value>Overrides: {0}</value>
+  </data>
+  <data name="admin.settings.card.no_description" xml:space="preserve">
+    <value>Nobody has written a description for this key yet.</value>
+  </data>
+  <data name="admin.settings.card.next" xml:space="preserve">
+    <value>✏️ Change at the bottom of the screen opens the form.</value>
+  </data>
+  <data name="admin.settings.card.hint" xml:space="preserve">
+    <value>Press ✏️ Change at the bottom of the screen.</value>
+  </data>
+  <data name="admin.settings.edit" xml:space="preserve">
+    <value>✏️ Change</value>
+  </data>
+  <data name="admin.settings.all" xml:space="preserve">
+    <value>📋 All settings</value>
+  </data>
+  <data name="admin.settings.edit.what" xml:space="preserve">
+    <value>{0} — check the new value.</value>
+  </data>
+  <data name="admin.settings.edit.next" xml:space="preserve">
+    <value>✅ Save — write it; ✏️ Change at the bottom — the form again; ❌ Cancel — no changes.</value>
+  </data>
+  <data name="admin.settings.edit.new" xml:space="preserve">
+    <value>New value: {0}</value>
+  </data>
+  <data name="admin.settings.edit.hint" xml:space="preserve">
+    <value>Press ✅ Save or ❌ Cancel — or ✏️ Change at the bottom of the screen.</value>
+  </data>
+  <data name="admin.settings.saved" xml:space="preserve">
+    <value>✅ Saved.</value>
+  </data>
+  <data name="admin.settings.value.hint" xml:space="preserve">
+    <value>The value must be of type {0}. Open the form again.</value>
+  </data>
+  <data name="admin.status.title" xml:space="preserve">
+    <value>Status</value>
+  </data>
+  <data name="admin.status.what" xml:space="preserve">
+    <value>How the system is right now.</value>
+  </data>
+  <data name="admin.status.next" xml:space="preserve">
+    <value>Next — "◀️ Back".</value>
+  </data>
+  <data name="admin.status.ready" xml:space="preserve">
+    <value>Process: serving</value>
+  </data>
+  <data name="admin.status.not_ready" xml:space="preserve">
+    <value>Process: not ready ({0})</value>
+  </data>
+  <data name="admin.status.jobs" xml:space="preserve">
+    <value>Jobs: {0} queued, {1} failed, next at {2}</value>
+  </data>
+  <data name="admin.status.outbox" xml:space="preserve">
+    <value>Messages queued: {0}</value>
+  </data>
+  <data name="admin.status.approvals" xml:space="preserve">
+    <value>Decisions waiting: {0}</value>
+  </data>
+  <data name="admin.status.errors" xml:space="preserve">
+    <value>Errors in 24 hours: {0}</value>
+  </data>
+  <data name="admin.status.ai" xml:space="preserve">
+    <value>AI this month: ${0}</value>
+  </data>
+  <data name="admin.status.drafts" xml:space="preserve">
+    <value>Open conversations: {0}</value>
+  </data>
+  <data name="admin.status.degraded" xml:space="preserve">
+    <value>Degraded: {0}</value>
+  </data>
+  <data name="admin.status.drafts.title" xml:space="preserve">
+    <value>Who is mid-conversation:</value>
+  </data>
+  <data name="admin.status.draft" xml:space="preserve">
+    <value>{0} · {1} · since {2}</value>
+  </data>
+  <data name="admin.status.draft.stranger" xml:space="preserve">
+    <value>(not identified yet)</value>
+  </data>
+  <data name="admin.status.reset" xml:space="preserve">
+    <value>🧹 Reset: {0}</value>
+  </data>
+  <data name="admin.status.reset.done" xml:space="preserve">
+    <value>The conversation is cleared — they will see the menu.</value>
+  </data>
+  <data name="admin.status.reset.none" xml:space="preserve">
+    <value>That person is not in a conversation any more.</value>
+  </data>
+  <data name="admin.status.reset.gone" xml:space="preserve">
+    <value>That person is gone.</value>
+  </data>
+  <data name="admin.app.logs.title" xml:space="preserve">
+    <value>📜 Log</value>
+  </data>
+  <data name="admin.app.logs.lead" xml:space="preserve">
+    <value>The last {0} day(s). Tap a heading to sort.</value>
+  </data>
+  <data name="admin.app.logs.empty" xml:space="preserve">
+    <value>Nothing matches these filters.</value>
+  </data>
+  <data name="admin.app.logs.at" xml:space="preserve">
+    <value>When</value>
+  </data>
+  <data name="admin.app.logs.level" xml:space="preserve">
+    <value>Level</value>
+  </data>
+  <data name="admin.app.logs.module" xml:space="preserve">
+    <value>Module</value>
+  </data>
+  <data name="admin.app.logs.code" xml:space="preserve">
+    <value>Code</value>
+  </data>
+  <data name="admin.app.logs.message" xml:space="preserve">
+    <value>What happened</value>
+  </data>
+  <data name="admin.app.people.title" xml:space="preserve">
+    <value>👷 People</value>
+  </data>
+  <data name="admin.app.people.lead" xml:space="preserve">
+    <value>In total: {0}.</value>
+  </data>
+  <data name="admin.app.people.empty" xml:space="preserve">
+    <value>Nobody yet.</value>
+  </data>
+  <data name="admin.app.people.name" xml:space="preserve">
+    <value>Name</value>
+  </data>
+  <data name="admin.app.people.phone" xml:space="preserve">
+    <value>Phone</value>
+  </data>
+  <data name="admin.app.people.role" xml:space="preserve">
+    <value>Role</value>
+  </data>
+  <data name="admin.app.people.state" xml:space="preserve">
+    <value>State</value>
+  </data>
+  <data name="admin.app.people.objects" xml:space="preserve">
+    <value>Sites</value>
+  </data>
+  <data name="admin.app.people.working" xml:space="preserve">
+    <value>working</value>
+  </data>
+  <data name="admin.app.people.invited" xml:space="preserve">
+    <value>invited</value>
+  </data>
+  <data name="admin.app.people.disabled" xml:space="preserve">
+    <value>switched off</value>
+  </data>
+  <data name="admin.app.objects.title" xml:space="preserve">
+    <value>🏗 Sites</value>
+  </data>
+  <data name="admin.app.objects.lead" xml:space="preserve">
+    <value>In total: {0}.</value>
+  </data>
+  <data name="admin.app.objects.empty" xml:space="preserve">
+    <value>None yet.</value>
+  </data>
+  <data name="admin.app.form.submit" xml:space="preserve">
+    <value>Done → to the chat</value>
+  </data>
+  <data name="admin.app.form.required" xml:space="preserve">
+    <value>Fill in this field</value>
+  </data>
+  <data name="admin.app.form.note" xml:space="preserve">
+    <value>Nothing is saved until you confirm the card in the chat.</value>
+  </data>
+  <data name="admin.app.person.title" xml:space="preserve">
+    <value>New person</value>
+  </data>
+  <data name="admin.app.person.edit.title" xml:space="preserve">
+    <value>Editing a person</value>
+  </data>
+  <data name="admin.app.person.lead" xml:space="preserve">
+    <value>Fill in the fields and press the button at the bottom — the card appears in the chat.</value>
+  </data>
+  <data name="admin.app.person.name" xml:space="preserve">
+    <value>Full name</value>
+  </data>
+  <data name="admin.app.person.name.hint" xml:space="preserve">
+    <value>Last and first name, 2–200 characters</value>
+  </data>
+  <data name="admin.app.person.phone" xml:space="preserve">
+    <value>Phone</value>
+  </data>
+  <data name="admin.app.person.phone.hint" xml:space="preserve">
+    <value>+380501234567 or 0501234567</value>
+  </data>
+  <data name="admin.app.person.phone.optional" xml:space="preserve">
+    <value>Optional: the Telegram account is known</value>
+  </data>
+  <data name="admin.app.person.roles" xml:space="preserve">
+    <value>Roles</value>
+  </data>
+  <data name="admin.app.person.roles.hint" xml:space="preserve">
+    <value>At least one</value>
+  </data>
+  <data name="admin.app.person.objects" xml:space="preserve">
+    <value>Objects</value>
+  </data>
+  <data name="admin.app.person.objects.hint" xml:space="preserve">
+    <value>For a foreman and an estimator. With "all objects" above, no single ticks are needed</value>
+  </data>
+  <data name="admin.app.person.language" xml:space="preserve">
+    <value>Bot language</value>
+  </data>
+  <data name="admin.app.person.active" xml:space="preserve">
+    <value>Working (switch off to disable)</value>
+  </data>
+  <data name="admin.app.person.active.hint" xml:space="preserve">
+    <value>A disabled person does not see the bot; nothing is deleted.</value>
+  </data>
+  <data name="admin.app.object.title" xml:space="preserve">
+    <value>New object</value>
+  </data>
+  <data name="admin.app.object.edit.title" xml:space="preserve">
+    <value>Editing an object</value>
+  </data>
+  <data name="admin.app.object.lead" xml:space="preserve">
+    <value>Fill in the fields and press the button at the bottom — the card appears in the chat.</value>
+  </data>
+  <data name="admin.app.object.name" xml:space="preserve">
+    <value>Name</value>
+  </data>
+  <data name="admin.app.object.name.hint" xml:space="preserve">
+    <value>As it is known at work, 2–200 characters</value>
+  </data>
+  <data name="admin.app.object.code" xml:space="preserve">
+    <value>Code</value>
+  </data>
+  <data name="admin.app.object.code.hint" xml:space="preserve">
+    <value>Blank — made from the name. 2–16 Latin letters or digits, "-", "_"; request numbers are built from it</value>
+  </data>
+  <data name="admin.app.object.code.edit.hint" xml:space="preserve">
+    <value>2–16 Latin letters or digits, "-", "_". Request numbers are built from it</value>
+  </data>
+  <data name="admin.app.object.foremen" xml:space="preserve">
+    <value>Foremen</value>
+  </data>
+  <data name="admin.app.object.foremen.hint" xml:space="preserve">
+    <value>Who works on the object; 🌐 — works on every one anyway</value>
+  </data>
+  <data name="admin.app.object.active" xml:space="preserve">
+    <value>Working (switch off to archive)</value>
+  </data>
+  <data name="admin.app.object.active.hint" xml:space="preserve">
+    <value>An archived site leaves every choice; its history stays.</value>
+  </data>
+  <data name="admin.app.rule.title" xml:space="preserve">
+    <value>New reminder rule</value>
+  </data>
+  <data name="admin.app.rule.lead" xml:space="preserve">
+    <value>Fill in the fields and press the button at the bottom — the rule's sentence appears in the chat.</value>
+  </data>
+  <data name="admin.app.rule.kind" xml:space="preserve">
+    <value>What to remind about</value>
+  </data>
+  <data name="admin.app.rule.scope" xml:space="preserve">
+    <value>Whom</value>
+  </data>
+  <data name="admin.app.rule.scope.hint" xml:space="preserve">
+    <value>Every foreman of an object — or one person</value>
+  </data>
+  <data name="admin.app.rule.object" xml:space="preserve">
+    <value>Object (when "Object")</value>
+  </data>
+  <data name="admin.app.rule.user" xml:space="preserve">
+    <value>Foreman (when "Foreman")</value>
+  </data>
+  <data name="admin.app.rule.time" xml:space="preserve">
+    <value>Time</value>
+  </data>
+  <data name="admin.app.rule.time.hint" xml:space="preserve">
+    <value>HH:mm, e.g. 16:00</value>
+  </data>
+  <data name="admin.app.rule.days" xml:space="preserve">
+    <value>Days</value>
+  </data>
+  <data name="admin.app.rule.only_missing.hint" xml:space="preserve">
+    <value>Whoever has already sent it is not reminded</value>
+  </data>
+  <data name="admin.app.rule.status" xml:space="preserve">
+    <value>State</value>
+  </data>
+  <data name="admin.app.rule.status.hint" xml:space="preserve">
+    <value>«Remove» is a state: the rule leaves the list, its history stays.</value>
+  </data>
+  <data name="admin.app.rule.edit.title" xml:space="preserve">
+    <value>Rule</value>
+  </data>
+  <data name="admin.app.rules.title" xml:space="preserve">
+    <value>Reminders</value>
+  </data>
+  <data name="admin.app.rules.lead" xml:space="preserve">
+    <value>Rules: {0}. A row opens the rule.</value>
+  </data>
+  <data name="admin.app.rules.state" xml:space="preserve">
+    <value>State</value>
+  </data>
+  <data name="admin.app.rules.target" xml:space="preserve">
+    <value>For</value>
+  </data>
+  <data name="admin.app.rules.empty" xml:space="preserve">
+    <value>No rules yet — ➕ New rule in the chat.</value>
+  </data>
+  <data name="admin.app.setting.title" xml:space="preserve">
+    <value>Setting</value>
+  </data>
+  <data name="admin.app.setting.key" xml:space="preserve">
+    <value>Key</value>
+  </data>
+  <data name="admin.app.setting.value" xml:space="preserve">
+    <value>Value</value>
+  </data>
+  <data name="admin.app.setting.value.hint" xml:space="preserve">
+    <value>Type: {0}</value>
+  </data>
+  <data name="admin.app.settings.title" xml:space="preserve">
+    <value>Settings</value>
+  </data>
+  <data name="admin.app.settings.lead" xml:space="preserve">
+    <value>Keys: {0}. A row opens the key's form.</value>
+  </data>
+  <data name="admin.app.settings.overrides" xml:space="preserve">
+    <value>Overrides</value>
+  </data>
+  <data name="admin.app.settings.about" xml:space="preserve">
+    <value>What it is</value>
+  </data>
+  <data name="admin.app.settings.empty" xml:space="preserve">
+    <value>The settings catalogue is empty.</value>
+  </data>
+  <data name="admin.app.access.title" xml:space="preserve">
+    <value>Access</value>
+  </data>
+  <data name="admin.app.access.lead" xml:space="preserve">
+    <value>The switch — for everybody; the lists — the exceptions by object and by foreman. A row ticked nowhere follows the default.</value>
+  </data>
+  <data name="admin.app.access.list.lead" xml:space="preserve">
+    <value>A row opens the module's access form.</value>
+  </data>
+  <data name="admin.app.access.on" xml:space="preserve">
+    <value>on</value>
+  </data>
+  <data name="admin.app.access.off" xml:space="preserve">
+    <value>off</value>
+  </data>
+  <data name="admin.app.access.module" xml:space="preserve">
+    <value>Module</value>
+  </data>
+  <data name="admin.app.access.global" xml:space="preserve">
+    <value>On for everybody</value>
+  </data>
+  <data name="admin.app.access.global.hint" xml:space="preserve">
+    <value>Applies wherever there is no exception below</value>
+  </data>
+  <data name="admin.app.access.objects_on" xml:space="preserve">
+    <value>✅ On at objects</value>
+  </data>
+  <data name="admin.app.access.objects_off" xml:space="preserve">
+    <value>🚫 Off at objects</value>
+  </data>
+  <data name="admin.app.access.people_on" xml:space="preserve">
+    <value>✅ On for foremen</value>
+  </data>
+  <data name="admin.app.access.people.hint" xml:space="preserve">
+    <value>A person's setting beats the object's</value>
+  </data>
+  <data name="admin.app.access.people_off" xml:space="preserve">
+    <value>🚫 Off for foremen</value>
+  </data>
+  <data name="admin.app.objects.name" xml:space="preserve">
+    <value>Name</value>
+  </data>
+  <data name="admin.app.objects.code" xml:space="preserve">
+    <value>Code</value>
+  </data>
+  <data name="admin.app.objects.state" xml:space="preserve">
+    <value>State</value>
+  </data>
+  <data name="admin.app.objects.foremen" xml:space="preserve">
+    <value>Foremen</value>
+  </data>
+  <data name="admin.app.objects.active" xml:space="preserve">
+    <value>active</value>
+  </data>
+  <data name="admin.app.objects.archived" xml:space="preserve">
+    <value>archived</value>
+  </data>
+  <data name="admin.event.object_created" xml:space="preserve">
+    <value>Site created</value>
+  </data>
+  <data name="admin.event.person_created" xml:space="preserve">
+    <value>Person created</value>
+  </data>
+  <data name="admin.event.invite_issued" xml:space="preserve">
+    <value>Invitation issued</value>
+  </data>
+  <data name="admin.event.access_changed" xml:space="preserve">
+    <value>Access changed</value>
+  </data>
+  <data name="admin.event.setting_changed" xml:space="preserve">
+    <value>Setting changed</value>
+  </data>
+  <data name="admin.event.rule_created" xml:space="preserve">
+    <value>Reminder rule created</value>
+  </data>
+  <data name="admin.event.draft_reset" xml:space="preserve">
+    <value>Conversation reset</value>
+  </data>
+  <data name="admin.monitoring.object_created" xml:space="preserve">
+    <value>🏗 New site</value>
+  </data>
+  <data name="admin.monitoring.person_created" xml:space="preserve">
+    <value>👷 New person</value>
+  </data>
+  <data name="admin.monitoring.invite_issued" xml:space="preserve">
+    <value>📲 Invitation</value>
+  </data>
+  <data name="admin.monitoring.access_changed" xml:space="preserve">
+    <value>🔐 Access changed</value>
+  </data>
+  <data name="admin.monitoring.setting_changed" xml:space="preserve">
+    <value>⚙️ Setting changed</value>
+  </data>
+  <data name="admin.monitoring.rule_created" xml:space="preserve">
+    <value>🔔 New rule</value>
+  </data>
+  <data name="admin.monitoring.draft_reset" xml:space="preserve">
+    <value>🧹 Conversation reset</value>
+  </data>
+  <data name="admin.form.empty" xml:space="preserve">
+    <value>—</value>
+  </data>
+  <data name="admin.people.saved" xml:space="preserve">
+    <value>✅ Saved.</value>
+  </data>
+  <data name="admin.people.card.roles" xml:space="preserve">
+    <value>Roles: {0}</value>
+  </data>
+  <data name="admin.people.card.all_objects" xml:space="preserve">
+    <value>🌐 all (new ones too)</value>
+  </data>
+  <data name="admin.people.card.self" xml:space="preserve">
+    <value>This is you. Everything on the card can be changed except your own admin role and switch-off — another administrator does that.</value>
+  </data>
+  <data name="admin.people.phone.hint" xml:space="preserve">
+    <value>That does not look like a phone number. Example: +380501234567.</value>
+  </data>
+  <data name="admin.people.objects.all" xml:space="preserve">
+    <value>🌐 All sites (new ones too)</value>
+  </data>
+  <data name="admin.people.objects.all.about" xml:space="preserve">
+    <value>«All» is every site, the ones added later too. Such a person gets no reminders about single sites.</value>
+  </data>
+  <data name="admin.people.form.what" xml:space="preserve">
+    <value>Check the card. Roles — with the buttons below; the other fields — ✏️ Edit at the bottom of the screen.</value>
+  </data>
+  <data name="admin.people.form.next" xml:space="preserve">
+    <value>✅ Create — when everything is right; ❌ Cancel — leave without changes.</value>
+  </data>
+  <data name="admin.people.form.name" xml:space="preserve">
+    <value>👤 Name: {0}</value>
+  </data>
+  <data name="admin.people.form.phone" xml:space="preserve">
+    <value>📞 Phone: {0}</value>
+  </data>
+  <data name="admin.people.form.phone.optional" xml:space="preserve">
+    <value>— (optional, the account is known)</value>
+  </data>
+  <data name="admin.people.form.telegram.contact" xml:space="preserve">
+    <value>✈️ Telegram: joins at once {0}</value>
+  </data>
+  <data name="admin.people.form.telegram.invite" xml:space="preserve">
+    <value>✈️ Telegram: an invitation — on the card after saving{0}</value>
+  </data>
+  <data name="admin.people.form.roles" xml:space="preserve">
+    <value>🎭 Roles: {0}</value>
+  </data>
+  <data name="admin.people.form.objects" xml:space="preserve">
+    <value>🏗 Sites: {0}</value>
+  </data>
+  <data name="admin.people.form.cancel" xml:space="preserve">
+    <value>❌ Cancel</value>
+  </data>
+  <data name="admin.people.form.phone_taken" xml:space="preserve">
+    <value>«{0}» already has this number. Open that card in the list — or send another number.</value>
+  </data>
+  <data name="admin.people.form.telegram_taken" xml:space="preserve">
+    <value>This Telegram account is already bound to «{0}».</value>
+  </data>
+  <data name="admin.people.form.user_filled" xml:space="preserve">
+    <value>✅ Taken from Telegram: the name and the account are filled in. The phone may be left out.</value>
+  </data>
+  <data name="admin.people.form.need_name" xml:space="preserve">
+    <value>Send the name first.</value>
+  </data>
+  <data name="admin.people.form.need_phone" xml:space="preserve">
+    <value>Send the phone number first.</value>
+  </data>
+  <data name="admin.people.form.need_role" xml:space="preserve">
+    <value>Tick at least one role.</value>
+  </data>
+  <data name="admin.people.created.invite" xml:space="preserve">
+    <value>✅ Added. Send them an invitation with 📲 Invite.</value>
+  </data>
+  <data name="admin.people.created.bound" xml:space="preserve">
+    <value>✅ Added and bound to their Telegram — they see their menu as soon as they open the bot.</value>
+  </data>
+  <data name="admin.objects.saved" xml:space="preserve">
+    <value>✅ Saved.</value>
+  </data>
+  <data name="admin.objects.created" xml:space="preserve">
+    <value>✅ Site created.</value>
+  </data>
+  <data name="admin.objects.form.what" xml:space="preserve">
+    <value>Check and press ✅ Create. To change something — ✏️ Edit at the bottom of the screen.</value>
+  </data>
+  <data name="admin.objects.form.next" xml:space="preserve">
+    <value>❌ Cancel — leave without changes.</value>
+  </data>
+  <data name="admin.objects.form.name" xml:space="preserve">
+    <value>🏗 Name: {0}</value>
+  </data>
+  <data name="admin.objects.form.code" xml:space="preserve">
+    <value>🔤 Code: {0}</value>
+  </data>
+  <data name="admin.objects.form.code.auto" xml:space="preserve">
+    <value>🔤 Code: {0} (from the name)</value>
+  </data>
+  <data name="admin.objects.form.numbers" xml:space="preserve">
+    <value>🔢 Request numbers: {0}…</value>
+  </data>
+  <data name="admin.objects.form.foremen" xml:space="preserve">
+    <value>👷 Foremen: {0}</value>
+  </data>
+  <data name="admin.objects.form.create" xml:space="preserve">
+    <value>✅ Create</value>
+  </data>
+  <data name="admin.objects.form.cancel" xml:space="preserve">
+    <value>❌ Cancel</value>
+  </data>
+  <data name="admin.objects.form.open" xml:space="preserve">
+    <value>✏️ Fill in the form</value>
+  </data>
+  <data name="admin.objects.form.ask" xml:space="preserve">
+    <value>Fill in the new object's form — the button at the bottom of the screen.</value>
+  </data>
+  <data name="admin.objects.form.ask.no_app" xml:space="preserve">
+    <value>A new object is created through the Mini App form.</value>
+  </data>
+  <data name="admin.objects.form.ask.next" xml:space="preserve">
+    <value>Next — the new object's card and ✅ Create.</value>
+  </data>
+  <data name="admin.objects.form.ask.hint" xml:space="preserve">
+    <value>Press ✏️ Fill in the form at the bottom of the screen.</value>
+  </data>
+  <data name="admin.objects.form.hint" xml:space="preserve">
+    <value>Press ✅ Create or ❌ Cancel — or ✏️ Edit at the bottom of the screen.</value>
+  </data>
+  <data name="admin.objects.form.form_filled" xml:space="preserve">
+    <value>✅ Filled in from the form.</value>
+  </data>
+  <data name="admin.objects.form.name_taken" xml:space="preserve">
+    <value>«{0}» already exists (code {1}). Send another name.</value>
+  </data>
+  <data name="admin.objects.form.code_taken" xml:space="preserve">
+    <value>Code {0} already belongs to «{1}». Send another code.</value>
+  </data>
+  <data name="admin.objects.form.need_name" xml:space="preserve">
+    <value>Send the name first.</value>
+  </data>
+  <data name="admin.objects.form.no_code" xml:space="preserve">
+    <value>No code could be made from the name — send one: 2–16 Latin letters or digits.</value>
+  </data>
+  <data name="admin.error.users.roles_empty" xml:space="preserve">
+    <value>A person keeps at least one role. To take somebody out of the bot, switch them off.</value>
+  </data>
+  <data name="admin.error.users.cannot_drop_own_admin" xml:space="preserve">
+    <value>You cannot take away your own admin role — another administrator can.</value>
+  </data>
+  <data name="admin.error.users.cannot_disable_self" xml:space="preserve">
+    <value>You cannot switch yourself off — another administrator can.</value>
+  </data>
+  <data name="admin.error.users.telegram_taken" xml:space="preserve">
+    <value>This Telegram account is already bound to someone else.</value>
+  </data>
+  <data name="admin.error.objects.name_taken" xml:space="preserve">
+    <value>A site with this name already exists.</value>
+  </data>
+  <data name="admin.event.roles_changed" xml:space="preserve">
+    <value>Roles changed</value>
+  </data>
+  <data name="admin.monitoring.roles_changed" xml:space="preserve">
+    <value>🎭 Roles changed</value>
+  </data>
+  <data name="admin.people.form.pick" xml:space="preserve">
+    <value>📇 Pick in Telegram</value>
+  </data>
+  <data name="admin.people.form.manual" xml:space="preserve">
+    <value>✏️ Enter by hand</value>
+  </data>
+  <data name="admin.people.form.ask" xml:space="preserve">
+    <value>Pick the person from your Telegram contacts — or fill in the form by hand. Both buttons are at the bottom of the screen.</value>
+  </data>
+  <data name="admin.people.form.ask.pick_only" xml:space="preserve">
+    <value>Pick the person from your Telegram contacts — the button at the bottom of the screen.</value>
+  </data>
+  <data name="admin.people.form.ask.next" xml:space="preserve">
+    <value>Next — the new person's card: roles, a check, ✅ Create.</value>
+  </data>
+  <data name="admin.people.form.ask.hint" xml:space="preserve">
+    <value>Press a button at the bottom of the screen: 📇 Pick in Telegram or ✏️ Enter by hand.</value>
+  </data>
+  <data name="admin.people.form.hint" xml:space="preserve">
+    <value>Tick the roles with the buttons under the card, then ✅ Create; ✏️ Edit at the bottom opens the form.</value>
+  </data>
+  <data name="admin.people.form.create" xml:space="preserve">
+    <value>✅ Create</value>
+  </data>
+  <data name="admin.people.form.form_filled" xml:space="preserve">
+    <value>✅ Filled in from the form.</value>
+  </data>
+  <data name="admin.form.cancelled" xml:space="preserve">
+    <value>Cancelled — nothing was saved.</value>
+  </data>
+  <data name="admin.form.no_app" xml:space="preserve">
+    <value>⚠️ The Mini App is not published, so the forms are unavailable (runbook §6).</value>
+  </data>
+  <data name="admin.form.unreadable" xml:space="preserve">
+    <value>The form could not be read. Open it again and send it.</value>
+  </data>
+  <data name="admin.menu.me" xml:space="preserve">
+    <value>👤 My profile</value>
+  </data>
+  <data name="admin.people.card.language" xml:space="preserve">
+    <value>Language: {0}</value>
+  </data>
+</root>

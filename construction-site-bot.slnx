@@ -1,0 +1,40 @@
+<Solution>
+  <Folder Name="/Platform/">
+    <Project Path="src/Platform/IBK.Bots.Core.Abstractions/IBK.Bots.Core.Abstractions.csproj" />
+    <Project Path="src/Platform/IBK.Bots.Core/IBK.Bots.Core.csproj" />
+    <Project Path="src/Platform/IBK.Bots.Core.Data/IBK.Bots.Core.Data.csproj" />
+    <Project Path="src/Platform/IBK.Bots.Telegram/IBK.Bots.Telegram.csproj" />
+    <Project Path="src/Platform/IBK.Bots.Ai/IBK.Bots.Ai.csproj" />
+    <Project Path="src/Platform/IBK.Bots.MiniApp/IBK.Bots.MiniApp.csproj" />
+    <Project Path="src/Platform/IBK.Bots.Reporting/IBK.Bots.Reporting.csproj" />
+    <Project Path="src/Platform/IBK.Bots.Host/IBK.Bots.Host.csproj" />
+  </Folder>
+  <Folder Name="/Modules/">
+    <Project Path="src/Modules/IBK.Bots.Expenses.Application/IBK.Bots.Expenses.Application.csproj" />
+    <Project Path="src/Modules/IBK.Bots.Admin.Infrastructure/IBK.Bots.Admin.Infrastructure.csproj" />
+    <Project Path="src/Modules/IBK.Bots.Expenses.Infrastructure/IBK.Bots.Expenses.Infrastructure.csproj" />
+    <Project Path="src/Modules/IBK.Bots.Materials.Application/IBK.Bots.Materials.Application.csproj" />
+    <Project Path="src/Modules/IBK.Bots.Materials.Domain/IBK.Bots.Materials.Domain.csproj" />
+    <Project Path="src/Modules/IBK.Bots.Materials.Infrastructure/IBK.Bots.Materials.Infrastructure.csproj" />
+    <Project Path="src/Modules/IBK.Bots.Office.Application/IBK.Bots.Office.Application.csproj" />
+    <Project Path="src/Modules/IBK.Bots.Office.Infrastructure/IBK.Bots.Office.Infrastructure.csproj" />
+    <Project Path="src/Modules/IBK.Bots.Staffing.Application/IBK.Bots.Staffing.Application.csproj" />
+    <Project Path="src/Modules/IBK.Bots.Staffing.Domain/IBK.Bots.Staffing.Domain.csproj" />
+    <Project Path="src/Modules/IBK.Bots.Staffing.Infrastructure/IBK.Bots.Staffing.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/Tests/">
+    <Project Path="tests/IBK.Bots.Admin.Tests/IBK.Bots.Admin.Tests.csproj" />
+    <Project Path="tests/IBK.Bots.Ai.Tests/IBK.Bots.Ai.Tests.csproj" />
+    <Project Path="tests/IBK.Bots.Core.Data.Tests/IBK.Bots.Core.Data.Tests.csproj" />
+    <Project Path="tests/IBK.Bots.Core.Tests/IBK.Bots.Core.Tests.csproj" />
+    <Project Path="tests/IBK.Bots.Expenses.Tests/IBK.Bots.Expenses.Tests.csproj" />
+    <Project Path="tests/IBK.Bots.Materials.Tests/IBK.Bots.Materials.Tests.csproj" />
+    <Project Path="tests/IBK.Bots.Office.Tests/IBK.Bots.Office.Tests.csproj" />
+    <Project Path="tests/IBK.Bots.MiniApp.Tests/IBK.Bots.MiniApp.Tests.csproj" />
+    <Project Path="tests/IBK.Bots.Reporting.Tests/IBK.Bots.Reporting.Tests.csproj" />
+    <Project Path="tests/IBK.Bots.Host.Tests/IBK.Bots.Host.Tests.csproj" />
+    <Project Path="tests/IBK.Bots.Security.Tests/IBK.Bots.Security.Tests.csproj" />
+    <Project Path="tests/IBK.Bots.Staffing.Tests/IBK.Bots.Staffing.Tests.csproj" />
+    <Project Path="tests/IBK.Bots.Testing/IBK.Bots.Testing.csproj" />
+  </Folder>
+</Solution>

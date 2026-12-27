@@ -1,0 +1,1741 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence><xsd:element name="value" type="xsd:string" minOccurs="0" /></xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence><xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" /></xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+      <data name="materials.menu" xml:space="preserve">
+    <value>📦 Materials</value>
+  </data>
+  <data name="materials.action.title" xml:space="preserve">
+    <value>📦 Materials</value>
+  </data>
+  <data name="materials.action" xml:space="preserve">
+    <value>What are we doing on «{0}»?</value>
+  </data>
+  <data name="materials.action.next" xml:space="preserve">
+    <value>➕ — ask for materials, 📄 — send a delivery note, 📋 — what became of the requests.</value>
+  </data>
+  <data name="materials.action.hint" xml:space="preserve">
+    <value>The buttons below 👇</value>
+  </data>
+  <data name="materials.action.new" xml:space="preserve">
+    <value>➕ New request</value>
+  </data>
+  <data name="materials.action.statuses" xml:space="preserve">
+    <value>📋 Request status</value>
+  </data>
+  <data name="materials.items.title" xml:space="preserve">
+    <value>🧾 Items</value>
+  </data>
+  <data name="materials.items" xml:space="preserve">
+    <value>Write what you need in one message:
+• by sheet number: 12 50. 15 200
+• or in words: reinforced tape 10 pcs
+Separate positions with a full stop and a space; a fraction takes a comma (6 1,5).</value>
+  </data>
+  <data name="materials.items.next" xml:space="preserve">
+    <value>Next comes a card with names and balances — you can fix it there.</value>
+  </data>
+  <data name="materials.items.hint" xml:space="preserve">
+    <value>Write at least one item — «number quantity» or in words.</value>
+  </data>
+  <data name="materials.items.sheet" xml:space="preserve">
+    <value>📖 From the sheet ({0})</value>
+  </data>
+  <data name="materials.items.sheet.none" xml:space="preserve">
+    <value>This object has no resource sheet yet — write in words, that is fine.</value>
+  </data>
+  <data name="materials.items.too_many" xml:space="preserve">
+    <value>Too many items — {0} at most per request. Send two.</value>
+  </data>
+  <data name="materials.items.pick" xml:space="preserve">
+    <value>Item {0} of {1}. Write the number and the quantity, for example «{2} 10».</value>
+  </data>
+  <data name="materials.card.where" xml:space="preserve">
+    <value>→ request for object «{0}»</value>
+  </data>
+  <data name="materials.card.position" xml:space="preserve">
+    <value>{0}) {1} — {2} {3}</value>
+  </data>
+  <data name="materials.card.unknown" xml:space="preserve">
+    <value>{0}) ❓ no. {1} — not in the sheet</value>
+  </data>
+  <data name="materials.card.off_sheet" xml:space="preserve">
+    <value>🔴 off the sheet</value>
+  </data>
+  <data name="materials.card.over_plan" xml:space="preserve">
+    <value>⚠️ more than is left ({0})</value>
+  </data>
+  <data name="materials.card.left" xml:space="preserve">
+    <value>{0} left</value>
+  </data>
+  <data name="materials.card.no_unit" xml:space="preserve">
+    <value>❓ no unit given</value>
+  </data>
+  <data name="materials.card.duplicate" xml:space="preserve">
+    <value>⚠️ the number repeats</value>
+  </data>
+  <data name="materials.card.bad_qty" xml:space="preserve">
+    <value>❓ the quantity makes no sense</value>
+  </data>
+  <data name="materials.items.unknown" xml:space="preserve">
+    <value>❓ not in the sheet: {0}. Rewrite these in words or leave them out.</value>
+  </data>
+  <data name="materials.items.bad_qty" xml:space="preserve">
+    <value>❓ the quantity makes no sense in: {0}. Write «number quantity» — for example «12 50» — or in words: «cement 10 bags».</value>
+  </data>
+  <data name="materials.items.bad_unit" xml:space="preserve">
+    <value>❓ a different unit: {0}. Write it in the sheet's unit, or just «number quantity».</value>
+  </data>
+  <data name="materials.items.bad_unit.line" xml:space="preserve">
+    <value>№{0} is in {1} in the sheet</value>
+  </data>
+  <data name="materials.result.created" xml:space="preserve">
+    <value>Request {0} is with the estimator</value>
+  </data>
+  <data name="materials.result.next" xml:space="preserve">
+    <value>You can cancel it until it is ordered — in 📋 Request status.</value>
+  </data>
+  <data name="materials.result.lines" xml:space="preserve">
+    <value>Items: {0}</value>
+  </data>
+  <data name="materials.statuses.title" xml:space="preserve">
+    <value>📋 Request status</value>
+  </data>
+  <data name="materials.statuses.what" xml:space="preserve">
+    <value>Requests for «{0}»:</value>
+  </data>
+  <data name="materials.statuses.next" xml:space="preserve">
+    <value>❌ cancels a request until it is ordered.</value>
+  </data>
+  <data name="materials.statuses.empty" xml:space="preserve">
+    <value>No requests for this object yet.</value>
+  </data>
+  <data name="materials.statuses.line" xml:space="preserve">
+    <value>{0} · {1} · {2}</value>
+  </data>
+  <data name="materials.statuses.item" xml:space="preserve">
+    <value>   {0} — {1} {2} · {3}</value>
+  </data>
+  <data name="materials.statuses.cancel" xml:space="preserve">
+    <value>❌ Cancel {0}</value>
+  </data>
+  <data name="materials.statuses.hint" xml:space="preserve">
+    <value>The buttons below 👇</value>
+  </data>
+  <data name="materials.statuses.expected" xml:space="preserve">
+    <value>expected {0}</value>
+  </data>
+  <data name="materials.statuses.comment" xml:space="preserve">
+    <value>reason: {0}</value>
+  </data>
+  <data name="materials.status.new" xml:space="preserve">
+    <value>🕐 awaiting approval</value>
+  </data>
+  <data name="materials.status.approved" xml:space="preserve">
+    <value>✅ approved</value>
+  </data>
+  <data name="materials.status.ordered" xml:space="preserve">
+    <value>🚚 ordered</value>
+  </data>
+  <data name="materials.status.partial" xml:space="preserve">
+    <value>📦 partly delivered</value>
+  </data>
+  <data name="materials.status.done" xml:space="preserve">
+    <value>✔️ delivered</value>
+  </data>
+  <data name="materials.status.rejected" xml:space="preserve">
+    <value>❌ rejected</value>
+  </data>
+  <data name="materials.status.cancelled" xml:space="preserve">
+    <value>↩️ cancelled</value>
+  </data>
+  <data name="materials.toast.cancelled" xml:space="preserve">
+    <value>Request cancelled</value>
+  </data>
+  <data name="materials.toast.nothing" xml:space="preserve">
+    <value>Nothing left to cancel — the items are already being worked on.</value>
+  </data>
+  <data name="materials.toast.expired" xml:space="preserve">
+    <value>This request has already been dealt with.</value>
+  </data>
+  <data name="materials.approval.what" xml:space="preserve">
+    <value>Request {0} from object «{1}»</value>
+  </data>
+  <data name="materials.approval.next" xml:space="preserve">
+    <value>📅 Delivery date — one for the whole request or line by line; ❌ — refuse with a reason.</value>
+  </data>
+  <data name="materials.approval.line" xml:space="preserve">
+    <value>{0}) {1} — {2} {3}{4}</value>
+  </data>
+  <data name="materials.approval.from" xml:space="preserve">
+    <value>Sent by {0}, {1}</value>
+  </data>
+  <data name="materials.approval.decided" xml:space="preserve">
+    <value>Decision: {0}</value>
+  </data>
+  <data name="materials.import.done" xml:space="preserve">
+    <value>The sheet of object «{0}» is updated: version {1}, {2} items.</value>
+  </data>
+  <data name="materials.import.first" xml:space="preserve">
+    <value>The first sheet for this object — there is nothing to compare it with.</value>
+  </data>
+  <data name="materials.import.same" xml:space="preserve">
+    <value>The positions are the same as in the previous version — nothing changed.</value>
+  </data>
+  <data name="materials.import.added" xml:space="preserve">
+    <value>Added: {0}</value>
+  </data>
+  <data name="materials.import.changed" xml:space="preserve">
+    <value>Changed: {0}</value>
+  </data>
+  <data name="materials.import.vanished" xml:space="preserve">
+    <value>Gone: {0}</value>
+  </data>
+  <data name="materials.import.skipped" xml:space="preserve">
+    <value>Rows skipped: {0}, duplicate numbers: {1}.</value>
+  </data>
+  <data name="materials.import.failed" xml:space="preserve">
+    <value>The file could not be read: {0}</value>
+  </data>
+  <data name="materials.import.not_xlsx" xml:space="preserve">
+    <value>this is not an .xlsx file, or it is damaged. Save the sheet in Excel as «Excel Workbook (.xlsx)» and send it again.</value>
+  </data>
+  <data name="materials.import.no_header" xml:space="preserve">
+    <value>there is no header row with «Найменування» (name) and «К-сть» (quantity). Is this the resource sheet?</value>
+  </data>
+  <data name="materials.import.no_positions" xml:space="preserve">
+    <value>under the header there is not one line with a quantity above zero.</value>
+  </data>
+  <data name="materials.import.what" xml:space="preserve">
+    <value>Send the .xlsx resource sheet of object «{0}».</value>
+  </data>
+  <data name="materials.import.next" xml:space="preserve">
+    <value>Only «Найменування» and «К-сть» are needed — I find the rest myself.</value>
+  </data>
+  <data name="materials.import.hint" xml:space="preserve">
+    <value>Waiting for an .xlsx file 👇</value>
+  </data>
+  <data name="materials.import.title" xml:space="preserve">
+    <value>📖 Resource sheet</value>
+  </data>
+  <data name="materials.ordered.date.skip" xml:space="preserve">
+    <value>No date</value>
+  </data>
+  <data name="materials.ordered.date.in7" xml:space="preserve">
+    <value>+7 days ({0})</value>
+  </data>
+  <data name="materials.ordered.date.in3" xml:space="preserve">
+    <value>+3 days ({0})</value>
+  </data>
+  <data name="materials.ordered.date.error" xml:space="preserve">
+    <value>I do not understand the date. Write dd.mm — for example {0}.</value>
+  </data>
+  <data name="materials.ordered.date.past" xml:space="preserve">
+    <value>That day has already passed. When is it expected — today or later? For example {0}.</value>
+  </data>
+  <data name="materials.op.import_sheet" xml:space="preserve">
+    <value>📖 Upload the resource sheet</value>
+  </data>
+  <data name="materials.event.created" xml:space="preserve">
+    <value>Request created.</value>
+  </data>
+  <data name="materials.monitoring.created" xml:space="preserve">
+    <value>New request</value>
+  </data>
+  <data name="materials.event.approved" xml:space="preserve">
+    <value>Request approved.</value>
+  </data>
+  <data name="materials.monitoring.approved" xml:space="preserve">
+    <value>Request approved by the estimator</value>
+  </data>
+  <data name="materials.event.rejected" xml:space="preserve">
+    <value>Request rejected.</value>
+  </data>
+  <data name="materials.monitoring.rejected" xml:space="preserve">
+    <value>Request rejected by the estimator</value>
+  </data>
+  <data name="materials.event.cancelled" xml:space="preserve">
+    <value>Request cancelled.</value>
+  </data>
+  <data name="materials.monitoring.cancelled" xml:space="preserve">
+    <value>Request cancelled by the foreman</value>
+  </data>
+  <data name="materials.event.sheet_imported" xml:space="preserve">
+    <value>Resource sheet updated.</value>
+  </data>
+  <data name="materials.monitoring.sheet_imported" xml:space="preserve">
+    <value>Resource sheet updated</value>
+  </data>
+  <data name="materials.action.invoice" xml:space="preserve">
+    <value>📄 Delivery note</value>
+  </data>
+  <data name="materials.ack.invoice" xml:space="preserve">
+    <value>📥 Delivery note received. I will read it and pass it to the estimator.</value>
+  </data>
+  <data name="materials.invoice.request.title" xml:space="preserve">
+    <value>Request</value>
+  </data>
+  <data name="materials.invoice.request" xml:space="preserve">
+    <value>Which request is this delivery note for? Site: {0}.</value>
+  </data>
+  <data name="materials.invoice.request.next" xml:space="preserve">
+    <value>Next you will send a photo of the document.</value>
+  </data>
+  <data name="materials.invoice.request.hint" xml:space="preserve">
+    <value>Choose a request with a button below.</value>
+  </data>
+  <data name="materials.invoice.request.one" xml:space="preserve">
+    <value>{0} · {1}</value>
+  </data>
+  <data name="materials.invoice.request.none" xml:space="preserve">
+    <value>📦 No request</value>
+  </data>
+  <data name="materials.invoice.request.words" xml:space="preserve">
+    <value>✍️ No document</value>
+  </data>
+  <data name="materials.invoice.photo.title" xml:space="preserve">
+    <value>Photo</value>
+  </data>
+  <data name="materials.invoice.photo" xml:space="preserve">
+    <value>Send photos of the delivery note — one or several, one by one or as an album. Several notes for this request go here too.</value>
+  </data>
+  <data name="materials.invoice.photo.next" xml:space="preserve">
+    <value>When that is all — ✅ Send: I will read it and pass it to the estimator to check.</value>
+  </data>
+  <data name="materials.invoice.photo.hint" xml:space="preserve">
+    <value>A photo of the document is needed.</value>
+  </data>
+  <data name="materials.invoice.photo.storage" xml:space="preserve">
+    <value>I cannot take a photo right now — the disk is full. Tell the estimator.</value>
+  </data>
+  <data name="materials.invoice.photo.duplicate" xml:space="preserve">
+    <value>This photo was sent before — document {0}.</value>
+  </data>
+  <data name="materials.invoice.item.title" xml:space="preserve">
+    <value>What arrived</value>
+  </data>
+  <data name="materials.invoice.item" xml:space="preserve">
+    <value>What arrived? Choose a position from this site's requests.</value>
+  </data>
+  <data name="materials.invoice.item.empty" xml:space="preserve">
+    <value>Nothing is outstanding on this site. Send a photo of the note, or ask the estimator.</value>
+  </data>
+  <data name="materials.invoice.item.next" xml:space="preserve">
+    <value>Next you will say how much.</value>
+  </data>
+  <data name="materials.invoice.item.hint" xml:space="preserve">
+    <value>Choose a position with a button below.</value>
+  </data>
+  <data name="materials.invoice.item.one" xml:space="preserve">
+    <value>{0} — {1} {2}</value>
+  </data>
+  <data name="materials.invoice.qty.title" xml:space="preserve">
+    <value>Quantity</value>
+  </data>
+  <data name="materials.invoice.qty" xml:space="preserve">
+    <value>How much arrived? {0}, {1} {2} outstanding.</value>
+  </data>
+  <data name="materials.invoice.qty.next" xml:space="preserve">
+    <value>Next I will show a card to confirm.</value>
+  </data>
+  <data name="materials.invoice.qty.hint" xml:space="preserve">
+    <value>Write a number — 12 or 12.5, for example.</value>
+  </data>
+  <data name="materials.invoice.card.request" xml:space="preserve">
+    <value>For request: {0}</value>
+  </data>
+  <data name="materials.invoice.card.unrequested" xml:space="preserve">
+    <value>No request — the estimator will decide where it belongs</value>
+  </data>
+  <data name="materials.invoice.card.pages" xml:space="preserve">
+    <value>Pages: {0}</value>
+  </data>
+  <data name="materials.invoice.card.words" xml:space="preserve">
+    <value>{0} — {1} {2} (no document)</value>
+  </data>
+  <data name="materials.invoice.accepted" xml:space="preserve">
+    <value>📥 Delivery note accepted: {0}.</value>
+  </data>
+  <data name="materials.invoice.accepted.next" xml:space="preserve">
+    <value>I will read it and pass it to the estimator to check; you will hear the result.</value>
+  </data>
+  <data name="materials.delivery.doc" xml:space="preserve">
+    <value>📄 Delivery note {0} of {1}</value>
+  </data>
+  <data name="materials.delivery.nodoc" xml:space="preserve">
+    <value>📄 Document {0}</value>
+  </data>
+  <data name="materials.delivery.sent" xml:space="preserve">
+    <value>📥 {0}: read, with the estimator to check.</value>
+  </data>
+  <data name="materials.delivery.sent.next" xml:space="preserve">
+    <value>The estimator will check it and post it; the result will come as a message.</value>
+  </data>
+  <data name="materials.delivery.unreadable" xml:space="preserve">
+    <value>😕 The document could not be read.</value>
+  </data>
+  <data name="materials.delivery.unreadable.next" xml:space="preserve">
+    <value>Photograph it again in better light, or use «✍️ No document».</value>
+  </data>
+  <data name="materials.delivery.posted" xml:space="preserve">
+    <value>✔️ Delivery note {0} has been posted.</value>
+  </data>
+  <data name="materials.delivery.posted.next" xml:space="preserve">
+    <value>The material is on the site's books.</value>
+  </data>
+  <data name="materials.delivery.posted.request" xml:space="preserve">
+    <value>{0}: {1}</value>
+  </data>
+  <data name="materials.delivery.posted.line" xml:space="preserve">
+    <value>{0} — {1} of {2} {3} delivered</value>
+  </data>
+  <data name="materials.delivery.total" xml:space="preserve">
+    <value>Document total: {0}</value>
+  </data>
+  <data name="materials.delivery.total_mismatch" xml:space="preserve">
+    <value>⚠️ The document says {0}, the lines add up to {1}</value>
+  </data>
+  <data name="materials.delivery.line" xml:space="preserve">
+    <value>{0} · {1} · {2}</value>
+  </data>
+  <data name="materials.delivery.at.recognizing" xml:space="preserve">
+    <value>reading</value>
+  </data>
+  <data name="materials.delivery.at.awaiting_office" xml:space="preserve">
+    <value>with the estimator</value>
+  </data>
+  <data name="materials.delivery.at.posted" xml:space="preserve">
+    <value>posted</value>
+  </data>
+  <data name="materials.delivery.at.rejected" xml:space="preserve">
+    <value>refused</value>
+  </data>
+  <data name="materials.delivery.at.unreadable" xml:space="preserve">
+    <value>unreadable</value>
+  </data>
+  <data name="materials.line.ok" xml:space="preserve">
+    <value>✔ {0} — {1}</value>
+  </data>
+  <data name="materials.line.shortage" xml:space="preserve">
+    <value>⚠️ {0} — {1} ({2} short)</value>
+  </data>
+  <data name="materials.line.surplus" xml:space="preserve">
+    <value>⚠️ {0} — {1} ({2} over)</value>
+  </data>
+  <data name="materials.line.substitution" xml:space="preserve">
+    <value>🔄 {0} — {1} (instead of «{2}»)</value>
+  </data>
+  <data name="materials.line.question" xml:space="preserve">
+    <value>❓ {0} — {1}</value>
+  </data>
+  <data name="materials.line.more" xml:space="preserve">
+    <value>… and {0} more lines</value>
+  </data>
+  <data name="materials.match.exact" xml:space="preserve">
+    <value>matches the request</value>
+  </data>
+  <data name="materials.match.dictionary" xml:space="preserve">
+    <value>a wording we already know</value>
+  </data>
+  <data name="materials.match.substitution" xml:space="preserve">
+    <value>analogue of «{0}», confirmed before</value>
+  </data>
+  <data name="materials.match.similar" xml:space="preserve">
+    <value>looks like the request ({0}%)</value>
+  </data>
+  <data name="materials.match.unknown" xml:space="preserve">
+    <value>nothing like it in the request</value>
+  </data>
+  <data name="materials.match.unordered" xml:space="preserve">
+    <value>looks like «{0}», but that was not ordered</value>
+  </data>
+  <data name="materials.match.words" xml:space="preserve">
+    <value>from the foreman's words</value>
+  </data>
+  <data name="materials.question.choose" xml:space="preserve">
+    <value>What is this position: «{0}»?</value>
+  </data>
+  <data name="materials.question.unordered" xml:space="preserve">
+    <value>Is «{0}» a substitute for «{1}»?</value>
+  </data>
+  <data name="materials.review.from" xml:space="preserve">
+    <value>From {0}, {1}</value>
+  </data>
+  <data name="materials.review.what" xml:space="preserve">
+    <value>Delivery note {0} · {1}</value>
+  </data>
+  <data name="materials.review.what_words" xml:space="preserve">
+    <value>No document: {0} · {1}</value>
+  </data>
+  <data name="materials.review.what_unrequested" xml:space="preserve">
+    <value>Unrequested delivery {0} · {1}</value>
+  </data>
+  <data name="materials.review.next" xml:space="preserve">
+    <value>Approve it, correct the lines (✏️), or reject it with a reason.</value>
+  </data>
+  <data name="materials.review.open_questions" xml:space="preserve">
+    <value>{0} line(s) are still ❓ — it cannot be approved until they are answered. ✏️ Correct: put each against a request line, or «Do not count»; or reject the document with a reason.</value>
+  </data>
+  <data name="materials.review.no_price" xml:space="preserve">
+    <value>Not posted without a price (the setting office.allow_post_without_price is off). Enter the price through ✏️ Correct, or reject it.</value>
+  </data>
+  <data name="materials.review.decided" xml:space="preserve">
+    <value>Decision: {0}</value>
+  </data>
+  <data name="materials.notify.posted" xml:space="preserve">
+    <value>✔️ Delivery note {0} has been posted. {1}</value>
+  </data>
+  <data name="materials.event.delivery_read" xml:space="preserve">
+    <value>The delivery note has been read.</value>
+  </data>
+  <data name="materials.monitoring.delivery_read" xml:space="preserve">
+    <value>A delivery note was read and matched against its request</value>
+  </data>
+  <data name="materials.event.delivery_unreadable" xml:space="preserve">
+    <value>The delivery note could not be read.</value>
+  </data>
+  <data name="materials.monitoring.delivery_unreadable" xml:space="preserve">
+    <value>A delivery note could not be read — the foreman was asked to photograph it again</value>
+  </data>
+  <data name="materials.event.delivery_refused" xml:space="preserve">
+    <value>The delivery note was refused.</value>
+  </data>
+  <data name="materials.monitoring.delivery_refused" xml:space="preserve">
+    <value>A delivery note was refused</value>
+  </data>
+  <data name="materials.event.delivery_posted" xml:space="preserve">
+    <value>The delivery note has been posted.</value>
+  </data>
+  <data name="materials.monitoring.delivery_posted" xml:space="preserve">
+    <value>A delivery note was posted and the delivery counted</value>
+  </data>
+  <data name="materials.app.requests.title" xml:space="preserve">
+    <value>📋 Requests</value>
+  </data>
+  <data name="materials.app.requests.lead" xml:space="preserve">
+    <value>Sites: {0} · lines: {1}. Tap a heading to sort.</value>
+  </data>
+  <data name="materials.app.requests.empty" xml:space="preserve">
+    <value>No open requests.</value>
+  </data>
+  <data name="materials.app.column.object" xml:space="preserve">
+    <value>Site</value>
+  </data>
+  <data name="materials.app.column.request" xml:space="preserve">
+    <value>Request</value>
+  </data>
+  <data name="materials.app.column.name" xml:space="preserve">
+    <value>Item</value>
+  </data>
+  <data name="materials.app.column.ordered" xml:space="preserve">
+    <value>Ordered</value>
+  </data>
+  <data name="materials.app.column.delivered" xml:space="preserve">
+    <value>Delivered</value>
+  </data>
+  <data name="materials.app.column.left" xml:space="preserve">
+    <value>Left</value>
+  </data>
+  <data name="materials.app.column.status" xml:space="preserve">
+    <value>Status</value>
+  </data>
+  <data name="materials.op.manual_delivery" xml:space="preserve">
+    <value>🚚 Manual delivery</value>
+  </data>
+  <data name="materials.manual.item.title" xml:space="preserve">
+    <value>Manual delivery</value>
+  </data>
+  <data name="materials.manual.item" xml:space="preserve">
+    <value>What arrived? Pick the request line.</value>
+  </data>
+  <data name="materials.manual.item.empty" xml:space="preserve">
+    <value>This object has no open lines — nothing to post.</value>
+  </data>
+  <data name="materials.manual.item.next" xml:space="preserve">
+    <value>Tap a line.</value>
+  </data>
+  <data name="materials.manual.item.hint" xml:space="preserve">
+    <value>Pick a line with a button.</value>
+  </data>
+  <data name="materials.manual.qty.title" xml:space="preserve">
+    <value>Quantity</value>
+  </data>
+  <data name="materials.manual.qty" xml:space="preserve">
+    <value>{0}: {1} {2} left on the request. How much arrived?</value>
+  </data>
+  <data name="materials.manual.qty.next" xml:space="preserve">
+    <value>Type a number.</value>
+  </data>
+  <data name="materials.manual.qty.hint" xml:space="preserve">
+    <value>The quantity is a number greater than zero.</value>
+  </data>
+  <data name="materials.manual.price.title" xml:space="preserve">
+    <value>Price</value>
+  </data>
+  <data name="materials.manual.price" xml:space="preserve">
+    <value>Price per {0}, UAH.</value>
+  </data>
+  <data name="materials.manual.price.next" xml:space="preserve">
+    <value>Type the amount or skip.</value>
+  </data>
+  <data name="materials.manual.price.next_required" xml:space="preserve">
+    <value>Type the price — this delivery cannot be posted without it.</value>
+  </data>
+  <data name="materials.manual.price.skip" xml:space="preserve">
+    <value>⏭ No price</value>
+  </data>
+  <data name="materials.manual.price.required" xml:space="preserve">
+    <value>A price is required for this delivery.</value>
+  </data>
+  <data name="materials.manual.price.hint" xml:space="preserve">
+    <value>The price is a number, for example 125.50.</value>
+  </data>
+  <data name="materials.manual.doc.title" xml:space="preserve">
+    <value>Document</value>
+  </data>
+  <data name="materials.manual.doc" xml:space="preserve">
+    <value>Who delivered it and on what document? For example: Budpostach, RN-4512</value>
+  </data>
+  <data name="materials.manual.doc.next" xml:space="preserve">
+    <value>Type the text or skip.</value>
+  </data>
+  <data name="materials.manual.doc.long" xml:space="preserve">
+    <value>Too long: the supplier up to {0} characters, the document number up to {1}. Keep it short — «Budpostach, RN-4512».</value>
+  </data>
+  <data name="materials.manual.doc.skip" xml:space="preserve">
+    <value>⏭ No document</value>
+  </data>
+  <data name="materials.manual.done" xml:space="preserve">
+    <value>Delivery {0} posted: {1}.</value>
+  </data>
+  <data name="materials.manual.done.next" xml:space="preserve">
+    <value>The request balance is updated.</value>
+  </data>
+  <data name="materials.match.office" xml:space="preserve">
+    <value>posted by the estimator by hand</value>
+  </data>
+  <data name="materials.import.too_long" xml:space="preserve">
+    <value>The file has more than {0} rows — it is not a resource sheet, or not the right one. Send the sheet of one object.</value>
+  </data>
+  <data name="materials.decision.title" xml:space="preserve">
+    <value>Delivery date</value>
+  </data>
+  <data name="materials.decision.what" xml:space="preserve">
+    <value>When should request {0} arrive?</value>
+  </data>
+  <data name="materials.decision.next" xml:space="preserve">
+    <value>One date for the whole request; 📋 Line by line — a date for each line. You can type dd.mm.</value>
+  </data>
+  <data name="materials.decision.per_line" xml:space="preserve">
+    <value>📋 Line by line</value>
+  </data>
+  <data name="materials.decision.line" xml:space="preserve">
+    <value>{0} — when should it arrive?</value>
+  </data>
+  <data name="materials.decision.line.next" xml:space="preserve">
+    <value>Line {0} of {1}. A date by button or dd.mm; ❌ Do not order — with a reason.</value>
+  </data>
+  <data name="materials.decision.not_ordered" xml:space="preserve">
+    <value>❌ Do not order</value>
+  </data>
+  <data name="materials.decision.reason" xml:space="preserve">
+    <value>Why is «{0}» not ordered? Write briefly — the foreman will read it.</value>
+  </data>
+  <data name="materials.decision.reason.next" xml:space="preserve">
+    <value>Next — the next line.</value>
+  </data>
+  <data name="materials.decision.reason.hint" xml:space="preserve">
+    <value>Write the reason — a few words at least.</value>
+  </data>
+  <data name="materials.decision.summary" xml:space="preserve">
+    <value>Check the decision on request {0}:</value>
+  </data>
+  <data name="materials.decision.summary.next" xml:space="preserve">
+    <value>✅ Confirm — save and tell the foreman; 🔁 Start over — go through the lines again.</value>
+  </data>
+  <data name="materials.decision.summary.hint" xml:space="preserve">
+    <value>Press ✅ Confirm or 🔁 Start over.</value>
+  </data>
+  <data name="materials.decision.confirm" xml:space="preserve">
+    <value>✅ Confirm</value>
+  </data>
+  <data name="materials.decision.restart" xml:space="preserve">
+    <value>🔁 Start over</value>
+  </data>
+  <data name="materials.decision.choice.day" xml:space="preserve">
+    <value>{0} — 📅 {1}</value>
+  </data>
+  <data name="materials.decision.choice.skip" xml:space="preserve">
+    <value>{0} — no date</value>
+  </data>
+  <data name="materials.decision.choice.no" xml:space="preserve">
+    <value>{0} — ❌ not ordered: {1}</value>
+  </data>
+  <data name="materials.decision.done" xml:space="preserve">
+    <value>📅 Request {0} approved.</value>
+  </data>
+  <data name="materials.decision.done.rejected" xml:space="preserve">
+    <value>❌ Request {0} not ordered — no line.</value>
+  </data>
+  <data name="materials.decision.done.next" xml:space="preserve">
+    <value>The foreman has been told.</value>
+  </data>
+  <data name="materials.decision.gone" xml:space="preserve">
+    <value>This request has already been decided or cancelled.</value>
+  </data>
+  <data name="materials.approval.date_btn" xml:space="preserve">
+    <value>📅 Delivery date</value>
+  </data>
+  <data name="materials.approval.settled.approved" xml:space="preserve">
+    <value>📅 Approved by {0}, {1}</value>
+  </data>
+  <data name="materials.approval.settled.corrected" xml:space="preserve">
+    <value>📅 Partly approved by {0}, {1}</value>
+  </data>
+  <data name="materials.approval.line.day" xml:space="preserve">
+    <value>📅 {0}</value>
+  </data>
+  <data name="materials.approval.line.skip" xml:space="preserve">
+    <value>📅 no date</value>
+  </data>
+  <data name="materials.approval.line.no" xml:space="preserve">
+    <value>❌ {0}</value>
+  </data>
+  <data name="materials.decided.day" xml:space="preserve">
+    <value>{0} — expected {1}</value>
+  </data>
+  <data name="materials.decided.skip" xml:space="preserve">
+    <value>{0} — the date will follow</value>
+  </data>
+  <data name="materials.decided.no" xml:space="preserve">
+    <value>❌ {0} — not ordered: {1}</value>
+  </data>
+  <data name="materials.notify.decided" xml:space="preserve">
+    <value>🚚 Request {0} approved.</value>
+  </data>
+  <data name="materials.notify.decided.none" xml:space="preserve">
+    <value>❌ Request {0} is not ordered.</value>
+  </data>
+  <data name="materials.notify.decided.next" xml:space="preserve">
+    <value>When it arrives, send a photo of the delivery note: 📦 Materials → 📄 Delivery note.</value>
+  </data>
+  <data name="materials.op.close_request" xml:space="preserve">
+    <value>🔒 Close a request</value>
+  </data>
+  <data name="materials.close.title" xml:space="preserve">
+    <value>Close a request</value>
+  </data>
+  <data name="materials.close.what" xml:space="preserve">
+    <value>Which request to close? The lines not delivered in full are closed.</value>
+  </data>
+  <data name="materials.close.empty" xml:space="preserve">
+    <value>There is no request on this site that can be closed.</value>
+  </data>
+  <data name="materials.close.next" xml:space="preserve">
+    <value>Next — what arrived and the reason.</value>
+  </data>
+  <data name="materials.close.hint" xml:space="preserve">
+    <value>Pick the request with a button below.</value>
+  </data>
+  <data name="materials.close.one" xml:space="preserve">
+    <value>{0} · {1}</value>
+  </data>
+  <data name="materials.close.reason" xml:space="preserve">
+    <value>Request {0}. Why is it closed? Write briefly — the foreman will read it.</value>
+  </data>
+  <data name="materials.close.reason.next" xml:space="preserve">
+    <value>Next — a last look and 🔒 Close.</value>
+  </data>
+  <data name="materials.close.reason.hint" xml:space="preserve">
+    <value>Write the reason — a few words at least.</value>
+  </data>
+  <data name="materials.close.line" xml:space="preserve">
+    <value>{0} — delivered {1} of {2} {3}</value>
+  </data>
+  <data name="materials.close.confirm" xml:space="preserve">
+    <value>Close request {0}? What has not arrived is no longer expected.</value>
+  </data>
+  <data name="materials.close.confirm.next" xml:space="preserve">
+    <value>🔒 Close — save and tell the foreman.</value>
+  </data>
+  <data name="materials.close.confirm.hint" xml:space="preserve">
+    <value>Press 🔒 Close or ◀️ Back.</value>
+  </data>
+  <data name="materials.close.reason_line" xml:space="preserve">
+    <value>Reason: {0}</value>
+  </data>
+  <data name="materials.close.btn" xml:space="preserve">
+    <value>🔒 Close</value>
+  </data>
+  <data name="materials.close.done" xml:space="preserve">
+    <value>🔒 Request {0} closed.</value>
+  </data>
+  <data name="materials.close.done.next" xml:space="preserve">
+    <value>The foreman has been told.</value>
+  </data>
+  <data name="materials.close.nothing" xml:space="preserve">
+    <value>Nothing left to close — the request was delivered or closed.</value>
+  </data>
+  <data name="materials.notify.closed" xml:space="preserve">
+    <value>🔒 Request {0} closed: {1}. Delivered: {2}.</value>
+  </data>
+  <data name="materials.statuses.closed" xml:space="preserve">
+    <value>closed: delivered {0} of {1} {2}</value>
+  </data>
+  <data name="materials.event.closed" xml:space="preserve">
+    <value>Request closed by hand.</value>
+  </data>
+  <data name="materials.monitoring.closed" xml:space="preserve">
+    <value>Request closed by hand</value>
+  </data>
+  <data name="materials.invoice.photo.more" xml:space="preserve">
+    <value>Photos received: {0}. Send more or press ✅ Send.</value>
+  </data>
+  <data name="materials.invoice.photo.more.hint" xml:space="preserve">
+    <value>Send another photo or press ✅ Send.</value>
+  </data>
+  <data name="materials.invoice.photo.send" xml:space="preserve">
+    <value>✅ Send ({0})</value>
+  </data>
+  <data name="materials.invoice.photo.clear" xml:space="preserve">
+    <value>🗑 Start over</value>
+  </data>
+  <data name="materials.invoice.photo.limit" xml:space="preserve">
+    <value>No more than {0} photos at once. Press ✅ Send and send the rest separately.</value>
+  </data>
+  <data name="materials.delivery.sent.manual" xml:space="preserve">
+    <value>📥 {0}: it could not be read — the estimator will enter the lines by hand.</value>
+  </data>
+  <data name="materials.delivery.papers" xml:space="preserve">
+    <value>📄 {0}: {1} delivery notes</value>
+  </data>
+  <data name="materials.delivery.paper" xml:space="preserve">
+    <value>📄 Document {0} (no number)</value>
+  </data>
+  <data name="materials.delivery.posted.nodoc" xml:space="preserve">
+    <value>✔️ Delivery {0} has been posted.</value>
+  </data>
+  <data name="materials.delivery.posted.many" xml:space="preserve">
+    <value>✔️ Delivery notes {0} have been posted.</value>
+  </data>
+  <data name="materials.notify.posted.nodoc" xml:space="preserve">
+    <value>✔️ Delivery {0} has been posted. {1}</value>
+  </data>
+  <data name="materials.notify.posted.many" xml:space="preserve">
+    <value>✔️ Delivery notes {0} have been posted. {1}</value>
+  </data>
+  <data name="materials.review.no_lines" xml:space="preserve">
+    <value>⚠️ No lines: recognition was unavailable. Enter them through ✏️ Correct, or reject it.</value>
+  </data>
+  <data name="materials.review.no_lines.refuse" xml:space="preserve">
+    <value>There is nothing to post: no lines. Enter them through ✏️ Correct, or reject the document.</value>
+  </data>
+  <data name="materials.correction.title" xml:space="preserve">
+    <value>Correcting a delivery note</value>
+  </data>
+  <data name="materials.correction.what" xml:space="preserve">
+    <value>{0}: open the form — which request line each line counts against, how much and at what price; a missing line goes at the bottom of the form.</value>
+  </data>
+  <data name="materials.correction.next" xml:space="preserve">
+    <value>Nothing is written until you press ✅ Approve.</value>
+  </data>
+  <data name="materials.correction.open" xml:space="preserve">
+    <value>📝 Open the form</value>
+  </data>
+  <data name="materials.correction.no_app" xml:space="preserve">
+    <value>The form opens in the Mini App, and its address is not set. Approve or reject the document from its card.</value>
+  </data>
+  <data name="materials.correction.hint" xml:space="preserve">
+    <value>Press 📝 Open the form below 👇</value>
+  </data>
+  <data name="materials.correction.unreadable" xml:space="preserve">
+    <value>The form could not be read — open it again.</value>
+  </data>
+  <data name="materials.correction.errors" xml:space="preserve">
+    <value>Please fix in the form:
+{0}</value>
+  </data>
+  <data name="materials.correction.err.choice" xml:space="preserve">
+    <value>line {0} «{1}»: choose a request line or «Do not count»</value>
+  </data>
+  <data name="materials.correction.err.qty" xml:space="preserve">
+    <value>line {0} «{1}»: the quantity is a number above zero</value>
+  </data>
+  <data name="materials.correction.err.price" xml:space="preserve">
+    <value>line {0} «{1}»: the price is a number, e.g. 152.50</value>
+  </data>
+  <data name="materials.correction.err.new" xml:space="preserve">
+    <value>new line {0}: a name, a quantity and a request line are needed; the price as a number</value>
+  </data>
+  <data name="materials.correction.err.comment" xml:space="preserve">
+    <value>the comment — {0} characters at most</value>
+  </data>
+  <data name="materials.correction.review" xml:space="preserve">
+    <value>{0}: what will be posted</value>
+  </data>
+  <data name="materials.correction.review.next" xml:space="preserve">
+    <value>✅ Approve — I record it and tell the foreman; ✏️ Once more — back to the form.</value>
+  </data>
+  <data name="materials.correction.review.hint" xml:space="preserve">
+    <value>Choose with a button: ✅ Approve or ✏️ Once more 👇</value>
+  </data>
+  <data name="materials.correction.confirm" xml:space="preserve">
+    <value>✅ Approve</value>
+  </data>
+  <data name="materials.correction.again" xml:space="preserve">
+    <value>✏️ Once more</value>
+  </data>
+  <data name="materials.correction.line.ok" xml:space="preserve">
+    <value>✔ {0} — {1} → {2}</value>
+  </data>
+  <data name="materials.correction.line.changed" xml:space="preserve">
+    <value>✏️ {0} — {1} → {2}</value>
+  </data>
+  <data name="materials.correction.line.excluded" xml:space="preserve">
+    <value>🚫 {0} — {1}: not counted</value>
+  </data>
+  <data name="materials.correction.line.open" xml:space="preserve">
+    <value>❓ {0} — {1}: not answered</value>
+  </data>
+  <data name="materials.correction.line.added" xml:space="preserve">
+    <value>➕ {0} — {1} → {2}</value>
+  </data>
+  <data name="materials.correction.substitution" xml:space="preserve">
+    <value> (substitute)</value>
+  </data>
+  <data name="materials.correction.total" xml:space="preserve">
+    <value>To be posted in all: {0}</value>
+  </data>
+  <data name="materials.correction.comment" xml:space="preserve">
+    <value>Comment: {0}</value>
+  </data>
+  <data name="materials.correction.comment.default" xml:space="preserve">
+    <value>Corrected by the estimator</value>
+  </data>
+  <data name="materials.correction.excluded.default" xml:space="preserve">
+    <value>Not counted by the estimator</value>
+  </data>
+  <data name="materials.correction.added.default" xml:space="preserve">
+    <value>Added by the estimator</value>
+  </data>
+  <data name="materials.correction.done" xml:space="preserve">
+    <value>✔️ {0} has been posted.</value>
+  </data>
+  <data name="materials.correction.done.corrected" xml:space="preserve">
+    <value>✔️ {0} has been posted with corrections.</value>
+  </data>
+  <data name="materials.correction.done.rejected" xml:space="preserve">
+    <value>❌ {0}: no line was counted — the document is rejected.</value>
+  </data>
+  <data name="materials.correction.done.next" xml:space="preserve">
+    <value>The foreman will be told.</value>
+  </data>
+  <data name="materials.correction.gone" xml:space="preserve">
+    <value>This document has been decided or has changed — open the queue again.</value>
+  </data>
+  <data name="materials.app.delivery.title" xml:space="preserve">
+    <value>Correcting a delivery note</value>
+  </data>
+  <data name="materials.app.delivery.lead" xml:space="preserve">
+    <value>{0} · {1}</value>
+  </data>
+  <data name="materials.app.delivery.gone" xml:space="preserve">
+    <value>This document has been decided — go back to the chat.</value>
+  </data>
+  <data name="materials.app.delivery.line" xml:space="preserve">
+    <value>{0}. {1} — {2}</value>
+  </data>
+  <data name="materials.app.delivery.question" xml:space="preserve">
+    <value>❓ not found among the requests</value>
+  </data>
+  <data name="materials.app.delivery.request" xml:space="preserve">
+    <value>Request line</value>
+  </data>
+  <data name="materials.app.delivery.choose" xml:space="preserve">
+    <value>— choose —</value>
+  </data>
+  <data name="materials.app.delivery.option" xml:space="preserve">
+    <value>{0} · {1} ({2} {3} to come)</value>
+  </data>
+  <data name="materials.app.delivery.exclude" xml:space="preserve">
+    <value>🚫 Do not count</value>
+  </data>
+  <data name="materials.app.delivery.substitution" xml:space="preserve">
+    <value>A substitute for what was ordered</value>
+  </data>
+  <data name="materials.app.delivery.qty" xml:space="preserve">
+    <value>Quantity, {0}</value>
+  </data>
+  <data name="materials.app.delivery.qty.plain" xml:space="preserve">
+    <value>Quantity</value>
+  </data>
+  <data name="materials.app.delivery.price" xml:space="preserve">
+    <value>Unit price, UAH incl. VAT</value>
+  </data>
+  <data name="materials.app.delivery.price.hint" xml:space="preserve">
+    <value>Blank — no price.</value>
+  </data>
+  <data name="materials.app.delivery.added" xml:space="preserve">
+    <value>➕ A missing line ({0})</value>
+  </data>
+  <data name="materials.app.delivery.added.hint" xml:space="preserve">
+    <value>When the model missed a line or could not read the document. Empty rows are ignored.</value>
+  </data>
+  <data name="materials.app.delivery.name" xml:space="preserve">
+    <value>Name, as on the paper</value>
+  </data>
+  <data name="materials.app.delivery.unit" xml:space="preserve">
+    <value>Unit</value>
+  </data>
+  <data name="materials.app.delivery.unit.hint" xml:space="preserve">
+    <value>Blank — as on the request line.</value>
+  </data>
+  <data name="materials.app.delivery.comment.title" xml:space="preserve">
+    <value>Comment</value>
+  </data>
+  <data name="materials.app.delivery.comment" xml:space="preserve">
+    <value>For the foreman (optional)</value>
+  </data>
+  <data name="materials.app.delivery.comment.hint" xml:space="preserve">
+    <value>The foreman will read it with the decision.</value>
+  </data>
+  <data name="materials.app.delivery.submit" xml:space="preserve">
+    <value>Done → to the chat</value>
+  </data>
+  <data name="materials.app.delivery.required" xml:space="preserve">
+    <value>Fill in this field</value>
+  </data>
+  <data name="materials.app.delivery.note" xml:space="preserve">
+    <value>Nothing is recorded until you press ✅ Approve in the chat.</value>
+  </data>
+  <data name="materials.app.delivery.more" xml:space="preserve">
+    <value>{0} more line(s) are not on this form and go as they are; correct them with the next form (✏️ Once more).</value>
+  </data>
+  <data name="materials.review.not_a_paper" xml:space="preserve">
+    <value>📷 Photo {0} is not a delivery note: no lines came from it.</value>
+  </data>
+  <data name="materials.card.pos" xml:space="preserve">
+    <value>item {0} · {1}</value>
+  </data>
+  <data name="materials.card.price" xml:space="preserve">
+    <value> × {0}</value>
+  </data>
+  <data name="materials.approval.total" xml:space="preserve">
+    <value>At the sheet's prices: {0}</value>
+  </data>
+  <data name="materials.approval.total.off" xml:space="preserve">
+    <value> + {0} line(s) off the sheet</value>
+  </data>
+  <data name="materials.manual.date.title" xml:space="preserve">
+    <value>Date</value>
+  </data>
+  <data name="materials.manual.date" xml:space="preserve">
+    <value>When did it arrive?</value>
+  </data>
+  <data name="materials.manual.date.next" xml:space="preserve">
+    <value>Choose a button or type the date: dd.mm.</value>
+  </data>
+  <data name="materials.manual.date.today" xml:space="preserve">
+    <value>Today ({0})</value>
+  </data>
+  <data name="materials.manual.date.yesterday" xml:space="preserve">
+    <value>Yesterday ({0})</value>
+  </data>
+  <data name="materials.manual.date.hint" xml:space="preserve">
+    <value>The date as dd.mm, e.g. {0}.</value>
+  </data>
+  <data name="materials.manual.date.future" xml:space="preserve">
+    <value>That day has not come yet — a delivery is entered once it has arrived. Today is {0}.</value>
+  </data>
+  <data name="materials.result.more" xml:space="preserve">
+    <value>➕ Another request</value>
+  </data>
+  <data name="materials.toast.busy" xml:space="preserve">
+    <value>Finish what you started first.</value>
+  </data>
+  <data name="materials.action.repeat" xml:space="preserve">
+    <value>🔁 Repeat the last one</value>
+  </data>
+  <data name="materials.op.request_limit" xml:space="preserve">
+    <value>💰 Request limit</value>
+  </data>
+  <data name="materials.limit.title" xml:space="preserve">
+    <value>Request limit</value>
+  </data>
+  <data name="materials.limit.what" xml:space="preserve">
+    <value>The limit of one request on «{0}»: now {1}.
+
+The estimator sees a request over it marked ⚠️; the foreman is not told about the limit.</value>
+  </data>
+  <data name="materials.limit.next" xml:space="preserve">
+    <value>Send the sum in hryvnias — for example 50000 or 12 500,50 — or ♾ No limit.</value>
+  </data>
+  <data name="materials.limit.none" xml:space="preserve">
+    <value>no limit</value>
+  </data>
+  <data name="materials.limit.none.btn" xml:space="preserve">
+    <value>♾ No limit</value>
+  </data>
+  <data name="materials.limit.hint" xml:space="preserve">
+    <value>That does not look like a sum. Write hryvnias as a number, above zero and at most {0} — for example 50000 or 12 500,50.</value>
+  </data>
+  <data name="materials.limit.done" xml:space="preserve">
+    <value>💰 Request limit on «{0}»: {1}.</value>
+  </data>
+  <data name="materials.limit.done.next" xml:space="preserve">
+    <value>It applies to new requests and to those awaiting a decision.</value>
+  </data>
+  <data name="materials.limit.failed" xml:space="preserve">
+    <value>The limit could not be saved. Please try again.</value>
+  </data>
+  <data name="materials.approval.over_limit" xml:space="preserve">
+    <value>⚠️ Over the request limit: {0} against a limit of {1}</value>
+  </data>
+  <data name="materials.op.import_act" xml:space="preserve">
+    <value>📑 Act</value>
+  </data>
+  <data name="materials.op.report" xml:space="preserve">
+    <value>📊 Reports</value>
+  </data>
+  <data name="materials.event.act_imported" xml:space="preserve">
+    <value>Act uploaded</value>
+  </data>
+  <data name="materials.monitoring.act_imported" xml:space="preserve">
+    <value>act uploaded</value>
+  </data>
+  <data name="materials.act.title" xml:space="preserve">
+    <value>📑 Act</value>
+  </data>
+  <data name="materials.act.no.what" xml:space="preserve">
+    <value>The number of the act of completed work for «{0}» — for example 3 or Act No. 3.</value>
+  </data>
+  <data name="materials.act.no.next" xml:space="preserve">
+    <value>The same number uploaded again replaces the earlier lines of that act.</value>
+  </data>
+  <data name="materials.act.no.hint" xml:space="preserve">
+    <value>Write the act's number — up to {0} characters.</value>
+  </data>
+  <data name="materials.act.date.what" xml:space="preserve">
+    <value>The date of act {0}?</value>
+  </data>
+  <data name="materials.act.date.next" xml:space="preserve">
+    <value>Write dd.mm or press «Today».</value>
+  </data>
+  <data name="materials.act.file.what" xml:space="preserve">
+    <value>Send the .xlsx resource sheet of act {0} of {1} for «{2}».</value>
+  </data>
+  <data name="materials.act.file.next" xml:space="preserve">
+    <value>The same template as the estimate: «No.», «Name», «Unit», «Qty». The quantity is this act's own, not a running total.</value>
+  </data>
+  <data name="materials.act.hint" xml:space="preserve">
+    <value>Waiting for an .xlsx file 👇</value>
+  </data>
+  <data name="materials.act.done" xml:space="preserve">
+    <value>📑 Act {0} of {1} for «{2}»: {3} position(s).</value>
+  </data>
+  <data name="materials.act.done.next" xml:space="preserve">
+    <value>The materials report now counts it as acted.</value>
+  </data>
+  <data name="materials.act.replaced" xml:space="preserve">
+    <value>The earlier upload of this act was replaced.</value>
+  </data>
+  <data name="materials.act.off_sheet" xml:space="preserve">
+    <value>Positions not on the sheet (counted by name): {0}.</value>
+  </data>
+  <data name="materials.report.title" xml:space="preserve">
+    <value>📊 Report</value>
+  </data>
+  <data name="materials.report.preparing" xml:space="preserve">
+    <value>Preparing the report…</value>
+  </data>
+  <data name="materials.report.done" xml:space="preserve">
+    <value>📊 The materials report for «{0}» was sent as a file.</value>
+  </data>
+  <data name="materials.report.done.next" xml:space="preserve">
+    <value>The first sheet is the summary and the positions; then requests, receipts, acts and the estimate.</value>
+  </data>
+  <data name="materials.report.empty" xml:space="preserve">
+    <value>«{0}» has neither a sheet nor a request yet — the report would be empty.</value>
+  </data>
+  <data name="materials.report.unavailable" xml:space="preserve">
+    <value>The report file cannot be made now: this build has no table renderer.</value>
+  </data>
+  <data name="materials.report.failed" xml:space="preserve">
+    <value>The report could not be sent. Try again.</value>
+  </data>
+  <data name="materials.report.positions" xml:space="preserve">
+    <value>Materials by object: plan, ordered, received, acted</value>
+  </data>
+  <data name="materials.report.requests" xml:space="preserve">
+    <value>Material requests</value>
+  </data>
+  <data name="materials.report.receipts" xml:space="preserve">
+    <value>Receipts by delivery note</value>
+  </data>
+  <data name="materials.report.acts" xml:space="preserve">
+    <value>Acts: materials acted</value>
+  </data>
+  <data name="materials.report.workbook.title" xml:space="preserve">
+    <value>MATERIALS REPORT FOR THE OBJECT</value>
+  </data>
+  <data name="materials.report.workbook.subtitle" xml:space="preserve">
+    <value>Object: {0} · Report date: {1} · Sums as the delivery notes write them</value>
+  </data>
+  <data name="materials.report.sheet.summary" xml:space="preserve">
+    <value>Report</value>
+  </data>
+  <data name="materials.report.sheet.requests" xml:space="preserve">
+    <value>Requests</value>
+  </data>
+  <data name="materials.report.sheet.receipts" xml:space="preserve">
+    <value>Receipts</value>
+  </data>
+  <data name="materials.report.sheet.acts" xml:space="preserve">
+    <value>Acts</value>
+  </data>
+  <data name="materials.report.sheet.estimate" xml:space="preserve">
+    <value>Estimate</value>
+  </data>
+  <data name="materials.report.block.sheet" xml:space="preserve">
+    <value>1. MATERIALS OF THE ESTIMATE</value>
+  </data>
+  <data name="materials.report.block.off_sheet" xml:space="preserve">
+    <value>2. MATERIALS BESIDE THE ESTIMATE — ordered and delivered, not in it</value>
+  </data>
+  <data name="materials.report.summary.left_sheet" xml:space="preserve">
+    <value>Materials of the estimate not yet acted, UAH</value>
+  </data>
+  <data name="materials.report.summary.left_off_sheet" xml:space="preserve">
+    <value>Materials beside the estimate not yet acted, UAH</value>
+  </data>
+  <data name="materials.report.summary.left_total" xml:space="preserve">
+    <value>TOTAL materials on site not yet acted, UAH</value>
+  </data>
+  <data name="materials.report.summary.bought" xml:space="preserve">
+    <value>Materials bought in all, UAH</value>
+  </data>
+  <data name="materials.report.summary.over_plan" xml:space="preserve">
+    <value>Positions received over the estimate</value>
+  </data>
+  <data name="materials.report.summary.acted_over" xml:space="preserve">
+    <value>Positions acted for more than was delivered</value>
+  </data>
+  <data name="materials.report.summary.expected" xml:space="preserve">
+    <value>Positions awaiting delivery</value>
+  </data>
+  <data name="materials.report.summary.rule" xml:space="preserve">
+    <value>Average purchase price — weighted over the posted delivery lines of the position. Remainder value = remainder on site × average price. Price deviation — average price against the estimate's.</value>
+  </data>
+  <data name="materials.app.report.title" xml:space="preserve">
+    <value>📊 Materials report</value>
+  </data>
+  <data name="materials.app.report.pick" xml:space="preserve">
+    <value>Pick an object.</value>
+  </data>
+  <data name="materials.app.report.none" xml:space="preserve">
+    <value>You have no objects to report on.</value>
+  </data>
+  <data name="materials.app.report.nothing" xml:space="preserve">
+    <value>No records.</value>
+  </data>
+  <data name="materials.app.report.download" xml:space="preserve">
+    <value>⬇️ Download .xlsx</value>
+  </data>
+  <data name="materials.app.report.back" xml:space="preserve">
+    <value>◀️ Back to the reports</value>
+  </data>
+  <data name="materials.app.sheet.title" xml:space="preserve">
+    <value>📖 Object's resource sheet</value>
+  </data>
+  <data name="materials.app.sheet.lead" xml:space="preserve">
+    <value>{0}: version {1} of {2}, {3} positions.</value>
+  </data>
+  <data name="materials.app.sheet.empty" xml:space="preserve">
+    <value>No resource sheet has been uploaded for “{0}” yet.</value>
+  </data>
+  <data name="materials.app.sheet.pos" xml:space="preserve">
+    <value>No.</value>
+  </data>
+  <data name="materials.app.sheet.name" xml:space="preserve">
+    <value>Name</value>
+  </data>
+  <data name="materials.app.sheet.unit" xml:space="preserve">
+    <value>Unit</value>
+  </data>
+  <data name="materials.card.exhausted" xml:space="preserve">
+    <value>⛔ run out</value>
+  </data>
+  <data name="materials.import.positions" xml:space="preserve">
+    <value>✏️ Positions</value>
+  </data>
+  <data name="materials.import.positions.hint" xml:space="preserve">
+    <value>Or «✏️ Positions» — strike a position off, mark it as run out, put it back, or add a new one under a free number.</value>
+  </data>
+  <data name="materials.import.positions.no_app" xml:space="preserve">
+    <value>Editing positions needs the Mini App — it is not published yet.</value>
+  </data>
+  <data name="materials.sheet.form.unreadable" xml:space="preserve">
+    <value>The form's answer could not be read. Open «✏️ Positions» again.</value>
+  </data>
+  <data name="materials.sheet.removed" xml:space="preserve">
+    <value>🗑 No. {0} {1} — struck off the sheet. Its requests stay as they are; the number is free for a new position.</value>
+  </data>
+  <data name="materials.sheet.exhausted" xml:space="preserve">
+    <value>⛔ No. {0} {1} — marked as run out. A foreman's request for it goes through flagged ⛔.</value>
+  </data>
+  <data name="materials.sheet.restored" xml:space="preserve">
+    <value>↩️ No. {0} {1} — back on the sheet.</value>
+  </data>
+  <data name="materials.sheet.added" xml:space="preserve">
+    <value>➕ No. {0} {1} — added to the sheet: {2} {3}.</value>
+  </data>
+  <data name="materials.sheet.number_taken" xml:space="preserve">
+    <value>Number {0} is already taken by a position of the sheet — strike it off first, or pick another number.</value>
+  </data>
+  <data name="materials.sheet.no_sheet" xml:space="preserve">
+    <value>The object has no sheet yet — send the .xlsx file first.</value>
+  </data>
+  <data name="materials.sheet.unchanged" xml:space="preserve">
+    <value>The position is already in that state — nothing changed.</value>
+  </data>
+  <data name="materials.sheet.gone" xml:space="preserve">
+    <value>There is no such position on the current sheet.</value>
+  </data>
+  <data name="materials.sheet.add.invalid" xml:space="preserve">
+    <value>Check the form: a number (up to 32 characters), a name and a quantity above zero are required; the price is a number in hryvnias.</value>
+  </data>
+  <data name="materials.app.sheet.state" xml:space="preserve">
+    <value>State</value>
+  </data>
+  <data name="materials.app.sheet.state.removed" xml:space="preserve">
+    <value>struck off</value>
+  </data>
+  <data name="materials.app.sheet.state.exhausted" xml:space="preserve">
+    <value>run out</value>
+  </data>
+  <data name="materials.app.sheet.add" xml:space="preserve">
+    <value>➕ Add a position</value>
+  </data>
+  <data name="materials.app.sheet.edit.note" xml:space="preserve">
+    <value>Press a row to strike the position off, mark it as run out, or put it back.</value>
+  </data>
+  <data name="materials.app.sheet.back" xml:space="preserve">
+    <value>◀️ Back to the sheet</value>
+  </data>
+  <data name="materials.app.sheet.position.title" xml:space="preserve">
+    <value>Sheet position</value>
+  </data>
+  <data name="materials.app.sheet.position.lead" xml:space="preserve">
+    <value>No. {0} · {1} — {2} {3}</value>
+  </data>
+  <data name="materials.app.sheet.position.state" xml:space="preserve">
+    <value>Now: {0}.</value>
+  </data>
+  <data name="materials.app.sheet.action" xml:space="preserve">
+    <value>What to do</value>
+  </data>
+  <data name="materials.app.sheet.action.remove" xml:space="preserve">
+    <value>🗑 Strike off the sheet</value>
+  </data>
+  <data name="materials.app.sheet.action.exhaust" xml:space="preserve">
+    <value>⛔ Mark as run out</value>
+  </data>
+  <data name="materials.app.sheet.action.restore" xml:space="preserve">
+    <value>↩️ Put back on the sheet</value>
+  </data>
+  <data name="materials.app.sheet.add.title" xml:space="preserve">
+    <value>New position</value>
+  </data>
+  <data name="materials.app.sheet.add.pos" xml:space="preserve">
+    <value>Position number</value>
+  </data>
+  <data name="materials.app.sheet.add.pos.hint" xml:space="preserve">
+    <value>A free number — the number of a struck-off position, or a new one: 48, 12.1.</value>
+  </data>
+  <data name="materials.app.sheet.add.name" xml:space="preserve">
+    <value>Name</value>
+  </data>
+  <data name="materials.app.sheet.add.unit" xml:space="preserve">
+    <value>Unit</value>
+  </data>
+  <data name="materials.app.sheet.add.unit.hint" xml:space="preserve">
+    <value>pcs, bag, t, m…</value>
+  </data>
+  <data name="materials.app.sheet.add.qty" xml:space="preserve">
+    <value>Planned quantity</value>
+  </data>
+  <data name="materials.app.sheet.add.price" xml:space="preserve">
+    <value>Unit price, UAH</value>
+  </data>
+  <data name="materials.app.sheet.add.price.hint" xml:space="preserve">
+    <value>Optional; blank means no price.</value>
+  </data>
+  <data name="materials.app.sheet.form.submit" xml:space="preserve">
+    <value>Save</value>
+  </data>
+  <data name="materials.app.sheet.form.required" xml:space="preserve">
+    <value>Fill in the required fields.</value>
+  </data>
+  <data name="materials.app.sheet.form.note" xml:space="preserve">
+    <value>On saving, the page closes and the bot says in the chat what changed.</value>
+  </data>
+  <data name="materials.event.sheet_edited" xml:space="preserve">
+    <value>The sheet was changed by hand.</value>
+  </data>
+  <data name="materials.monitoring.sheet_edited" xml:space="preserve">
+    <value>Resource sheet changed by hand</value>
+  </data>
+  <data name="materials.items.pick_button" xml:space="preserve">
+    <value>📋 Pick from the sheet</value>
+  </data>
+  <data name="materials.items.use_list" xml:space="preserve">
+    <value>Pick the positions from the list — the 📋 button below. It has a search, your frequent positions and «Not on the sheet? Add positions».</value>
+  </data>
+  <data name="materials.items.pick.unreadable" xml:space="preserve">
+    <value>The list's answer could not be read. Open the list again.</value>
+  </data>
+  <data name="materials.items.pick.empty" xml:space="preserve">
+    <value>Nothing was picked from the list.</value>
+  </data>
+  <data name="materials.app.pick.title" xml:space="preserve">
+    <value>New request</value>
+  </data>
+  <data name="materials.app.pick.lead" xml:space="preserve">
+    <value>{0} · sheet v{1}</value>
+  </data>
+  <data name="materials.app.pick.lead.no_sheet" xml:space="preserve">
+    <value>{0} · no sheet yet — add positions in words.</value>
+  </data>
+  <data name="materials.app.pick.no_object" xml:space="preserve">
+    <value>No object chosen. Go back to the chat and start the request again.</value>
+  </data>
+  <data name="materials.app.pick.note" xml:space="preserve">
+    <value>After «Next» the bot shows a card to check — you can fix it there.</value>
+  </data>
+  <data name="materials.app.pick.search" xml:space="preserve">
+    <value>Search the sheet</value>
+  </data>
+  <data name="materials.app.pick.all" xml:space="preserve">
+    <value>All fields</value>
+  </data>
+  <data name="materials.app.pick.no" xml:space="preserve">
+    <value>No.</value>
+  </data>
+  <data name="materials.app.pick.name" xml:space="preserve">
+    <value>Name</value>
+  </data>
+  <data name="materials.app.pick.found" xml:space="preserve">
+    <value>Found {0} of {1}</value>
+  </data>
+  <data name="materials.app.pick.frequent" xml:space="preserve">
+    <value>You often order:</value>
+  </data>
+  <data name="materials.app.pick.ordered" xml:space="preserve">
+    <value>Ordered: {0} {1}</value>
+  </data>
+  <data name="materials.app.pick.exhausted" xml:space="preserve">
+    <value>run out</value>
+  </data>
+  <data name="materials.app.pick.sheet_group" xml:space="preserve">
+    <value>From the sheet</value>
+  </data>
+  <data name="materials.app.pick.off_group" xml:space="preserve">
+    <value>Not on the sheet</value>
+  </data>
+  <data name="materials.app.pick.off_link" xml:space="preserve">
+    <value>Not on the sheet? Add a position</value>
+  </data>
+  <data name="materials.app.pick.off_placeholder" xml:space="preserve">
+    <value>reinforced tape</value>
+  </data>
+  <data name="materials.app.pick.off_hint" xml:space="preserve">
+    <value>The added position appears in the list under «Off the sheet» — change the quantity or fix the name there.</value>
+  </data>
+  <data name="materials.app.pick.off_add" xml:space="preserve">
+    <value>Add to the list</value>
+  </data>
+  <data name="materials.app.pick.nothing" xml:space="preserve">
+    <value>Nothing found — try another word or add a position below.</value>
+  </data>
+  <data name="materials.app.pick.none_chosen" xml:space="preserve">
+    <value>Nothing picked</value>
+  </data>
+  <data name="materials.app.pick.chosen" xml:space="preserve">
+    <value>Picked {0} pos.</value>
+  </data>
+  <data name="materials.app.pick.next" xml:space="preserve">
+    <value>Next</value>
+  </data>
+  <data name="materials.app.pick.too_many" xml:space="preserve">
+    <value>At most {0} positions</value>
+  </data>
+  <data name="materials.app.pick.bad_qty" xml:space="preserve">
+    <value>The quantity is a number, not below zero</value>
+  </data>
+  <data name="materials.app.pick.too_long" xml:space="preserve">
+    <value>Too much text in the positions not on the sheet — shorten the names or split the request in two.</value>
+  </data>
+  <data name="materials.app.column.date" xml:space="preserve">
+    <value>Date</value>
+  </data>
+  <data name="materials.app.column.expected" xml:space="preserve">
+    <value>Expected</value>
+  </data>
+  <data name="materials.app.requests.mine.title" xml:space="preserve">
+    <value>📋 Request status</value>
+  </data>
+  <data name="materials.app.requests.mine.lead" xml:space="preserve">
+    <value>{0} · requests: {1} · lines: {2}. Tap a header to sort.</value>
+  </data>
+  <data name="materials.app.requests.mine.empty" xml:space="preserve">
+    <value>No requests for this site yet.</value>
+  </data>
+  <data name="materials.app.requests.cancel.note" xml:space="preserve">
+    <value>A request not yet ordered can be cancelled — tap its row.</value>
+  </data>
+  <data name="materials.app.cancel.title" xml:space="preserve">
+    <value>❌ Cancel request</value>
+  </data>
+  <data name="materials.app.cancel.lead" xml:space="preserve">
+    <value>Request {0} of {1}</value>
+  </data>
+  <data name="materials.app.cancel.lines" xml:space="preserve">
+    <value>Lines</value>
+  </data>
+  <data name="materials.app.cancel.confirm" xml:space="preserve">
+    <value>Yes, cancel this request</value>
+  </data>
+  <data name="materials.app.cancel.submit" xml:space="preserve">
+    <value>❌ Cancel</value>
+  </data>
+  <data name="materials.app.cancel.note" xml:space="preserve">
+    <value>On cancelling, the page closes and the bot says in the chat that the request is cancelled.</value>
+  </data>
+  <data name="materials.app.cancel.back" xml:space="preserve">
+    <value>◀️ Back to request status</value>
+  </data>
+  <data name="materials.app.cancel.gone" xml:space="preserve">
+    <value>This request can no longer be cancelled — it is gone or already ordered.</value>
+  </data>
+  <data name="materials.action.cancel.unreadable" xml:space="preserve">
+    <value>Could not read the page’s answer. Open «📋 Request status» again.</value>
+  </data>
+  <data name="materials.action.cancel.unconfirmed" xml:space="preserve">
+    <value>Not cancelled: turn on the confirmation switch on the page.</value>
+  </data>
+  <data name="materials.app.pick.off_name" xml:space="preserve">
+    <value>Material</value>
+  </data>
+  <data name="materials.app.pick.off_qty" xml:space="preserve">
+    <value>Quantity</value>
+  </data>
+  <data name="materials.app.pick.off_unit" xml:space="preserve">
+    <value>Unit</value>
+  </data>
+  <data name="materials.app.pick.off_bad_name" xml:space="preserve">
+    <value>Write the material’s name</value>
+  </data>
+  <data name="materials.app.pick.off_whole" xml:space="preserve">
+    <value>A whole number for «{0}»</value>
+  </data>
+  <data name="materials.invoice.way.title" xml:space="preserve">
+    <value>📄 Delivery note</value>
+  </data>
+  <data name="materials.invoice.way" xml:space="preserve">
+    <value>Delivery note for {0}. How will you hand it in?</value>
+  </data>
+  <data name="materials.invoice.way.next" xml:space="preserve">
+    <value>📷 Photo — photograph the paper, as before. 📝 Pick positions — tick what arrived, without a photo.</value>
+  </data>
+  <data name="materials.invoice.way.photo" xml:space="preserve">
+    <value>📷 Photo</value>
+  </data>
+  <data name="materials.invoice.way.form" xml:space="preserve">
+    <value>📝 Pick positions</value>
+  </data>
+  <data name="materials.invoice.way.hint" xml:space="preserve">
+    <value>The buttons below 👇</value>
+  </data>
+  <data name="materials.invoice.way.unreadable" xml:space="preserve">
+    <value>Could not read the page’s answer. Press «📝 Pick positions» again.</value>
+  </data>
+  <data name="materials.invoice.way.unrequested" xml:space="preserve">
+    <value>no request</value>
+  </data>
+  <data name="materials.form.request_gone" xml:space="preserve">
+    <value>The request is gone or takes no more deliveries. Start again.</value>
+  </data>
+  <data name="materials.form.line_gone" xml:space="preserve">
+    <value>The request has no such line. Open the page again.</value>
+  </data>
+  <data name="materials.form.bad_qty" xml:space="preserve">
+    <value>The quantity of «{0}» must be a number above zero.</value>
+  </data>
+  <data name="materials.form.bad_line" xml:space="preserve">
+    <value>Line «{0}»: a name and a quantity above zero are needed.</value>
+  </data>
+  <data name="materials.form.empty" xml:space="preserve">
+    <value>Nothing chosen — tick what arrived.</value>
+  </data>
+  <data name="materials.form.too_many" xml:space="preserve">
+    <value>At most {0} lines at a time.</value>
+  </data>
+  <data name="materials.form.plan_prices" xml:space="preserve">
+    <value>Prices are the plan prices of the sheet.</value>
+  </data>
+  <data name="materials.match.form" xml:space="preserve">
+    <value>named by the foreman</value>
+  </data>
+  <data name="materials.match.form_instead" xml:space="preserve">
+    <value>replaces «{0}» — named by the foreman</value>
+  </data>
+  <data name="materials.form.office.what" xml:space="preserve">
+    <value>🤖 Posted automatically: {0} · request {1} · {2}</value>
+  </data>
+  <data name="materials.form.office.next" xml:space="preserve">
+    <value>The foreman ticked what arrived. Every line is the request’s, within what was ordered, at plan prices. If something is wrong, reverse the posting.</value>
+  </data>
+  <data name="materials.form.office.line" xml:space="preserve">
+    <value>{0} — {1} {2} · {3}</value>
+  </data>
+  <data name="materials.form.office.total" xml:space="preserve">
+    <value>Total at plan prices: {0} · sent by {1}</value>
+  </data>
+  <data name="materials.form.office.reverse" xml:space="preserve">
+    <value>↩️ Reverse the posting</value>
+  </data>
+  <data name="materials.form.reverse.not_posted" xml:space="preserve">
+    <value>This delivery is not posted ({0}) — nothing to reverse.</value>
+  </data>
+  <data name="materials.form.reverse.nothing" xml:space="preserve">
+    <value>Nothing left to reverse.</value>
+  </data>
+  <data name="materials.form.reverse.reason" xml:space="preserve">
+    <value>Reversed by the office: {0}</value>
+  </data>
+  <data name="materials.form.reverse.done" xml:space="preserve">
+    <value>↩️ Posting {0} reversed. The request lines are open again.</value>
+  </data>
+  <data name="materials.notify.reversed" xml:space="preserve">
+    <value>↩️ The posting of delivery {0} was reversed ({1}). If the material did arrive, send the delivery again.</value>
+  </data>
+  <data name="materials.app.deliver.title" xml:space="preserve">
+    <value>📦 What arrived</value>
+  </data>
+  <data name="materials.app.deliver.lead" xml:space="preserve">
+    <value>{0} of {1} · {2}</value>
+  </data>
+  <data name="materials.app.deliver.lead.unrequested" xml:space="preserve">
+    <value>No request · {0}</value>
+  </data>
+  <data name="materials.app.deliver.request_gone" xml:space="preserve">
+    <value>The request is gone or takes no more deliveries. Go back to the chat and start again.</value>
+  </data>
+  <data name="materials.app.deliver.search" xml:space="preserve">
+    <value>Search the request</value>
+  </data>
+  <data name="materials.app.deliver.request_group" xml:space="preserve">
+    <value>From the request</value>
+  </data>
+  <data name="materials.app.deliver.off_group" xml:space="preserve">
+    <value>Not on the request</value>
+  </data>
+  <data name="materials.app.deliver.off_link" xml:space="preserve">
+    <value>Something arrived that is not on the request? Add a position</value>
+  </data>
+  <data name="materials.app.deliver.off_hint" xml:space="preserve">
+    <value>The position appears under «Not on the request». With any such position the estimator checks the delivery.</value>
+  </data>
+  <data name="materials.app.deliver.nothing" xml:space="preserve">
+    <value>Nothing found — try another word or add a position below.</value>
+  </data>
+  <data name="materials.app.deliver.chosen" xml:space="preserve">
+    <value>Arrived: {0} line(s)</value>
+  </data>
+  <data name="materials.app.deliver.next" xml:space="preserve">
+    <value>Send</value>
+  </data>
+  <data name="materials.app.deliver.received" xml:space="preserve">
+    <value>Arrived {0} of {1}</value>
+  </data>
+  <data name="materials.app.deliver.left" xml:space="preserve">
+    <value>{0} left →</value>
+  </data>
+  <data name="materials.app.deliver.complete" xml:space="preserve">
+    <value>in full</value>
+  </data>
+  <data name="materials.app.deliver.money" xml:space="preserve">
+    <value>Cost of the whole line, ₴</value>
+  </data>
+  <data name="materials.app.deliver.bad_money" xml:space="preserve">
+    <value>Cost must be a number, e.g. 1240 or 1240.50</value>
+  </data>
+  <data name="materials.app.deliver.instead" xml:space="preserve">
+    <value>Instead of a request line</value>
+  </data>
+  <data name="materials.app.deliver.instead_none" xml:space="preserve">
+    <value>— not a replacement —</value>
+  </data>
+  <data name="materials.app.deliver.note" xml:space="preserve">
+    <value>Every line from the request and within what was ordered — the delivery is posted automatically and the estimator is told. Otherwise the estimator checks it.</value>
+  </data>
+  <data name="materials.app.deliver.note.review" xml:space="preserve">
+    <value>The estimator checks the delivery before it is posted.</value>
+  </data>
+  <data name="materials.delivery.at.reversed" xml:space="preserve">
+    <value>posting reversed</value>
+  </data>
+  <data name="materials.event.delivery_reversed" xml:space="preserve">
+    <value>The posting of a delivery was reversed by the office.</value>
+  </data>
+  <data name="materials.monitoring.delivery_reversed" xml:space="preserve">
+    <value>A posting was reversed and the request lines reopened</value>
+  </data>
+  <data name="materials.delivery.sent.form" xml:space="preserve">
+    <value>📥 {0}: handed to the estimator to check.</value>
+  </data>
+</root>

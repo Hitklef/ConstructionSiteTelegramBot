@@ -1,0 +1,26 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!-- The Mini App's shell (plan/20). Two kinds of test and no others: the signature check, against vectors built
+       the way Telegram builds them, because that one function is the whole of the app's authentication; and the HTML,
+       asserted as a string, which is what writing the pages by hand rather than in Razor bought. The pages over a
+       real server, a real database and a real bot token are in IBK.Bots.Host.Tests, where HostFixture already is. -->
+  <PropertyGroup>
+    <RootNamespace>IBK.Bots.MiniApp.Tests</RootNamespace>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.NET.Test.Sdk" />
+    <PackageReference Include="xunit" />
+    <PackageReference Include="xunit.runner.visualstudio" PrivateAssets="all" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Using Include="Xunit" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\src\Platform\IBK.Bots.Core.Abstractions\IBK.Bots.Core.Abstractions.csproj" />
+    <ProjectReference Include="..\..\src\Platform\IBK.Bots.MiniApp\IBK.Bots.MiniApp.csproj" />
+  </ItemGroup>
+
+</Project>

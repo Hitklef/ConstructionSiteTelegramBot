@@ -1,0 +1,38 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!-- The Expenses module's tests (part 13): the record flow, the submission job, the cards and corrections against
+       the platform's fakes (FakeTelegramTransport, FakeAiRuntime, a real PostgreSQL), the module through the two
+       contract suites and the recognition contract. -->
+  <PropertyGroup>
+    <RootNamespace>IBK.Bots.Expenses.Tests</RootNamespace>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="coverlet.collector" />
+    <PackageReference Include="Microsoft.Extensions.DependencyInjection" />
+    <PackageReference Include="Microsoft.NET.Test.Sdk" />
+    <PackageReference Include="Npgsql" />
+    <PackageReference Include="xunit" />
+    <PackageReference Include="xunit.runner.visualstudio" PrivateAssets="all" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Using Include="Xunit" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <!-- The golden receipt of part 11, linked rather than copied: one binary in the repository, read by two suites. -->
+    <None Include="..\IBK.Bots.Ai.Tests\Assets\receipt-sample.jpg" Link="Assets\receipt-sample.jpg" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\src\Modules\IBK.Bots.Expenses.Application\IBK.Bots.Expenses.Application.csproj" />
+    <ProjectReference Include="..\..\src\Modules\IBK.Bots.Expenses.Infrastructure\IBK.Bots.Expenses.Infrastructure.csproj" />
+    <ProjectReference Include="..\..\src\Platform\IBK.Bots.Core.Abstractions\IBK.Bots.Core.Abstractions.csproj" />
+    <ProjectReference Include="..\..\src\Platform\IBK.Bots.Core\IBK.Bots.Core.csproj" />
+    <ProjectReference Include="..\..\src\Platform\IBK.Bots.Core.Data\IBK.Bots.Core.Data.csproj" />
+    <ProjectReference Include="..\..\src\Platform\IBK.Bots.Ai\IBK.Bots.Ai.csproj" />
+    <ProjectReference Include="..\IBK.Bots.Testing\IBK.Bots.Testing.csproj" />
+  </ItemGroup>
+
+</Project>

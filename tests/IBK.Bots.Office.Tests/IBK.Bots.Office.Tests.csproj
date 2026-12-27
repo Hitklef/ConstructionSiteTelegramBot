@@ -1,0 +1,35 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!-- The Office module's tests (part 17): the queue as the ПТО reads it, a decision taken from it, the operations
+       of another module reached from its sub-menu, the role gate, and both contract suites. The module owns no
+       table, so every test here is about what it shows and what it hands over — which is the whole module. -->
+  <PropertyGroup>
+    <RootNamespace>IBK.Bots.Office.Tests</RootNamespace>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.Extensions.DependencyInjection" />
+    <PackageReference Include="Microsoft.NET.Test.Sdk" />
+    <PackageReference Include="Npgsql" />
+    <PackageReference Include="xunit" />
+    <PackageReference Include="xunit.runner.visualstudio" PrivateAssets="all" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Using Include="Xunit" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\src\Modules\IBK.Bots.Materials.Domain\IBK.Bots.Materials.Domain.csproj" />
+    <ProjectReference Include="..\..\src\Modules\IBK.Bots.Materials.Application\IBK.Bots.Materials.Application.csproj" />
+    <ProjectReference Include="..\..\src\Modules\IBK.Bots.Materials.Infrastructure\IBK.Bots.Materials.Infrastructure.csproj" />
+    <ProjectReference Include="..\..\src\Modules\IBK.Bots.Office.Application\IBK.Bots.Office.Application.csproj" />
+    <ProjectReference Include="..\..\src\Modules\IBK.Bots.Office.Infrastructure\IBK.Bots.Office.Infrastructure.csproj" />
+    <ProjectReference Include="..\..\src\Platform\IBK.Bots.Ai\IBK.Bots.Ai.csproj" />
+    <ProjectReference Include="..\..\src\Platform\IBK.Bots.Core.Abstractions\IBK.Bots.Core.Abstractions.csproj" />
+    <ProjectReference Include="..\..\src\Platform\IBK.Bots.Core\IBK.Bots.Core.csproj" />
+    <ProjectReference Include="..\..\src\Platform\IBK.Bots.Core.Data\IBK.Bots.Core.Data.csproj" />
+    <ProjectReference Include="..\IBK.Bots.Testing\IBK.Bots.Testing.csproj" />
+  </ItemGroup>
+
+</Project>

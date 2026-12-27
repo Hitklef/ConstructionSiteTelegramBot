@@ -1,0 +1,7 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!-- The staffing rules that are true whatever the bot looks like (plan/14 §5): what a worker's name is, how a
+       written list of them becomes people. Lifted as rules from StaffTrackerBot
+       (TextNormalizer, PersonName, the people half of its message parser); no package or project references. -->
+
+</Project>

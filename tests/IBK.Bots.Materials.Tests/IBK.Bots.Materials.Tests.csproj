@@ -1,0 +1,36 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!-- The Materials module's tests, first half (part 15): the text a foreman writes, the card it becomes, the
+       numbering, the office's approval, «Стан заявок» and the cancel rules against a real PostgreSQL and the
+       platform's fakes; the AVK import and its discrepancy report against a workbook built in the test; and the
+       module through the two contract suites. Second half (part 16): a photographed delivery note through the
+       matcher, the differences card, the foreman's answer and the office's decision — with the reading itself
+       substituted, because the pipeline behind it belongs to part 11 and is tested there. -->
+  <PropertyGroup>
+    <RootNamespace>IBK.Bots.Materials.Tests</RootNamespace>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.Extensions.DependencyInjection" />
+    <PackageReference Include="Microsoft.NET.Test.Sdk" />
+    <PackageReference Include="Npgsql" />
+    <PackageReference Include="xunit" />
+    <PackageReference Include="xunit.runner.visualstudio" PrivateAssets="all" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Using Include="Xunit" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\src\Modules\IBK.Bots.Materials.Domain\IBK.Bots.Materials.Domain.csproj" />
+    <ProjectReference Include="..\..\src\Modules\IBK.Bots.Materials.Application\IBK.Bots.Materials.Application.csproj" />
+    <ProjectReference Include="..\..\src\Modules\IBK.Bots.Materials.Infrastructure\IBK.Bots.Materials.Infrastructure.csproj" />
+    <ProjectReference Include="..\..\src\Platform\IBK.Bots.Ai\IBK.Bots.Ai.csproj" />
+    <ProjectReference Include="..\..\src\Platform\IBK.Bots.Core.Abstractions\IBK.Bots.Core.Abstractions.csproj" />
+    <ProjectReference Include="..\..\src\Platform\IBK.Bots.Core\IBK.Bots.Core.csproj" />
+    <ProjectReference Include="..\..\src\Platform\IBK.Bots.Core.Data\IBK.Bots.Core.Data.csproj" />
+    <ProjectReference Include="..\IBK.Bots.Testing\IBK.Bots.Testing.csproj" />
+  </ItemGroup>
+
+</Project>

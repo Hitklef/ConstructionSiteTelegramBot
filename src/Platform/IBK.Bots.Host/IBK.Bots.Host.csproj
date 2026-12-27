@@ -1,0 +1,42 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <RootNamespace>IBK.Bots.Host</RootNamespace>
+    <UserSecretsId>IBK.Bots.Host</UserSecretsId>
+    <!-- Speed first (AGENT_GUIDE §2.10): precompiled code and profile-guided tiering in Release builds -->
+    <TieredPGO>true</TieredPGO>
+    <PublishReadyToRun Condition="'$(Configuration)' == 'Release'">true</PublishReadyToRun>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Serilog.Extensions.Hosting" />
+    <PackageReference Include="Serilog.Formatting.Compact" />
+    <PackageReference Include="Serilog.Sinks.Console" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\IBK.Bots.Ai\IBK.Bots.Ai.csproj" />
+    <ProjectReference Include="..\IBK.Bots.Core\IBK.Bots.Core.csproj" />
+    <ProjectReference Include="..\IBK.Bots.Core.Data\IBK.Bots.Core.Data.csproj" />
+    <ProjectReference Include="..\IBK.Bots.MiniApp\IBK.Bots.MiniApp.csproj" />
+    <ProjectReference Include="..\IBK.Bots.Reporting\IBK.Bots.Reporting.csproj" />
+    <!-- The Expenses module (part 13): registered by name in HostApplication with AddBotModule -->
+    <ProjectReference Include="..\..\Modules\IBK.Bots.Admin.Infrastructure\IBK.Bots.Admin.Infrastructure.csproj" />
+    <ProjectReference Include="..\..\Modules\IBK.Bots.Expenses.Infrastructure\IBK.Bots.Expenses.Infrastructure.csproj" />
+    <ProjectReference Include="..\..\Modules\IBK.Bots.Materials.Infrastructure\IBK.Bots.Materials.Infrastructure.csproj" />
+    <ProjectReference Include="..\..\Modules\IBK.Bots.Office.Infrastructure\IBK.Bots.Office.Infrastructure.csproj" />
+    <ProjectReference Include="..\..\Modules\IBK.Bots.Staffing.Infrastructure\IBK.Bots.Staffing.Infrastructure.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <!-- Local files with secrets never reach publish output or the image; neither does the template (it is documentation) -->
+    <Content Update="appsettings.*.Local.json" CopyToPublishDirectory="Never" />
+    <Content Update="appsettings.Local.example.json" CopyToPublishDirectory="Never" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <InternalsVisibleTo Include="IBK.Bots.Host.Tests" />
+    <InternalsVisibleTo Include="IBK.Bots.Testing" />
+  </ItemGroup>
+
+</Project>

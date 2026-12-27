@@ -1,0 +1,12 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!-- The Expenses module's use-case layer, re-expressed on the platform in part 13 (plan/13 §5): what the model
+       returns and how it is read, what a prepared submission is and when it is doubtful, and the abstractions the
+       infrastructure implements — stores over schema `expenses`, recognition over the platform's vision and AI.
+       Nothing here knows Telegram or a database. -->
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\Platform\IBK.Bots.Core.Abstractions\IBK.Bots.Core.Abstractions.csproj" />
+  </ItemGroup>
+
+</Project>

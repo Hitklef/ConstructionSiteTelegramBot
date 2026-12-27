@@ -1,0 +1,12 @@
+# Build the image on the server from a checkout: that is how the server gets it (runbook §3.1, §5).
+# Layout: /opt/ibk-bots/{docker-compose.yml, docker-compose.build.yml,
+# .env, secrets/, db/} and the checkout at /opt/ibk-bots/src. With IBK_IMAGE=ibk-bots:local in .env:
+#   docker compose -f docker-compose.yml -f docker-compose.build.yml build app
+#   docker compose up -d
+# The plain `docker compose up -d` (base file only) then runs the image just built.
+services:
+  app:
+    build:
+      context: ${IBK_SOURCE:-./src}
+      dockerfile: Dockerfile
+    image: ${IBK_IMAGE:-ibk-bots:local}

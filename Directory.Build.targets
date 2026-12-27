@@ -1,0 +1,76 @@
+<!--
+  Build-time checks that a code review should never have to make (SECURITY §2, part 24).
+
+  RawSqlCheck: `dotnet build` fails when any compiled .cs file calls an EF Core raw-SQL API — FromSqlRaw, ExecuteSqlRaw,
+  ExecuteSqlRawAsync, SqlQueryRaw — with an interpolated ($"…") or concatenated ("…" + x) string. Those APIs take the
+  text as SQL; a value that reaches it through interpolation is an injection waiting for its input. The parameterised
+  forms (FromSqlInterpolated, ExecuteSqlInterpolated, SqlQuery, FromSql with a FormattableString) are not matched: they
+  turn the holes into parameters. A justified exception is one line in build/raw-sql-allowlist.txt
+  (`<project-relative path>|<reason>`); the list is meant to stay empty.
+-->
+<Project>
+
+  <PropertyGroup>
+    <RawSqlAllowList>$(RepoRoot)build/raw-sql-allowlist.txt</RawSqlAllowList>
+    <RawSqlPattern>\b(FromSqlRaw|ExecuteSqlRaw|ExecuteSqlRawAsync|SqlQueryRaw)\s*(&lt;[^&gt;]*&gt;)?\s*\(\s*(\$@?"|@\$"|\$"""|[A-Za-z_][A-Za-z0-9_.]*\s*\+|"[^"\n]*"\s*\+)</RawSqlPattern>
+  </PropertyGroup>
+
+  <UsingTask TaskName="RawSqlCheck" TaskFactory="RoslynCodeTaskFactory" AssemblyFile="$(MSBuildToolsPath)\Microsoft.Build.Tasks.Core.dll">
+    <ParameterGroup>
+      <Sources ParameterType="Microsoft.Build.Framework.ITaskItem[]" Required="true" />
+      <Pattern ParameterType="System.String" Required="true" />
+      <AllowListPath ParameterType="System.String" Required="true" />
+      <ProjectDirectory ParameterType="System.String" Required="true" />
+    </ParameterGroup>
+    <Task>
+      <Using Namespace="System" />
+      <Using Namespace="System.IO" />
+      <Using Namespace="System.Linq" />
+      <Using Namespace="System.Text.RegularExpressions" />
+      <Code Type="Method" Language="cs"><![CDATA[
+        public override bool Execute()
+        {
+            var allowed = new System.Collections.Generic.HashSet<string>(StringComparer.OrdinalIgnoreCase);
+            if (File.Exists(AllowListPath))
+            {
+                foreach (var line in File.ReadAllLines(AllowListPath))
+                {
+                    var trimmed = line.Trim();
+                    if (trimmed.Length == 0 || trimmed.StartsWith("#")) continue;
+                    allowed.Add(trimmed.Split('|')[0].Trim().Replace('\\', '/'));
+                }
+            }
+
+            var projectDirectory = Path.GetFullPath(ProjectDirectory).Replace('\\', '/').TrimEnd('/') + "/";
+            var regex = new Regex(Pattern, RegexOptions.CultureInvariant, TimeSpan.FromSeconds(5));
+            var failed = false;
+            foreach (var source in Sources)
+            {
+                var path = source.GetMetadata("FullPath");
+                var normalized = path.Replace('\\', '/');
+                if (!File.Exists(path) || normalized.Contains("/obj/")) continue;
+                var relative = normalized.StartsWith(projectDirectory, StringComparison.OrdinalIgnoreCase) ? normalized.Substring(projectDirectory.Length) : normalized;
+                if (allowed.Contains(relative)) continue;
+                var text = File.ReadAllText(path);
+                foreach (Match match in regex.Matches(text))
+                {
+                    var lineNumber = text.Take(match.Index).Count(c => c == '\n') + 1;
+                    Log.LogError(null, "IBK0001", null, path, lineNumber, 1, lineNumber, 1,
+                        "Raw SQL built from a string ({0}) — SECURITY §2 forbids it; use FromSqlInterpolated/ExecuteSqlInterpolated/SqlQuery with a FormattableString, or NpgsqlCommand parameters. Justified exceptions go to build/raw-sql-allowlist.txt.",
+                        match.Value.Trim());
+                    failed = true;
+                }
+            }
+
+            return !failed;
+        }
+      ]]></Code>
+    </Task>
+  </UsingTask>
+
+  <!-- Before the compiler, on the same files it compiles; skipped for design-time builds, which have no need of it. -->
+  <Target Name="RawSqlCheck" BeforeTargets="CoreCompile" Condition="'$(DesignTimeBuild)' != 'true' AND '$(RawSqlCheckEnabled)' != 'false'">
+    <RawSqlCheck Sources="@(Compile)" Pattern="$(RawSqlPattern)" AllowListPath="$(RawSqlAllowList)" ProjectDirectory="$(MSBuildProjectDirectory)" />
+  </Target>
+
+</Project>

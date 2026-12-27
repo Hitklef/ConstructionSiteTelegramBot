@@ -1,0 +1,354 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence><xsd:element name="value" type="xsd:string" minOccurs="0" /></xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence><xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" /></xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="expenses.menu" xml:space="preserve">
+    <value>🧾 Receipt / expense</value>
+  </data>
+  <data name="expenses.kind" xml:space="preserve">
+    <value>How do you want to hand the expense in?</value>
+  </data>
+  <data name="expenses.kind.title" xml:space="preserve">
+    <value>Format</value>
+  </data>
+  <data name="expenses.kind.next" xml:space="preserve">
+    <value>✍️ Text — write what was bought and for how much. 📷 Photo — one photo of a printed receipt. 📋 — what was recorded today.</value>
+  </data>
+  <data name="expenses.kind.hint" xml:space="preserve">
+    <value>Pick a button: ✍️ Text, 📷 Photo or 📋 My records 👇</value>
+  </data>
+  <data name="expenses.kind.text" xml:space="preserve">
+    <value>✍️ Text</value>
+  </data>
+  <data name="expenses.kind.photo" xml:space="preserve">
+    <value>📷 Photo</value>
+  </data>
+  <data name="expenses.kind.records" xml:space="preserve">
+    <value>📋 My records</value>
+  </data>
+  <data name="expenses.text" xml:space="preserve">
+    <value>Write what was bought and for how much, in one message:
+• Cement M500 10 bags 1850
+• nails 320, paint 4500</value>
+  </data>
+  <data name="expenses.text.title" xml:space="preserve">
+    <value>✍️ text</value>
+  </data>
+  <data name="expenses.text.next" xml:space="preserve">
+    <value>I add the object, the foreman and the date myself. The result arrives here in a few seconds.</value>
+  </data>
+  <data name="expenses.text.hint" xml:space="preserve">
+    <value>Write it as text: item and price, e.g. “nails 320, paint 4500”.</value>
+  </data>
+  <data name="expenses.photo" xml:space="preserve">
+    <value>Send one photo of the receipt: the whole receipt in the frame, no shadow, straight on.</value>
+  </data>
+  <data name="expenses.photo.title" xml:space="preserve">
+    <value>📷 photo</value>
+  </data>
+  <data name="expenses.photo.next" xml:space="preserve">
+    <value>⚠️ Only printed receipts are recognised. One photo = one receipt. A handwritten receipt or an invoice — ◀️ Back and ✍️ Text.</value>
+  </data>
+  <data name="expenses.photo.hint" xml:space="preserve">
+    <value>One photo of the receipt is needed. Albums are not accepted — send the receipt as a single photo.</value>
+  </data>
+  <data name="expenses.photo.duplicate" xml:space="preserve">
+    <value>♻️ This very photo has already been recorded. Send another receipt.</value>
+  </data>
+  <data name="expenses.hint.too_many_pending" xml:space="preserve">
+    <value>⏳ Wait for the previous expenses first — they are still being processed.</value>
+  </data>
+  <data name="expenses.records.title" xml:space="preserve">
+    <value>📋 My records</value>
+  </data>
+  <data name="expenses.records.empty" xml:space="preserve">
+    <value>Nothing has been recorded today yet.</value>
+  </data>
+  <data name="expenses.records.what" xml:space="preserve">
+    <value>Sent today:</value>
+  </data>
+  <data name="expenses.records.next" xml:space="preserve">
+    <value>↩️ A record can be cancelled within {0} min of writing — with the button below.</value>
+  </data>
+  <data name="expenses.records.total" xml:space="preserve">
+    <value>Total today: {0}</value>
+  </data>
+  <data name="expenses.records.undo" xml:space="preserve">
+    <value>↩️ Cancel {0}</value>
+  </data>
+  <data name="expenses.records.hint" xml:space="preserve">
+    <value>The buttons are below 👇</value>
+  </data>
+  <data name="expenses.ack.text" xml:space="preserve">
+    <value>Got the expense, processing — the result arrives here in a few seconds.</value>
+  </data>
+  <data name="expenses.ack.photo" xml:space="preserve">
+    <value>Got the photo, reading the receipt — up to a minute. The result and the confirmation button arrive here.</value>
+  </data>
+  <data name="expenses.ref.photo" xml:space="preserve">
+    <value>receipt {0}</value>
+  </data>
+  <data name="expenses.ref.text" xml:space="preserve">
+    <value>text {0}</value>
+  </data>
+  <data name="expenses.card.check" xml:space="preserve">
+    <value>Check the record</value>
+  </data>
+  <data name="expenses.card.next" xml:space="preserve">
+    <value>If everything is right — ✅ Write as is. If not — ✏️ Fix or ❌ Cancel.</value>
+  </data>
+  <data name="expenses.card.total" xml:space="preserve">
+    <value>Total: {0}</value>
+  </data>
+  <data name="expenses.card.question" xml:space="preserve">
+    <value>A clarification is needed</value>
+  </data>
+  <data name="expenses.card.question.default" xml:space="preserve">
+    <value>Items or amounts are missing. Write what was bought and for how much.</value>
+  </data>
+  <data name="expenses.card.question.example" xml:space="preserve">
+    <value>E.g.: {0}</value>
+  </data>
+  <data name="expenses.card.question.next" xml:space="preserve">
+    <value>Press ✍️ Reply and write the answer — or ❌ Cancel.</value>
+  </data>
+  <data name="expenses.btn.write" xml:space="preserve">
+    <value>✅ Write as is</value>
+  </data>
+  <data name="expenses.btn.fix" xml:space="preserve">
+    <value>✏️ Fix</value>
+  </data>
+  <data name="expenses.btn.cancel" xml:space="preserve">
+    <value>❌ Cancel</value>
+  </data>
+  <data name="expenses.btn.answer" xml:space="preserve">
+    <value>✍️ Reply</value>
+  </data>
+  <data name="expenses.btn.undo" xml:space="preserve">
+    <value>↩️ Cancel</value>
+  </data>
+  <data name="expenses.btn.amount" xml:space="preserve">
+    <value>✏️ Amount</value>
+  </data>
+  <data name="expenses.btn.name" xml:space="preserve">
+    <value>✏️ Name</value>
+  </data>
+  <data name="expenses.btn.date" xml:space="preserve">
+    <value>📅 Date</value>
+  </data>
+  <data name="expenses.btn.currency" xml:space="preserve">
+    <value>🏷 Currency</value>
+  </data>
+  <data name="expenses.btn.photo" xml:space="preserve">
+    <value>📷 Another photo</value>
+  </data>
+  <data name="expenses.btn.back" xml:space="preserve">
+    <value>◀️ Back</value>
+  </data>
+  <data name="expenses.btn.ok" xml:space="preserve">
+    <value>✅ Done</value>
+  </data>
+  <data name="expenses.keypad.what" xml:space="preserve">
+    <value>New amount for “{0}”: {1}</value>
+  </data>
+  <data name="expenses.result.written" xml:space="preserve">
+    <value>Recorded</value>
+  </data>
+  <data name="expenses.result.next" xml:space="preserve">
+    <value>It can be cancelled within {0} min — with the button below.</value>
+  </data>
+  <data name="expenses.result.cancelled" xml:space="preserve">
+    <value>The expense was cancelled; nothing was recorded.</value>
+  </data>
+  <data name="expenses.result.record_cancelled" xml:space="preserve">
+    <value>The record was cancelled.</value>
+  </data>
+  <data name="expenses.result.too_dark" xml:space="preserve">
+    <value>The photo is too dark — the receipt cannot be read.</value>
+  </data>
+  <data name="expenses.result.blurry" xml:space="preserve">
+    <value>The photo is blurred — the receipt cannot be read.</value>
+  </data>
+  <data name="expenses.result.too_large" xml:space="preserve">
+    <value>The photo is too large — the receipt was not processed.</value>
+  </data>
+  <data name="expenses.result.unrecognized" xml:space="preserve">
+    <value>The receipt could not be recognised.</value>
+  </data>
+  <data name="expenses.result.unrecognized.next" xml:space="preserve">
+    <value>Send a clearer photo or write the items as text. Only printed receipts are recognised.</value>
+  </data>
+  <data name="expenses.result.retake.next" xml:space="preserve">
+    <value>Take the photo again in better light, the whole receipt in the frame — and send it once more.</value>
+  </data>
+  <data name="expenses.result.failed" xml:space="preserve">
+    <value>The expense could not be processed.</value>
+  </data>
+  <data name="expenses.warn.low_confidence" xml:space="preserve">
+    <value>⚠️ Not sure about the amounts — check carefully.</value>
+  </data>
+  <data name="expenses.warn.total_mismatch" xml:space="preserve">
+    <value>⚠️ The receipt says {0}, but the items add up to {1}.</value>
+  </data>
+  <data name="expenses.warn.large_amount" xml:space="preserve">
+    <value>⚠️ A large amount — check for an extra zero.</value>
+  </data>
+  <data name="expenses.warn.possible_duplicate" xml:space="preserve">
+    <value>⚠️ It looks like this receipt was already recorded today.</value>
+  </data>
+  <data name="expenses.status.needs_you" xml:space="preserve">
+    <value>waiting for your confirmation</value>
+  </data>
+  <data name="expenses.status.processing" xml:space="preserve">
+    <value>processing</value>
+  </data>
+  <data name="expenses.status.cancelled" xml:space="preserve">
+    <value>cancelled</value>
+  </data>
+  <data name="expenses.status.failed" xml:space="preserve">
+    <value>not processed</value>
+  </data>
+  <data name="expenses.status.line" xml:space="preserve">
+    <value>{0} · “{1}” · {2}</value>
+  </data>
+  <data name="expenses.items.one" xml:space="preserve">
+    <value>item</value>
+  </data>
+  <data name="expenses.items.few" xml:space="preserve">
+    <value>items</value>
+  </data>
+  <data name="expenses.items.many" xml:space="preserve">
+    <value>items</value>
+  </data>
+  <data name="expenses.toast.already" xml:space="preserve">
+    <value>Already recorded</value>
+  </data>
+  <data name="expenses.toast.written" xml:space="preserve">
+    <value>Recorded ✅</value>
+  </data>
+  <data name="expenses.toast.cancelled" xml:space="preserve">
+    <value>Cancelled</value>
+  </data>
+  <data name="expenses.toast.window" xml:space="preserve">
+    <value>It can no longer be cancelled — more than {0} min have passed.</value>
+  </data>
+  <data name="expenses.toast.not_applied" xml:space="preserve">
+    <value>Could not apply — check the value.</value>
+  </data>
+  <data name="expenses.toast.amount_empty" xml:space="preserve">
+    <value>Type the amount with the digits.</value>
+  </data>
+  <data name="expenses.fix_name.title" xml:space="preserve">
+    <value>✏️ Name</value>
+  </data>
+  <data name="expenses.fix_name.what" xml:space="preserve">
+    <value>Write the correct name of the item.</value>
+  </data>
+  <data name="expenses.fix_name.next" xml:space="preserve">
+    <value>Tap the text below to copy it, fix it and send.</value>
+  </data>
+  <data name="expenses.fix_name.hint" xml:space="preserve">
+    <value>Write the name as text (2 characters or more).</value>
+  </data>
+  <data name="expenses.fix_date.title" xml:space="preserve">
+    <value>📅 Date</value>
+  </data>
+  <data name="expenses.fix_photo.title" xml:space="preserve">
+    <value>📷 Another photo</value>
+  </data>
+  <data name="expenses.fix_photo.what" xml:space="preserve">
+    <value>Send another photo of this receipt: the whole receipt in the frame, no shadow, straight on.</value>
+  </data>
+  <data name="expenses.fix_photo.next" xml:space="preserve">
+    <value>I will read it again and send the card.</value>
+  </data>
+  <data name="expenses.fix_photo.accepted" xml:space="preserve">
+    <value>Photo received, reading it again.</value>
+  </data>
+  <data name="expenses.answer.title" xml:space="preserve">
+    <value>✍️ Clarification</value>
+  </data>
+  <data name="expenses.answer.what" xml:space="preserve">
+    <value>Write the answer.</value>
+  </data>
+  <data name="expenses.answer.next" xml:space="preserve">
+    <value>After the answer I will read it again and send the card.</value>
+  </data>
+  <data name="expenses.answer.hint" xml:space="preserve">
+    <value>Write the answer as text.</value>
+  </data>
+  <data name="expenses.answer.accepted" xml:space="preserve">
+    <value>Answer received, reading it again.</value>
+  </data>
+  <data name="expenses.event.written" xml:space="preserve">
+    <value>The expense was recorded.</value>
+  </data>
+  <data name="expenses.monitoring.written" xml:space="preserve">
+    <value>Expense recorded</value>
+  </data>
+  <data name="expenses.event.cancelled" xml:space="preserve">
+    <value>The expense was cancelled.</value>
+  </data>
+  <data name="expenses.monitoring.cancelled" xml:space="preserve">
+    <value>Expense cancelled by the foreman</value>
+  </data>
+  <data name="expenses.event.unrecognized" xml:space="preserve">
+    <value>The receipt was not recognised.</value>
+  </data>
+  <data name="expenses.monitoring.unrecognized" xml:space="preserve">
+    <value>Receipt not recognised — the foreman was told to retake or type it</value>
+  </data>
+  <data name="expenses.event.failed" xml:space="preserve">
+    <value>The expense could not be processed.</value>
+  </data>
+  <data name="expenses.event.failed.next" xml:space="preserve">
+    <value>Try again later or write the items as text. If it repeats, give the administrator the code below.</value>
+  </data>
+  <data name="expenses.monitoring.failed" xml:space="preserve">
+    <value>Expense processing failed after every attempt</value>
+  </data>
+</root>

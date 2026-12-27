@@ -1,0 +1,134 @@
+# IBK bots — compose for the server (ARCHITECTURE §6): the app and its PostgreSQL 17 (part 04).
+# Server layout: /opt/ibk-bots/{docker-compose.yml,docker-compose.build.yml,Caddyfile,db/,.env,secrets/,src/}; the image
+# is built there from src/ and started with `up -d`, by hand (runbook §3.1, §5).
+# Locally: docker compose -f deploy/docker-compose.yml -f deploy/docker-compose.override.yml up --build
+name: ibk-bots
+
+services:
+  db:
+    image: postgres:17-alpine
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: ${POSTGRES_DB:-ibk_bots}
+      POSTGRES_USER: ${POSTGRES_USER:-postgres}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?POSTGRES_PASSWORD is required (deploy/.env)}
+      # Read by db/init/01-roles.sh when the volume is initialised (SECURITY §2: three least-privilege roles).
+      IBK_DB_OWNER_PASSWORD: ${IBK_DB_OWNER_PASSWORD:?IBK_DB_OWNER_PASSWORD is required (deploy/.env)}
+      IBK_DB_RUNTIME_PASSWORD: ${IBK_DB_RUNTIME_PASSWORD:?IBK_DB_RUNTIME_PASSWORD is required (deploy/.env)}
+      IBK_DB_REPORTS_PASSWORD: ${IBK_DB_REPORTS_PASSWORD:?IBK_DB_REPORTS_PASSWORD is required (deploy/.env)}
+      TZ: Europe/Kyiv
+    volumes:
+      - pg-data:/var/lib/postgresql/data
+      - ./db/init:/docker-entrypoint-initdb.d:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER:-postgres} -d ${POSTGRES_DB:-ibk_bots}"]
+      interval: 10s
+      timeout: 3s
+      retries: 10
+      start_period: 10s
+      # Probed every second while it starts: the app waits for "healthy", and at the 10 s interval alone the first
+      # probe came ten seconds after a start that takes one (part 21: the CI smoke's 20 s target was half spent here).
+      start_interval: 1s
+    # The database is never published: only the app container reaches it, over the compose network.
+    expose:
+      - "5432"
+    logging:
+      driver: json-file
+      options:
+        max-size: "20m"
+        max-file: "5"
+
+  app:
+    image: ${IBK_IMAGE:-ghcr.io/hitklef/construction-site-bot:latest}
+    restart: unless-stopped
+    depends_on:
+      db:
+        condition: service_healthy
+    env_file:
+      - path: .env
+        required: false
+    environment:
+      ASPNETCORE_ENVIRONMENT: ${ASPNETCORE_ENVIRONMENT:-Production}
+      TZ: Europe/Kyiv
+      # Configuration model (part 03): every key is Section__Key; secrets (bot token, monitoring chat, Google service account,
+      # database strings, Ai__OAuthToken) come from .env, the committed appsettings.Production.json holds the container paths.
+      # The Expenses module (part 13) runs while the enabled bot "main" lists "expenses"; its thresholds are core.settings.
+      Bots__Instances__main__Enabled: ${Bots__Instances__main__Enabled:-true}
+      # Three roles, three connection strings (SECURITY §2); only the passwords live in .env.
+      Database__Migrations: ${Database__Migrations:-Host=db;Port=5432;Database=${POSTGRES_DB:-ibk_bots};Username=ibk_owner;Password=${IBK_DB_OWNER_PASSWORD}}
+      Database__App: ${Database__App:-Host=db;Port=5432;Database=${POSTGRES_DB:-ibk_bots};Username=ibk_runtime;Password=${IBK_DB_RUNTIME_PASSWORD};Maximum Pool Size=20}
+      Database__ReportsReadOnly: ${Database__ReportsReadOnly:-Host=db;Port=5432;Database=${POSTGRES_DB:-ibk_bots};Username=ibk_reports_ro;Password=${IBK_DB_REPORTS_PASSWORD}}
+      Ai__Model: ${Ai__Model:-sonnet}
+      Ai__TimeoutSeconds: ${Ai__TimeoutSeconds:-180}
+      # SECURITY §4 (part 24): the GC stops at 75 % of mem_limit, so a job that allocates past it gets a catchable
+      # OutOfMemoryException and the process stays up, instead of the kernel killing the whole container.
+      DOTNET_GCHeapHardLimitPercent: "75"
+    # SECURITY §4 (part 24): one container's appetite is bounded — 1.5 GB of memory and 512 processes/threads (Tesseract,
+    # ImageMagick and the Claude CLI are child processes; a fork storm ends here, not on the host).
+    mem_limit: 1536m
+    memswap_limit: 1536m
+    pids_limit: 512
+    volumes:
+      - app-data:/data
+      - claude-config:/claude
+      # The Google service-account key: Drive:CredentialsPath is /data/secrets/service-account.json
+      # (appsettings.Production.json), and the file comes from ./secrets beside this file, read-only, owned by the
+      # container's user (uid 10001) — runbook §3. Without it the app runs; only Drive stays off.
+      - ./secrets:/data/secrets:ro
+    expose:
+      - "8080"
+    healthcheck:
+      test: ["CMD", "curl", "-fsS", "http://127.0.0.1:8080/readyz"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 20s
+      # Every two seconds while it starts, so `docker compose ps` says "healthy" a few seconds after a deploy
+      # instead of half a minute later.
+      start_interval: 2s
+    logging:
+      driver: json-file
+      options:
+        max-size: "20m"
+        max-file: "5"
+
+  # The only service on the public internet (plan/20 §4). It is behind a profile, so `docker compose up` without a
+  # DOMAIN starts the bot and the database exactly as before and publishes nothing; the cutover is COMPOSE_PROFILES=web
+  # in .env (compose reads it from there, so the plain `up -d` of every update keeps Caddy) plus the two
+  # variables — deploy/miniapp-enable.sh writes all of it (runbook §6) — and the certificate is Caddy's own business
+  # from then on.
+  caddy:
+    image: caddy:2-alpine
+    profiles: ["web"]
+    restart: unless-stopped
+    depends_on:
+      - app
+    environment:
+      # Empty by default, and deliberately without a required-variable guard: compose interpolates the whole file
+      # before it looks at profiles, so demanding a value here makes plain `docker compose up -d` fail on a service
+      # it was never going to start.
+      # With DOMAIN empty this service is never selected anyway; it is selected by COMPOSE_PROFILES=web in .env once
+      # the domain is set, and Caddy refuses an empty site address loudly if it is not.
+      DOMAIN: ${DOMAIN:-}
+      ACME_EMAIL: ${ACME_EMAIL:-}
+    ports:
+      - "80:80"
+      - "443:443"
+    volumes:
+      - ./Caddyfile:/etc/caddy/Caddyfile:ro
+      - caddy-data:/data
+      - caddy-config:/config
+    mem_limit: 256m
+    pids_limit: 128
+    logging:
+      driver: json-file
+      options:
+        max-size: "20m"
+        max-file: "5"
+
+volumes:
+  pg-data: {}
+  app-data: {}
+  claude-config: {}
+  caddy-data: {}
+  caddy-config: {}

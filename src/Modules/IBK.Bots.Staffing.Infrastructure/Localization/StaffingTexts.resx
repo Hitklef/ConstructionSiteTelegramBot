@@ -1,0 +1,192 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence><xsd:element name="value" type="xsd:string" minOccurs="0" /></xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence><xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" /></xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+    <data name="staffing.menu" xml:space="preserve">
+    <value>👷 Хто на об'єкті</value>
+  </data>
+  <data name="staffing.day.records" xml:space="preserve">
+    <value>📋 Мої записи</value>
+  </data>
+  <data name="staffing.names.title" xml:space="preserve">
+    <value>👥 Люди</value>
+  </data>
+  <data name="staffing.names" xml:space="preserve">
+    <value>Напишіть, хто працював, одним повідомленням:
+• через кому: Петренко П., Іваненко І.
+• або кожне імʼя з нового рядка</value>
+  </data>
+  <data name="staffing.names.next" xml:space="preserve">
+    <value>Імена нікуди не звіряються — пишіть так, як звикли. Далі покажу картку на підтвердження.</value>
+  </data>
+  <data name="staffing.names.hint" xml:space="preserve">
+    <value>Напишіть хоча б одне імʼя — через кому або з нового рядка.</value>
+  </data>
+  <data name="staffing.names.previous" xml:space="preserve">
+    <value>Минулого разу ({0}):</value>
+  </data>
+  <data name="staffing.names.typed" xml:space="preserve">
+    <value>Ви написали:</value>
+  </data>
+  <data name="staffing.names.yesterday" xml:space="preserve">
+    <value>👥 Як минулого разу ({0})</value>
+  </data>
+  <data name="staffing.names.too_many" xml:space="preserve">
+    <value>Забагато імен — максимум {0} за один раз. Схоже, вставилося щось не те.</value>
+  </data>
+  <data name="staffing.names.too_long" xml:space="preserve">
+    <value>Одне з імен задовге (більше {0} символів) — схоже, це не імʼя.</value>
+  </data>
+  <data name="staffing.card.where" xml:space="preserve">
+    <value>→ у табель обʼєкта «{0}» за {1}</value>
+  </data>
+  <data name="staffing.card.people" xml:space="preserve">
+    <value>👥 {0} {1}</value>
+  </data>
+  <data name="staffing.card.replaces" xml:space="preserve">
+    <value>⚠️ Замінить звіт від {0}, {1}</value>
+  </data>
+  <data name="staffing.result.submitted" xml:space="preserve">
+    <value>Табель подано</value>
+  </data>
+  <data name="staffing.result.replaced" xml:space="preserve">
+    <value>Табель оновлено</value>
+  </data>
+  <data name="staffing.result.next" xml:space="preserve">
+    <value>Кошторисник і звіти бачать його одразу. Скасувати можна протягом {0} хв — кнопкою нижче.</value>
+  </data>
+  <data name="staffing.result.replaced.note" xml:space="preserve">
+    <value>Попередній звіт ({0}, {1}) збережено в історії.</value>
+  </data>
+  <data name="staffing.result.cancelled" xml:space="preserve">
+    <value>Табель скасовано.</value>
+  </data>
+  <data name="staffing.records.title" xml:space="preserve">
+    <value>📋 Мої записи</value>
+  </data>
+  <data name="staffing.records.what" xml:space="preserve">
+    <value>Ваші обʼєкти на {0}:</value>
+  </data>
+  <data name="staffing.records.next" xml:space="preserve">
+    <value>↩️ Скасувати можна протягом {0} хв після подання — кнопкою внизу.</value>
+  </data>
+  <data name="staffing.records.submitted" xml:space="preserve">
+    <value>{0} — {1}, {2} {3}</value>
+  </data>
+  <data name="staffing.records.missing" xml:space="preserve">
+    <value>{0} — ще ні</value>
+  </data>
+  <data name="staffing.records.cancelled" xml:space="preserve">
+    <value>{0} — скасовано ({1})</value>
+  </data>
+  <data name="staffing.records.undo" xml:space="preserve">
+    <value>↩️ Скасувати {0}</value>
+  </data>
+  <data name="staffing.records.hint" xml:space="preserve">
+    <value>Кнопки внизу 👇</value>
+  </data>
+  <data name="staffing.people.one" xml:space="preserve">
+    <value>особа</value>
+  </data>
+  <data name="staffing.people.few" xml:space="preserve">
+    <value>особи</value>
+  </data>
+  <data name="staffing.people.many" xml:space="preserve">
+    <value>осіб</value>
+  </data>
+  <data name="staffing.btn.undo" xml:space="preserve">
+    <value>↩️ Скасувати</value>
+  </data>
+  <data name="staffing.toast.cancelled" xml:space="preserve">
+    <value>Скасовано</value>
+  </data>
+  <data name="staffing.toast.window" xml:space="preserve">
+    <value>Скасувати вже не можна — минуло понад {0} хв.</value>
+  </data>
+  <data name="staffing.toast.replaced" xml:space="preserve">
+    <value>Цей звіт уже замінено пізнішим.</value>
+  </data>
+  <data name="staffing.toast.cancelled_already" xml:space="preserve">
+    <value>Цей звіт уже скасовано.</value>
+  </data>
+  <data name="staffing.status.line" xml:space="preserve">
+    <value>{0} · {1} · {2}</value>
+  </data>
+  <data name="staffing.status.superseded" xml:space="preserve">
+    <value>замінено пізнішим звітом</value>
+  </data>
+  <data name="staffing.reminder.missing" xml:space="preserve">
+    <value>Ще не подано, хто працював на «{1}» {0}.</value>
+  </data>
+  <data name="staffing.event.submitted" xml:space="preserve">
+    <value>Табель подано.</value>
+  </data>
+  <data name="staffing.monitoring.submitted" xml:space="preserve">
+    <value>Табель подано</value>
+  </data>
+  <data name="staffing.event.replaced" xml:space="preserve">
+    <value>Табель оновлено.</value>
+  </data>
+  <data name="staffing.monitoring.replaced" xml:space="preserve">
+    <value>Табель замінено пізнішим звітом</value>
+  </data>
+  <data name="staffing.event.cancelled" xml:space="preserve">
+    <value>Табель скасовано.</value>
+  </data>
+  <data name="staffing.monitoring.cancelled" xml:space="preserve">
+    <value>Табель скасовано прорабом</value>
+  </data>
+  <data name="staffing.report.by_day" xml:space="preserve">
+    <value>Хто працював за день</value>
+  </data>
+  <data name="staffing.report.by_object" xml:space="preserve">
+    <value>Люди по обʼєктах за період</value>
+  </data>
+  <data name="staffing.report.audit" xml:space="preserve">
+    <value>Історія табелів</value>
+  </data>
+</root>

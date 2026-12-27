@@ -1,0 +1,11 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!-- The staffing module's use-case layer (plan/14 §5): what a report is, and the store
+       the infrastructure implements over schema `staffing`. Nothing here knows Telegram or a database. -->
+
+  <ItemGroup>
+    <ProjectReference Include="..\IBK.Bots.Staffing.Domain\IBK.Bots.Staffing.Domain.csproj" />
+    <ProjectReference Include="..\..\Platform\IBK.Bots.Core.Abstractions\IBK.Bots.Core.Abstractions.csproj" />
+  </ItemGroup>
+
+</Project>

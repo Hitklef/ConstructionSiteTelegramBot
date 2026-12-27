@@ -1,0 +1,53 @@
+# The only thing on the public internet (plan/20 §4, SECURITY §5).
+#
+# Caddy gets and renews the certificate by itself; DOMAIN and the e-mail come from .env and are the owner's to set
+# (part 21). Until DOMAIN is set the caddy service is not started at all — the compose profile below sees to that —
+# and the application keeps its internal port and no way in from outside.
+#
+# One path is proxied and one only. /healthz, /readyz and /metrics answer on the same port inside the network and
+# are deliberately unreachable from here: a health endpoint tells a stranger when a system is unwell, and a metrics
+# endpoint tells them a great deal more than that.
+
+{
+	email {$ACME_EMAIL}
+	# Nothing of ours is a redirect target and nothing of ours is served over plain HTTP.
+	servers {
+		protocols h1 h2
+	}
+}
+
+{$DOMAIN} {
+	encode zstd gzip
+
+	# The request body limit of SECURITY §5. Nothing is uploaded through the Mini App — photographs and documents go
+	# through Telegram, which is the one path the platform has ever accepted a file on.
+	request_body {
+		max_size 1MB
+	}
+
+	handle /app* {
+		reverse_proxy app:8080 {
+			header_up X-Forwarded-For {remote_host}
+			header_up X-Forwarded-Proto {scheme}
+		}
+	}
+
+	# Everything else, including the health and metrics endpoints, does not exist as far as the internet is concerned.
+	handle {
+		respond 404
+	}
+
+	# A page opened from the bot's bottom keyboard carries the bot's launch ticket in its address (?ticket=, plan/20
+	# §4 revision 2026-10-06): Telegram gives such a page no init data, so the ticket says who opened it. It is a
+	# credential for a day, so it is taken out of the access log; the Authorization header, where the page sends it
+	# from then on, Caddy leaves out of its log by itself.
+	log {
+		output stdout
+		format filter {
+			wrap console
+			request>uri query {
+				delete ticket
+			}
+		}
+	}
+}

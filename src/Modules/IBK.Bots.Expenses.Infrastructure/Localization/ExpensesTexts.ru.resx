@@ -1,0 +1,354 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence><xsd:element name="value" type="xsd:string" minOccurs="0" /></xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence><xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" /></xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="expenses.menu" xml:space="preserve">
+    <value>🧾 Чек / расход</value>
+  </data>
+  <data name="expenses.kind" xml:space="preserve">
+    <value>Как передать расход?</value>
+  </data>
+  <data name="expenses.kind.title" xml:space="preserve">
+    <value>Формат</value>
+  </data>
+  <data name="expenses.kind.next" xml:space="preserve">
+    <value>✍️ Текст — напишете, что купили и за сколько. 📷 Фото — одно фото печатного кассового чека. 📋 — что записано сегодня.</value>
+  </data>
+  <data name="expenses.kind.hint" xml:space="preserve">
+    <value>Выберите кнопкой: ✍️ Текст, 📷 Фото или 📋 Мои записи 👇</value>
+  </data>
+  <data name="expenses.kind.text" xml:space="preserve">
+    <value>✍️ Текст</value>
+  </data>
+  <data name="expenses.kind.photo" xml:space="preserve">
+    <value>📷 Фото</value>
+  </data>
+  <data name="expenses.kind.records" xml:space="preserve">
+    <value>📋 Мои записи</value>
+  </data>
+  <data name="expenses.text" xml:space="preserve">
+    <value>Напишите, что купили и за сколько, одним сообщением:
+• Цемент М500 10 мешков 1850
+• гвозди 320, краска 4500</value>
+  </data>
+  <data name="expenses.text.title" xml:space="preserve">
+    <value>✍️ текст</value>
+  </data>
+  <data name="expenses.text.next" xml:space="preserve">
+    <value>Объект, прораба и дату добавлю сам. Результат пришлю сюда через несколько секунд.</value>
+  </data>
+  <data name="expenses.text.hint" xml:space="preserve">
+    <value>Напишите текстом: товар и стоимость, напр. «гвозди 320, краска 4500».</value>
+  </data>
+  <data name="expenses.photo" xml:space="preserve">
+    <value>Отправьте одно фото чека: весь чек в кадре, без тени, под прямым углом.</value>
+  </data>
+  <data name="expenses.photo.title" xml:space="preserve">
+    <value>📷 фото</value>
+  </data>
+  <data name="expenses.photo.next" xml:space="preserve">
+    <value>⚠️ Распознаю только печатные кассовые чеки. Одно фото = один чек. Рукописный чек или накладную — ◀️ Назад и ✍️ Текст.</value>
+  </data>
+  <data name="expenses.photo.hint" xml:space="preserve">
+    <value>Нужно одно фото чека. Альбом не принимаю — отправьте чек отдельным фото.</value>
+  </data>
+  <data name="expenses.photo.duplicate" xml:space="preserve">
+    <value>♻️ Это самое фото уже записано. Отправьте другой чек.</value>
+  </data>
+  <data name="expenses.hint.too_many_pending" xml:space="preserve">
+    <value>⏳ Сначала дождитесь результата предыдущих расходов — они ещё обрабатываются.</value>
+  </data>
+  <data name="expenses.records.title" xml:space="preserve">
+    <value>📋 Мои записи</value>
+  </data>
+  <data name="expenses.records.empty" xml:space="preserve">
+    <value>Сегодня ещё ничего не записано.</value>
+  </data>
+  <data name="expenses.records.what" xml:space="preserve">
+    <value>Отправлено сегодня:</value>
+  </data>
+  <data name="expenses.records.next" xml:space="preserve">
+    <value>↩️ Отменить можно в течение {0} мин после записи — кнопкой внизу.</value>
+  </data>
+  <data name="expenses.records.total" xml:space="preserve">
+    <value>Итого за сегодня: {0}</value>
+  </data>
+  <data name="expenses.records.undo" xml:space="preserve">
+    <value>↩️ Отменить {0}</value>
+  </data>
+  <data name="expenses.records.hint" xml:space="preserve">
+    <value>Кнопки внизу 👇</value>
+  </data>
+  <data name="expenses.ack.text" xml:space="preserve">
+    <value>Принял расход, обрабатываю — результат пришлю сюда через несколько секунд.</value>
+  </data>
+  <data name="expenses.ack.photo" xml:space="preserve">
+    <value>Принял фото, распознаю чек — до минуты. Результат и кнопку подтверждения пришлю сюда.</value>
+  </data>
+  <data name="expenses.ref.photo" xml:space="preserve">
+    <value>чек {0}</value>
+  </data>
+  <data name="expenses.ref.text" xml:space="preserve">
+    <value>текст {0}</value>
+  </data>
+  <data name="expenses.card.check" xml:space="preserve">
+    <value>Проверьте запись</value>
+  </data>
+  <data name="expenses.card.next" xml:space="preserve">
+    <value>Если всё верно — ✅ Записать как есть. Если нет — ✏️ Исправить или ❌ Отменить.</value>
+  </data>
+  <data name="expenses.card.total" xml:space="preserve">
+    <value>Итого: {0}</value>
+  </data>
+  <data name="expenses.card.question" xml:space="preserve">
+    <value>Нужно уточнение</value>
+  </data>
+  <data name="expenses.card.question.default" xml:space="preserve">
+    <value>Не хватает позиций или сумм. Напишите, что купили и за сколько.</value>
+  </data>
+  <data name="expenses.card.question.example" xml:space="preserve">
+    <value>Напр.: {0}</value>
+  </data>
+  <data name="expenses.card.question.next" xml:space="preserve">
+    <value>Нажмите ✍️ Ответить и напишите ответ — или ❌ Отменить.</value>
+  </data>
+  <data name="expenses.btn.write" xml:space="preserve">
+    <value>✅ Записать как есть</value>
+  </data>
+  <data name="expenses.btn.fix" xml:space="preserve">
+    <value>✏️ Исправить</value>
+  </data>
+  <data name="expenses.btn.cancel" xml:space="preserve">
+    <value>❌ Отменить</value>
+  </data>
+  <data name="expenses.btn.answer" xml:space="preserve">
+    <value>✍️ Ответить</value>
+  </data>
+  <data name="expenses.btn.undo" xml:space="preserve">
+    <value>↩️ Отменить</value>
+  </data>
+  <data name="expenses.btn.amount" xml:space="preserve">
+    <value>✏️ Сумма</value>
+  </data>
+  <data name="expenses.btn.name" xml:space="preserve">
+    <value>✏️ Название</value>
+  </data>
+  <data name="expenses.btn.date" xml:space="preserve">
+    <value>📅 Дата</value>
+  </data>
+  <data name="expenses.btn.currency" xml:space="preserve">
+    <value>🏷 Валюта</value>
+  </data>
+  <data name="expenses.btn.photo" xml:space="preserve">
+    <value>📷 Другое фото</value>
+  </data>
+  <data name="expenses.btn.back" xml:space="preserve">
+    <value>◀️ Назад</value>
+  </data>
+  <data name="expenses.btn.ok" xml:space="preserve">
+    <value>✅ Готово</value>
+  </data>
+  <data name="expenses.keypad.what" xml:space="preserve">
+    <value>Новая сумма для «{0}»: {1}</value>
+  </data>
+  <data name="expenses.result.written" xml:space="preserve">
+    <value>Записано</value>
+  </data>
+  <data name="expenses.result.next" xml:space="preserve">
+    <value>Отменить можно в течение {0} мин — кнопкой ниже.</value>
+  </data>
+  <data name="expenses.result.cancelled" xml:space="preserve">
+    <value>Расход отменён, ничего не записано.</value>
+  </data>
+  <data name="expenses.result.record_cancelled" xml:space="preserve">
+    <value>Запись отменена.</value>
+  </data>
+  <data name="expenses.result.too_dark" xml:space="preserve">
+    <value>Фото слишком тёмное — чек не читается.</value>
+  </data>
+  <data name="expenses.result.blurry" xml:space="preserve">
+    <value>Фото размытое — чек не читается.</value>
+  </data>
+  <data name="expenses.result.too_large" xml:space="preserve">
+    <value>Фото слишком большое — чек не обработан.</value>
+  </data>
+  <data name="expenses.result.unrecognized" xml:space="preserve">
+    <value>Не смог распознать чек.</value>
+  </data>
+  <data name="expenses.result.unrecognized.next" xml:space="preserve">
+    <value>Отправьте более чёткое фото или напишите позиции текстом. Распознаю только печатные чеки.</value>
+  </data>
+  <data name="expenses.result.retake.next" xml:space="preserve">
+    <value>Переснимите чек при лучшем свете, весь чек в кадре — и отправьте ещё раз.</value>
+  </data>
+  <data name="expenses.result.failed" xml:space="preserve">
+    <value>Не удалось обработать расход.</value>
+  </data>
+  <data name="expenses.warn.low_confidence" xml:space="preserve">
+    <value>⚠️ Не уверен в суммах — проверьте внимательно.</value>
+  </data>
+  <data name="expenses.warn.total_mismatch" xml:space="preserve">
+    <value>⚠️ На чеке сумма {0}, а позиции вместе дают {1}.</value>
+  </data>
+  <data name="expenses.warn.large_amount" xml:space="preserve">
+    <value>⚠️ Большая сумма — проверьте, нет ли лишнего нуля.</value>
+  </data>
+  <data name="expenses.warn.possible_duplicate" xml:space="preserve">
+    <value>⚠️ Похоже, такой чек уже записан сегодня.</value>
+  </data>
+  <data name="expenses.status.needs_you" xml:space="preserve">
+    <value>ждёт подтверждения</value>
+  </data>
+  <data name="expenses.status.processing" xml:space="preserve">
+    <value>обрабатываю</value>
+  </data>
+  <data name="expenses.status.cancelled" xml:space="preserve">
+    <value>отменено</value>
+  </data>
+  <data name="expenses.status.failed" xml:space="preserve">
+    <value>не обработано</value>
+  </data>
+  <data name="expenses.status.line" xml:space="preserve">
+    <value>{0} · «{1}» · {2}</value>
+  </data>
+  <data name="expenses.items.one" xml:space="preserve">
+    <value>позиция</value>
+  </data>
+  <data name="expenses.items.few" xml:space="preserve">
+    <value>позиции</value>
+  </data>
+  <data name="expenses.items.many" xml:space="preserve">
+    <value>позиций</value>
+  </data>
+  <data name="expenses.toast.already" xml:space="preserve">
+    <value>Уже записано</value>
+  </data>
+  <data name="expenses.toast.written" xml:space="preserve">
+    <value>Записано ✅</value>
+  </data>
+  <data name="expenses.toast.cancelled" xml:space="preserve">
+    <value>Отменено</value>
+  </data>
+  <data name="expenses.toast.window" xml:space="preserve">
+    <value>Отменить уже нельзя — прошло более {0} мин.</value>
+  </data>
+  <data name="expenses.toast.not_applied" xml:space="preserve">
+    <value>Не удалось применить — проверьте значение.</value>
+  </data>
+  <data name="expenses.toast.amount_empty" xml:space="preserve">
+    <value>Введите сумму цифрами.</value>
+  </data>
+  <data name="expenses.fix_name.title" xml:space="preserve">
+    <value>✏️ Название</value>
+  </data>
+  <data name="expenses.fix_name.what" xml:space="preserve">
+    <value>Напишите правильное название позиции.</value>
+  </data>
+  <data name="expenses.fix_name.next" xml:space="preserve">
+    <value>Нажмите на текст ниже, чтобы скопировать, исправьте и отправьте.</value>
+  </data>
+  <data name="expenses.fix_name.hint" xml:space="preserve">
+    <value>Напишите название текстом (от 2 символов).</value>
+  </data>
+  <data name="expenses.fix_date.title" xml:space="preserve">
+    <value>📅 Дата</value>
+  </data>
+  <data name="expenses.fix_photo.title" xml:space="preserve">
+    <value>📷 Другое фото</value>
+  </data>
+  <data name="expenses.fix_photo.what" xml:space="preserve">
+    <value>Отправьте другое фото этого чека: весь чек в кадре, без тени, под прямым углом.</value>
+  </data>
+  <data name="expenses.fix_photo.next" xml:space="preserve">
+    <value>Распознаю снова и пришлю карточку.</value>
+  </data>
+  <data name="expenses.fix_photo.accepted" xml:space="preserve">
+    <value>Фото принял, распознаю снова.</value>
+  </data>
+  <data name="expenses.answer.title" xml:space="preserve">
+    <value>✍️ Уточнение</value>
+  </data>
+  <data name="expenses.answer.what" xml:space="preserve">
+    <value>Напишите ответ.</value>
+  </data>
+  <data name="expenses.answer.next" xml:space="preserve">
+    <value>После ответа распознаю снова и пришлю карточку.</value>
+  </data>
+  <data name="expenses.answer.hint" xml:space="preserve">
+    <value>Напишите ответ текстом.</value>
+  </data>
+  <data name="expenses.answer.accepted" xml:space="preserve">
+    <value>Ответ принял, распознаю снова.</value>
+  </data>
+  <data name="expenses.event.written" xml:space="preserve">
+    <value>Расход записан.</value>
+  </data>
+  <data name="expenses.monitoring.written" xml:space="preserve">
+    <value>Расход записан</value>
+  </data>
+  <data name="expenses.event.cancelled" xml:space="preserve">
+    <value>Расход отменён.</value>
+  </data>
+  <data name="expenses.monitoring.cancelled" xml:space="preserve">
+    <value>Расход отменён прорабом</value>
+  </data>
+  <data name="expenses.event.unrecognized" xml:space="preserve">
+    <value>Чек не распознан.</value>
+  </data>
+  <data name="expenses.monitoring.unrecognized" xml:space="preserve">
+    <value>Чек не распознан — прорабу сказано переснять или написать текстом</value>
+  </data>
+  <data name="expenses.event.failed" xml:space="preserve">
+    <value>Не удалось обработать расход.</value>
+  </data>
+  <data name="expenses.event.failed.next" xml:space="preserve">
+    <value>Попробуйте ещё раз позже или напишите позиции текстом. Если повторяется — сообщите администратору код ниже.</value>
+  </data>
+  <data name="expenses.monitoring.failed" xml:space="preserve">
+    <value>Обработка расхода не удалась после всех попыток</value>
+  </data>
+</root>

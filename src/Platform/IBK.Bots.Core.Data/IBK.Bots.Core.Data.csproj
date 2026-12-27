@@ -1,0 +1,30 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!-- EF Core over PostgreSQL 17 (plan/04, ARCHITECTURE §1): CoreDbContext (schema core), entities, migrations, seeders,
+       the naming convention, the migrations runner and the least-privilege plumbing (roles, grants, forbid-delete). -->
+
+  <PropertyGroup>
+    <RootNamespace>IBK.Bots.Core.Data</RootNamespace>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.EntityFrameworkCore" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore.Relational" />
+    <!-- Design-time only: the EF scaffolder that generates the migrations in Migrations/ (README) -->
+    <PackageReference Include="Microsoft.EntityFrameworkCore.Design" PrivateAssets="all" />
+    <PackageReference Include="Microsoft.Extensions.DependencyInjection.Abstractions" />
+    <PackageReference Include="Microsoft.Extensions.Logging.Abstractions" />
+    <PackageReference Include="Microsoft.Extensions.Options" />
+    <PackageReference Include="Npgsql" />
+    <PackageReference Include="Npgsql.EntityFrameworkCore.PostgreSQL" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\IBK.Bots.Core.Abstractions\IBK.Bots.Core.Abstractions.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <InternalsVisibleTo Include="IBK.Bots.Core.Data.Tests" />
+  </ItemGroup>
+
+</Project>

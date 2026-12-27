@@ -1,0 +1,20 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!-- The Office module (plan/17): the ПТО's screens on the platform's engine — the queue of what is waiting for a
+       decision, the three buttons part 25 already draws, and the other modules' operations rendered as menu items.
+       It has no schema, no store and no migration: it is a viewer, and everything it shows belongs to somebody
+       else. That is why it never names the materials module. -->
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.Extensions.Configuration.Abstractions" />
+    <PackageReference Include="Microsoft.Extensions.DependencyInjection.Abstractions" />
+    <PackageReference Include="Microsoft.Extensions.Logging.Abstractions" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\IBK.Bots.Office.Application\IBK.Bots.Office.Application.csproj" />
+    <ProjectReference Include="..\..\Platform\IBK.Bots.Core.Abstractions\IBK.Bots.Core.Abstractions.csproj" />
+    <ProjectReference Include="..\..\Platform\IBK.Bots.Core\IBK.Bots.Core.csproj" />
+  </ItemGroup>
+
+</Project>

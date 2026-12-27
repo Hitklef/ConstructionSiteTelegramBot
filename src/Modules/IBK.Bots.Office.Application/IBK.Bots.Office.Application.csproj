@@ -1,0 +1,11 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!-- The office module's use-case layer (plan/17 §5): what is waiting for a decision, and what a person of this
+       role may start. The office owns no data of its own — every row it shows belongs to another module — so this
+       layer is queries and shapes, and there is no Domain project at all. -->
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\Platform\IBK.Bots.Core.Abstractions\IBK.Bots.Core.Abstractions.csproj" />
+  </ItemGroup>
+
+</Project>

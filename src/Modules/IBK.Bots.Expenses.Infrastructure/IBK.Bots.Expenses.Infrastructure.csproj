@@ -1,0 +1,26 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!-- The Expenses module on the platform (plan/13): schema `expenses` and its stores, the module registration, the
+       record flow on the conversation engine, the submission job over the platform's vision and AI, the inline
+       corrections, the status provider and the module's texts. The earlier session wizard, Google Sheets
+       writer, JSON stores and admin commands were removed here in part 13. -->
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.Extensions.Configuration.Abstractions" />
+    <PackageReference Include="Microsoft.Extensions.DependencyInjection.Abstractions" />
+    <PackageReference Include="Microsoft.Extensions.Logging.Abstractions" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <!-- The versioned prompts of the two AI tasks: Prompts/expenses/parse_text.v1.md, Prompts/expenses/extract_receipt.v2.md -->
+    <EmbeddedResource Include="Prompts\**\*.md" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\IBK.Bots.Expenses.Application\IBK.Bots.Expenses.Application.csproj" />
+    <ProjectReference Include="..\..\Platform\IBK.Bots.Core.Abstractions\IBK.Bots.Core.Abstractions.csproj" />
+    <ProjectReference Include="..\..\Platform\IBK.Bots.Core\IBK.Bots.Core.csproj" />
+    <ProjectReference Include="..\..\Platform\IBK.Bots.Core.Data\IBK.Bots.Core.Data.csproj" />
+  </ItemGroup>
+
+</Project>

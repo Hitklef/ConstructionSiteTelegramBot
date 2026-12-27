@@ -1,0 +1,28 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!-- The Materials module on the platform, first half (plan/15): schema `materials` with the resource sheet and
+       the requests, the .xlsx import, the request flow and its card, «Стан заявок», the office's approval of a
+       request, the operations part 17 will surface, the status provider and the module's texts. -->
+
+  <ItemGroup>
+    <!-- The versioned prompt of this module's one AI task: Prompts/materials/match_shortlist.v1.md -->
+    <EmbeddedResource Include="Prompts\**\*.md" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <!-- Design-time only (PrivateAssets): the EF tool scaffolds this schema's migrations through MaterialsDbContextFactory (README). -->
+    <PackageReference Include="Microsoft.EntityFrameworkCore.Design" PrivateAssets="all" />
+    <PackageReference Include="Microsoft.Extensions.Configuration.Abstractions" />
+    <PackageReference Include="Microsoft.Extensions.DependencyInjection.Abstractions" />
+    <PackageReference Include="Microsoft.Extensions.Logging.Abstractions" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\IBK.Bots.Materials.Application\IBK.Bots.Materials.Application.csproj" />
+    <ProjectReference Include="..\..\Platform\IBK.Bots.Core.Abstractions\IBK.Bots.Core.Abstractions.csproj" />
+    <ProjectReference Include="..\..\Platform\IBK.Bots.Core\IBK.Bots.Core.csproj" />
+    <ProjectReference Include="..\..\Platform\IBK.Bots.Core.Data\IBK.Bots.Core.Data.csproj" />
+    <ProjectReference Include="..\..\Platform\IBK.Bots.Ai\IBK.Bots.Ai.csproj" />
+  </ItemGroup>
+
+</Project>

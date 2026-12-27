@@ -1,0 +1,35 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <RootNamespace>IBK.Bots.Testing</RootNamespace>
+    <!-- Shared fixtures for every *.Tests project; not a test project itself -->
+    <IsTestProject>false</IsTestProject>
+    <IsPackable>false</IsPackable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <FrameworkReference Include="Microsoft.AspNetCore.App" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <!-- Microsoft.Extensions.* come with the ASP.NET Core framework reference above (the .NET 10 SDK prunes them, NU1510) -->
+    <PackageReference Include="Npgsql" />
+    <!-- The harness can wire the real database sink, so a test can read back what the platform logged (part 06) -->
+    <PackageReference Include="Serilog" />
+    <PackageReference Include="Serilog.Extensions.Logging" />
+    <!-- PostgreSQL 17 for the database tests; skipped with a reason when Docker is absent (plan/04 §8) -->
+    <PackageReference Include="Testcontainers.PostgreSql" />
+    <!-- Not called here: lifts Testcontainers' own SSH.NET past the 2026 advisories (Directory.Packages.props says why) -->
+    <PackageReference Include="SSH.NET" />
+    <PackageReference Include="xunit" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\src\Platform\IBK.Bots.Core.Abstractions\IBK.Bots.Core.Abstractions.csproj" />
+    <ProjectReference Include="..\..\src\Platform\IBK.Bots.Core.Data\IBK.Bots.Core.Data.csproj" />
+    <ProjectReference Include="..\..\src\Platform\IBK.Bots.Core\IBK.Bots.Core.csproj" />
+    <ProjectReference Include="..\..\src\Platform\IBK.Bots.Ai\IBK.Bots.Ai.csproj" />
+    <ProjectReference Include="..\..\src\Platform\IBK.Bots.Host\IBK.Bots.Host.csproj" />
+  </ItemGroup>
+
+</Project>

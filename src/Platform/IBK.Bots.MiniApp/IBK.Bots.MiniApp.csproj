@@ -1,0 +1,23 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <RootNamespace>IBK.Bots.MiniApp</RootNamespace>
+    <!-- The Mini App shell (plan/20): the middleware pipeline, init-data authentication and the HTML. It is the one
+         project in the solution that knows the platform is on the web; Core hands it pages and never sees a request. -->
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- ASP.NET Core from the shared framework: no package, no Razor SDK, no view compilation (plan/20 §1). -->
+    <FrameworkReference Include="Microsoft.AspNetCore.App" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\IBK.Bots.Core.Abstractions\IBK.Bots.Core.Abstractions.csproj" />
+    <ProjectReference Include="..\IBK.Bots.Core\IBK.Bots.Core.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <InternalsVisibleTo Include="IBK.Bots.MiniApp.Tests" />
+  </ItemGroup>
+
+</Project>

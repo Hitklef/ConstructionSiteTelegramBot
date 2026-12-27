@@ -1,0 +1,192 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence><xsd:element name="value" type="xsd:string" minOccurs="0" /></xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence><xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" /></xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+    <data name="staffing.menu" xml:space="preserve">
+    <value>👷 Who worked on site</value>
+  </data>
+  <data name="staffing.day.records" xml:space="preserve">
+    <value>📋 My reports</value>
+  </data>
+  <data name="staffing.names.title" xml:space="preserve">
+    <value>👥 People</value>
+  </data>
+  <data name="staffing.names" xml:space="preserve">
+    <value>Write who worked, in one message:
+• separated by commas: Petrenko P., Ivanenko I.
+• or one name per line</value>
+  </data>
+  <data name="staffing.names.next" xml:space="preserve">
+    <value>The names are not checked against anything — write them as you always do. A confirmation card comes next.</value>
+  </data>
+  <data name="staffing.names.hint" xml:space="preserve">
+    <value>Write at least one name — separated by commas or on new lines.</value>
+  </data>
+  <data name="staffing.names.previous" xml:space="preserve">
+    <value>Last time ({0}):</value>
+  </data>
+  <data name="staffing.names.typed" xml:space="preserve">
+    <value>You wrote:</value>
+  </data>
+  <data name="staffing.names.yesterday" xml:space="preserve">
+    <value>👥 Same as last time ({0})</value>
+  </data>
+  <data name="staffing.names.too_many" xml:space="preserve">
+    <value>Too many names — {0} at most in one report. Something else was probably pasted.</value>
+  </data>
+  <data name="staffing.names.too_long" xml:space="preserve">
+    <value>One of the names is longer than {0} characters — that does not look like a name.</value>
+  </data>
+  <data name="staffing.card.where" xml:space="preserve">
+    <value>→ into the site's timesheet «{0}» for {1}</value>
+  </data>
+  <data name="staffing.card.people" xml:space="preserve">
+    <value>👥 {0} {1}</value>
+  </data>
+  <data name="staffing.card.replaces" xml:space="preserve">
+    <value>⚠️ This replaces the report by {0}, {1}</value>
+  </data>
+  <data name="staffing.result.submitted" xml:space="preserve">
+    <value>Timesheet submitted</value>
+  </data>
+  <data name="staffing.result.replaced" xml:space="preserve">
+    <value>Timesheet updated</value>
+  </data>
+  <data name="staffing.result.next" xml:space="preserve">
+    <value>The estimator and the reports see it at once. You can cancel within {0} min with the button below.</value>
+  </data>
+  <data name="staffing.result.replaced.note" xml:space="preserve">
+    <value>The previous report ({0}, {1}) is kept in the history.</value>
+  </data>
+  <data name="staffing.result.cancelled" xml:space="preserve">
+    <value>The timesheet was cancelled.</value>
+  </data>
+  <data name="staffing.records.title" xml:space="preserve">
+    <value>📋 My reports</value>
+  </data>
+  <data name="staffing.records.what" xml:space="preserve">
+    <value>Your sites on {0}:</value>
+  </data>
+  <data name="staffing.records.next" xml:space="preserve">
+    <value>↩️ You can cancel within {0} min of submitting — with the button below.</value>
+  </data>
+  <data name="staffing.records.submitted" xml:space="preserve">
+    <value>{0} — {1}, {2} {3}</value>
+  </data>
+  <data name="staffing.records.missing" xml:space="preserve">
+    <value>{0} — nothing yet</value>
+  </data>
+  <data name="staffing.records.cancelled" xml:space="preserve">
+    <value>{0} — cancelled ({1})</value>
+  </data>
+  <data name="staffing.records.undo" xml:space="preserve">
+    <value>↩️ Cancel {0}</value>
+  </data>
+  <data name="staffing.records.hint" xml:space="preserve">
+    <value>The buttons are below 👇</value>
+  </data>
+  <data name="staffing.people.one" xml:space="preserve">
+    <value>person</value>
+  </data>
+  <data name="staffing.people.few" xml:space="preserve">
+    <value>people</value>
+  </data>
+  <data name="staffing.people.many" xml:space="preserve">
+    <value>people</value>
+  </data>
+  <data name="staffing.btn.undo" xml:space="preserve">
+    <value>↩️ Cancel</value>
+  </data>
+  <data name="staffing.toast.cancelled" xml:space="preserve">
+    <value>Cancelled</value>
+  </data>
+  <data name="staffing.toast.window" xml:space="preserve">
+    <value>Too late to cancel — more than {0} min have passed.</value>
+  </data>
+  <data name="staffing.toast.replaced" xml:space="preserve">
+    <value>This report has already been replaced by a later one.</value>
+  </data>
+  <data name="staffing.toast.cancelled_already" xml:space="preserve">
+    <value>This timesheet is already cancelled.</value>
+  </data>
+  <data name="staffing.status.line" xml:space="preserve">
+    <value>{0} · {1} · {2}</value>
+  </data>
+  <data name="staffing.status.superseded" xml:space="preserve">
+    <value>replaced by a later report</value>
+  </data>
+  <data name="staffing.reminder.missing" xml:space="preserve">
+    <value>Nobody has reported who worked on «{1}» on {0} yet.</value>
+  </data>
+  <data name="staffing.event.submitted" xml:space="preserve">
+    <value>The timesheet was submitted.</value>
+  </data>
+  <data name="staffing.monitoring.submitted" xml:space="preserve">
+    <value>Timesheet submitted</value>
+  </data>
+  <data name="staffing.event.replaced" xml:space="preserve">
+    <value>The timesheet was updated.</value>
+  </data>
+  <data name="staffing.monitoring.replaced" xml:space="preserve">
+    <value>A timesheet was replaced by a later report</value>
+  </data>
+  <data name="staffing.event.cancelled" xml:space="preserve">
+    <value>The timesheet was cancelled.</value>
+  </data>
+  <data name="staffing.monitoring.cancelled" xml:space="preserve">
+    <value>A timesheet was cancelled by the foreman</value>
+  </data>
+  <data name="staffing.report.by_day" xml:space="preserve">
+    <value>Who worked, by day</value>
+  </data>
+  <data name="staffing.report.by_object" xml:space="preserve">
+    <value>People by site over a period</value>
+  </data>
+  <data name="staffing.report.audit" xml:space="preserve">
+    <value>Timesheet history</value>
+  </data>
+</root>

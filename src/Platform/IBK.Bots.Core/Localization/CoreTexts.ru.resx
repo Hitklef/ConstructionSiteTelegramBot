@@ -1,0 +1,1152 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence><xsd:element name="value" type="xsd:string" minOccurs="0" /></xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence><xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" /></xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="module.core.name" xml:space="preserve">
+    <value>Система</value>
+  </data>
+  <data name="module.expenses.name" xml:space="preserve">
+    <value>Расходы</value>
+  </data>
+  <data name="module.staffing.name" xml:space="preserve">
+    <value>Люди на объекте</value>
+  </data>
+  <data name="module.materials.name" xml:space="preserve">
+    <value>Материалы</value>
+  </data>
+  <data name="module.office.name" xml:space="preserve">
+    <value>Сметчик</value>
+  </data>
+  <data name="module.admin.name" xml:space="preserve">
+    <value>Администрирование</value>
+  </data>
+  <data name="role.foreman.name" xml:space="preserve">
+    <value>Прораб</value>
+  </data>
+  <data name="role.office.name" xml:space="preserve">
+    <value>Сметчик</value>
+  </data>
+  <data name="role.admin.name" xml:space="preserve">
+    <value>Администратор</value>
+  </data>
+  <data name="incident.code" xml:space="preserve">
+    <value>Код: {0}</value>
+  </data>
+  <data name="incident.unknown" xml:space="preserve">
+    <value>Неизвестная ошибка.</value>
+  </data>
+  <data name="incident.unknown.next" xml:space="preserve">
+    <value>Попробуйте ещё раз. Если повторится — отправьте код администратору.</value>
+  </data>
+  <data name="monitoring.nobody" xml:space="preserve">
+    <value>система</value>
+  </data>
+  <data name="monitoring.no_object" xml:space="preserve">
+    <value>без объекта</value>
+  </data>
+  <data name="monitoring.repeated" xml:space="preserve">
+    <value>×{0}</value>
+  </data>
+  <data name="monitoring.digest.title" xml:space="preserve">
+    <value>Итоги дня · {0}</value>
+  </data>
+  <data name="monitoring.digest.events" xml:space="preserve">
+    <value>Событий: {0}, из них инцидентов: {1}</value>
+  </data>
+  <data name="monitoring.digest.no_incidents" xml:space="preserve">
+    <value>Инцидентов нет.</value>
+  </data>
+  <data name="monitoring.digest.slowest" xml:space="preserve">
+    <value>Самые долгие операции (p95): {0}</value>
+  </data>
+  <data name="event.core.database_unavailable" xml:space="preserve">
+    <value>Технический перерыв: сервис сейчас недоступен.</value>
+  </data>
+  <data name="event.core.database_unavailable.next" xml:space="preserve">
+    <value>Ничего не потеряно. Попробуйте через несколько минут.</value>
+  </data>
+  <data name="event.core.unhandled_failure" xml:space="preserve">
+    <value>Не удалось обработать ваш запрос.</value>
+  </data>
+  <data name="event.core.unhandled_failure.next" xml:space="preserve">
+    <value>Попробуйте ещё раз. Если повторится — отправьте код администратору.</value>
+  </data>
+  <data name="event.core.startup_completed" xml:space="preserve">
+    <value>Сервис запущен.</value>
+  </data>
+  <data name="event.core.shutdown_requested" xml:space="preserve">
+    <value>Сервис останавливается.</value>
+  </data>
+  <data name="event.core.log_gap" xml:space="preserve">
+    <value>В журнале есть перерыв.</value>
+  </data>
+  <data name="event.core.maintenance_failed" xml:space="preserve">
+    <value>Обслуживание не выполнилось.</value>
+  </data>
+  <data name="event.core.maintenance_failed.next" xml:space="preserve">
+    <value>Следующая попытка — по расписанию.</value>
+  </data>
+  <data name="event.core.daily_digest" xml:space="preserve">
+    <value>Итоги дня.</value>
+  </data>
+  <data name="monitoring.core.startup_completed" xml:space="preserve">
+    <value>Бот запущен</value>
+  </data>
+  <data name="monitoring.core.shutdown_requested" xml:space="preserve">
+    <value>Бот останавливается</value>
+  </data>
+  <data name="monitoring.core.database_unavailable" xml:space="preserve">
+    <value>База данных недоступна</value>
+  </data>
+  <data name="monitoring.core.log_gap" xml:space="preserve">
+    <value>Журнал не писался — соединение с базой было потеряно</value>
+  </data>
+  <data name="monitoring.core.unhandled_failure" xml:space="preserve">
+    <value>Необработанная ошибка</value>
+  </data>
+  <data name="monitoring.core.maintenance_failed" xml:space="preserve">
+    <value>Обслуживание не выполнилось</value>
+  </data>
+  <data name="monitoring.core.daily_digest" xml:space="preserve">
+    <value>Итоги дня</value>
+  </data>
+  <data name="event.core.polling_restarted" xml:space="preserve">
+    <value>Связь с Telegram восстановлена</value>
+  </data>
+  <data name="monitoring.core.polling_restarted" xml:space="preserve">
+    <value>Опрос Telegram перезапущен</value>
+  </data>
+  <data name="event.core.bot_unavailable" xml:space="preserve">
+    <value>Бот временно не на связи.</value>
+  </data>
+  <data name="event.core.bot_unavailable.next" xml:space="preserve">
+    <value>Мы уже это видим и чиним. Попробуйте через несколько минут.</value>
+  </data>
+  <data name="monitoring.core.bot_unavailable" xml:space="preserve">
+    <value>Бот не может подключиться к Telegram</value>
+  </data>
+  <data name="event.core.update_dropped" xml:space="preserve">
+    <value>Очередь сообщений переполнена</value>
+  </data>
+  <data name="monitoring.core.update_dropped" xml:space="preserve">
+    <value>Обновления отброшены: очередь бота переполнена</value>
+  </data>
+  <data name="event.core.flood_suspected" xml:space="preserve">
+    <value>Слишком много сообщений от одного пользователя</value>
+  </data>
+  <data name="monitoring.core.flood_suspected" xml:space="preserve">
+    <value>Подозрение на злоупотребление: лимит превышен три минуты подряд</value>
+  </data>
+  <data name="event.core.callback_refused" xml:space="preserve">
+    <value>Эта кнопка не для вас.</value>
+  </data>
+  <data name="monitoring.core.callback_refused" xml:space="preserve">
+    <value>Нажата кнопка чужой записи — возможная подделка callback</value>
+  </data>
+  <data name="event.core.handler_timeout" xml:space="preserve">
+    <value>Не удалось обработать ваш запрос вовремя.</value>
+  </data>
+  <data name="event.core.handler_timeout.next" xml:space="preserve">
+    <value>Попробуйте ещё раз.</value>
+  </data>
+  <data name="monitoring.core.handler_timeout" xml:space="preserve">
+    <value>Обработчик не уложился в отведённое время</value>
+  </data>
+  <data name="event.core.notification_failed" xml:space="preserve">
+    <value>Сообщение не удалось доставить</value>
+  </data>
+  <data name="monitoring.core.notification_failed" xml:space="preserve">
+    <value>Уведомление не доставлено после всех попыток</value>
+  </data>
+  <data name="flood.too_fast" xml:space="preserve">
+    <value>Слишком быстро — подождите минуту.</value>
+  </data>
+  <data name="callback.expired" xml:space="preserve">
+    <value>Уже обработано</value>
+  </data>
+  <data name="nav.back" xml:space="preserve">
+    <value>◀️ Назад</value>
+  </data>
+  <data name="nav.menu" xml:space="preserve">
+    <value>🏠 Меню</value>
+  </data>
+  <data name="menu.what" xml:space="preserve">
+    <value>Что записываем, {0}?</value>
+  </data>
+  <data name="menu.next" xml:space="preserve">
+    <value>Выберите кнопку 👇</value>
+  </data>
+  <data name="menu.help" xml:space="preserve">
+    <value>❓ Как пользоваться</value>
+  </data>
+  <data name="menu.hint.text" xml:space="preserve">
+    <value>Сначала выберите, что записываем 👇</value>
+  </data>
+  <data name="menu.hint.photo" xml:space="preserve">
+    <value>Фото принимаю внутри нужного раздела — сначала выберите его 👇</value>
+  </data>
+  <data name="legend" xml:space="preserve">
+    <value>🧾 чек или расход · 👷 кто сегодня на объекте · 📦 материалы и заявки. В любой момент: ◀️ Назад, 🏠 Меню.</value>
+  </data>
+  <data name="help.what" xml:space="preserve">
+    <value>Всё делается кнопками. Выберите раздел в меню — дальше бот спрашивает по одному шагу и показывает всё на проверку перед записью.</value>
+  </data>
+  <data name="help.version" xml:space="preserve">
+    <value>ℹ️ Версия {0}</value>
+  </data>
+  <data name="help.version.built" xml:space="preserve">
+    <value>собрано {0}</value>
+  </data>
+  <data name="help.version.started" xml:space="preserve">
+    <value>работает с {0}</value>
+  </data>
+  <data name="lang.uk" xml:space="preserve">
+    <value>Українська</value>
+  </data>
+  <data name="lang.en" xml:space="preserve">
+    <value>English</value>
+  </data>
+  <data name="lang.ru" xml:space="preserve">
+    <value>Русский</value>
+  </data>
+  <data name="lang.changed" xml:space="preserve">
+    <value>Язык изменён</value>
+  </data>
+  <data name="onboarding.contact.what" xml:space="preserve">
+    <value>Здравствуйте! Чтобы начать, поделитесь своим номером телефона.</value>
+  </data>
+  <data name="onboarding.contact.next" xml:space="preserve">
+    <value>Номер нужен только чтобы найти вас в списке — больше ничего не спрошу.</value>
+  </data>
+  <data name="onboarding.contact.button" xml:space="preserve">
+    <value>📱 Поделиться номером</value>
+  </data>
+  <data name="onboarding.foreign_contact" xml:space="preserve">
+    <value>Это чужой контакт. Нажмите кнопку ниже — она отправит именно ваш номер.</value>
+  </data>
+  <data name="onboarding.unknown_phone" xml:space="preserve">
+    <value>Этого номера нет в списке.</value>
+  </data>
+  <data name="onboarding.unknown_phone.next" xml:space="preserve">
+    <value>Обратитесь к администратору, чтобы вас добавили:</value>
+  </data>
+  <data name="onboarding.welcome" xml:space="preserve">
+    <value>Здравствуйте, {0}!</value>
+  </data>
+  <data name="draft.discarded" xml:space="preserve">
+    <value>Сбросил: {0}.</value>
+  </data>
+  <data name="draft.expired" xml:space="preserve">
+    <value>Вы давно ничего не отправляли — черновик «{0}» сброшен.</value>
+  </data>
+  <data name="draft.resumed" xml:space="preserve">
+    <value>↩️ Возвращаю вас туда, где были.</value>
+  </data>
+  <data name="draft.gone" xml:space="preserve">
+    <value>Этого шага больше нет — начните заново.</value>
+  </data>
+  <data name="draft.too_big" xml:space="preserve">
+    <value>Слишком много данных для одного черновика. Завершите это действие и начните новое.</value>
+  </data>
+  <data name="draft.reset_by_admin" xml:space="preserve">
+    <value>Администратор сбросил незавершённое действие.</value>
+  </data>
+  <data name="clarification.reminder" xml:space="preserve">
+    <value>Ответьте, когда сможете — я жду.</value>
+  </data>
+  <data name="hint.buttons_only" xml:space="preserve">
+    <value>Здесь только кнопки 👇</value>
+  </data>
+  <data name="hint.text_too_long" xml:space="preserve">
+    <value>Слишком длинно — до {0} символов.</value>
+  </data>
+  <data name="hint.photo_not_accepted" xml:space="preserve">
+    <value>Здесь фото не принимаю. Выберите шаг с фото 👇</value>
+  </data>
+  <data name="hint.photo_too_big" xml:space="preserve">
+    <value>Фото слишком большое — до {0} МБ. Отправьте меньше.</value>
+  </data>
+  <data name="hint.document_not_accepted" xml:space="preserve">
+    <value>Здесь файлы не принимаю 👇</value>
+  </data>
+  <data name="hint.photo_too_large" xml:space="preserve">
+    <value>Фото слишком большое — до {0} мегапикселей. Снимите в обычном качестве камеры.</value>
+  </data>
+  <data name="hint.document_too_big" xml:space="preserve">
+    <value>Файл слишком большой — до {0} МБ.</value>
+  </data>
+  <data name="hint.contact_not_accepted" xml:space="preserve">
+    <value>Контакт здесь не нужен 👇</value>
+  </data>
+  <data name="hint.user_not_accepted" xml:space="preserve">
+    <value>Выбор человека здесь не нужен 👇</value>
+  </data>
+  <data name="hint.form_not_accepted" xml:space="preserve">
+    <value>Форма здесь не нужна 👇</value>
+  </data>
+  <data name="hint.media_not_supported" xml:space="preserve">
+    <value>Такое не читаю. Воспользуйтесь кнопками 👇</value>
+  </data>
+  <data name="object.title" xml:space="preserve">
+    <value>Объект</value>
+  </data>
+  <data name="object.what" xml:space="preserve">
+    <value>Выберите объект.</value>
+  </data>
+  <data name="object.next" xml:space="preserve">
+    <value>Дальше — сама запись.</value>
+  </data>
+  <data name="object.last" xml:space="preserve">
+    <value>↩️ {0} (последний)</value>
+  </data>
+  <data name="object.none" xml:space="preserve">
+    <value>За вами не закреплён ни один объект. Обратитесь к администратору.</value>
+  </data>
+  <data name="object.hint" xml:space="preserve">
+    <value>Выберите объект кнопкой 👇</value>
+  </data>
+  <data name="object.more" xml:space="preserve">
+    <value>▾ Ещё… ({0}/{1})</value>
+  </data>
+  <data name="date.title" xml:space="preserve">
+    <value>Дата</value>
+  </data>
+  <data name="date.what" xml:space="preserve">
+    <value>За какой день? Кнопкой или текстом в формате дд.мм.</value>
+  </data>
+  <data name="date.next" xml:space="preserve">
+    <value>Дальше — сама запись.</value>
+  </data>
+  <data name="date.today" xml:space="preserve">
+    <value>📅 Сегодня {0}</value>
+  </data>
+  <data name="date.yesterday" xml:space="preserve">
+    <value>📅 Вчера {0}</value>
+  </data>
+  <data name="date.format_error" xml:space="preserve">
+    <value>Не понял дату. Формат: дд.мм или дд.мм.гггг.</value>
+  </data>
+  <data name="date.future" xml:space="preserve">
+    <value>Будущей датой нельзя.</value>
+  </data>
+  <data name="date.too_old" xml:space="preserve">
+    <value>Задним числом можно не более чем на {0} дн.</value>
+  </data>
+  <data name="confirm.title" xml:space="preserve">
+    <value>Проверка</value>
+  </data>
+  <data name="confirm.what" xml:space="preserve">
+    <value>Проверьте, пожалуйста:</value>
+  </data>
+  <data name="confirm.next" xml:space="preserve">
+    <value>✅ — записываю · ✏️ — исправить · ❌ — отменить.</value>
+  </data>
+  <data name="confirm.yes" xml:space="preserve">
+    <value>✅ Всё верно</value>
+  </data>
+  <data name="confirm.edit" xml:space="preserve">
+    <value>✏️ Исправить</value>
+  </data>
+  <data name="confirm.no" xml:space="preserve">
+    <value>❌ Отменить</value>
+  </data>
+  <data name="confirm.hint" xml:space="preserve">
+    <value>Выберите кнопкой: ✅, ✏️ или ❌.</value>
+  </data>
+  <data name="confirm.skipped" xml:space="preserve">
+    <value>Записано без подтверждения (так настроил администратор).</value>
+  </data>
+  <data name="confirm.cancelled" xml:space="preserve">
+    <value>Отменено — ничего не записано.</value>
+  </data>
+  <data name="records.title" xml:space="preserve">
+    <value>Ваши записи за сегодня:</value>
+  </data>
+  <data name="records.empty" xml:space="preserve">
+    <value>Сегодня ещё ничего не отправляли.</value>
+  </data>
+  <data name="acknowledgement" xml:space="preserve">
+    <value>Принял {0}, обрабатываю.</value>
+  </data>
+  <data name="acknowledgement.next" xml:space="preserve">
+    <value>Результат пришлю сюда.</value>
+  </data>
+  <data name="reminder.title" xml:space="preserve">
+    <value>🔔 Напоминание</value>
+  </data>
+  <data name="reminder.start" xml:space="preserve">
+    <value>👷 Подать сейчас</value>
+  </data>
+  <data name="reminder.busy" xml:space="preserve">
+    <value>У вас уже есть незавершённое. Продолжить его или начать новое?</value>
+  </data>
+  <data name="reminder.keep" xml:space="preserve">
+    <value>▶️ Продолжить</value>
+  </data>
+  <data name="reminder.fresh" xml:space="preserve">
+    <value>🆕 Начать новое</value>
+  </data>
+  <data name="reminder.unavailable" xml:space="preserve">
+    <value>Сейчас это недоступно.</value>
+  </data>
+  <data name="event.core.job_failed" xml:space="preserve">
+    <value>Фоновая задача не выполнилась.</value>
+  </data>
+  <data name="event.core.job_failed.next" xml:space="preserve">
+    <value>Разберёмся и запустим снова; вас никто не ждёт.</value>
+  </data>
+  <data name="monitoring.core.job_failed" xml:space="preserve">
+    <value>Фоновая задача остановлена после всех попыток</value>
+  </data>
+  <data name="event.core.ai_budget_exceeded" xml:space="preserve">
+    <value>Месячный лимит расходов на распознавание исчерпан.</value>
+  </data>
+  <data name="monitoring.core.ai_budget_exceeded" xml:space="preserve">
+    <value>Бюджет AI за месяц исчерпан — вызовы модели остановлены до повышения лимита или нового месяца</value>
+  </data>
+  <data name="event.core.ai_unavailable" xml:space="preserve">
+    <value>Распознавание временно недоступно.</value>
+  </data>
+  <data name="event.core.ai_unavailable.next" xml:space="preserve">
+    <value>Ваши данные сохранены; сметчик внесёт их вручную, а мы сообщим, когда распознавание заработает.</value>
+  </data>
+  <data name="monitoring.core.ai_unavailable" xml:space="preserve">
+    <value>Claude Code не запускается или не залогинен — распознавание не работает</value>
+  </data>
+  <data name="event.core.ai_failed" xml:space="preserve">
+    <value>Модель не смогла обработать запрос.</value>
+  </data>
+  <data name="monitoring.core.ai_failed" xml:space="preserve">
+    <value>Вызов модели завершился ошибкой</value>
+  </data>
+  <data name="event.core.vision_tool_unavailable" xml:space="preserve">
+    <value>Предварительная обработка фото недоступна.</value>
+  </data>
+  <data name="monitoring.core.vision_tool_unavailable" xml:space="preserve">
+    <value>Tesseract или ImageMagick не запускается — фото идут в модель без OCR</value>
+  </data>
+  <data name="event.core.drive_unavailable" xml:space="preserve">
+    <value>Хранилище файлов временно недоступно.</value>
+  </data>
+  <data name="event.core.drive_unavailable.next" xml:space="preserve">
+    <value>Файл сохранён в боте; в хранилище перенесём, как только оно ответит.</value>
+  </data>
+  <data name="monitoring.core.drive_unavailable" xml:space="preserve">
+    <value>Google Drive не отвечает или отклоняет сервисный аккаунт — файлы ждут в буфере</value>
+  </data>
+  <data name="event.core.file_upload_failed" xml:space="preserve">
+    <value>Файл не удалось перенести в хранилище.</value>
+  </data>
+  <data name="monitoring.core.file_upload_failed" xml:space="preserve">
+    <value>Файл не попал на Drive: локальной копии нет и Telegram его не отдаёт</value>
+  </data>
+  <data name="event.core.storage_low" xml:space="preserve">
+    <value>Хранилище бота почти заполнено.</value>
+  </data>
+  <data name="event.core.storage_low.next" xml:space="preserve">
+    <value>Фото пока не принимаются; передайте данные сметчику или попробуйте позже — администратор уже освобождает место.</value>
+  </data>
+  <data name="monitoring.core.storage_low" xml:space="preserve">
+    <value>На диске меньше storage.min_free_mb_for_photos — фото не принимаются, нужно освободить место</value>
+  </data>
+  <data name="files.disk_full" xml:space="preserve">
+    <value>📦 Хранилище бота почти заполнено — фото сейчас не принимаю, администратор уже знает. Попробуйте позже или передайте данные сметчику.</value>
+  </data>
+  <data name="files.folder.reports" xml:space="preserve">
+    <value>Звіти</value>
+  </data>
+  <data name="approval.approve" xml:space="preserve">
+    <value>✅ Провести</value>
+  </data>
+  <data name="approval.correct" xml:space="preserve">
+    <value>✏️ Исправить</value>
+  </data>
+  <data name="approval.reject" xml:space="preserve">
+    <value>❌ Отклонить</value>
+  </data>
+  <data name="approval.approved_toast" xml:space="preserve">
+    <value>Проведено.</value>
+  </data>
+  <data name="approval.cancelled_toast" xml:space="preserve">
+    <value>Отменено автором.</value>
+  </data>
+  <data name="approval.already_decided" xml:space="preserve">
+    <value>Уже решено: {0}</value>
+  </data>
+  <data name="approval.not_yours" xml:space="preserve">
+    <value>Это решение не для вас.</value>
+  </data>
+  <data name="approval.refused" xml:space="preserve">
+    <value>Сейчас это недоступно.</value>
+  </data>
+  <data name="approval.no_correction" xml:space="preserve">
+    <value>Здесь можно только провести или отклонить.</value>
+  </data>
+  <data name="approval.finish_first" xml:space="preserve">
+    <value>Сначала завершите начатое.</value>
+  </data>
+  <data name="approval.gone" xml:space="preserve">
+    <value>Это решение уже неактуально.</value>
+  </data>
+  <data name="approval.reason" xml:space="preserve">
+    <value>Причина: {0}</value>
+  </data>
+  <data name="approval.rejected_by_you" xml:space="preserve">
+    <value>Отклонено. {0} получит причину.</value>
+  </data>
+  <data name="approval.reason.title" xml:space="preserve">
+    <value>Причина</value>
+  </data>
+  <data name="approval.reason.what" xml:space="preserve">
+    <value>Напишите, что не так — это увидит тот, кто подавал.</value>
+  </data>
+  <data name="approval.reason.next" xml:space="preserve">
+    <value>После этого решение будет записано.</value>
+  </data>
+  <data name="approval.reason.hint" xml:space="preserve">
+    <value>Нужно хотя бы несколько слов.</value>
+  </data>
+  <data name="approval.reason.long" xml:space="preserve">
+    <value>Слишком длинная причина: не более {0} знаков.</value>
+  </data>
+  <data name="approval.settled.approved" xml:space="preserve">
+    <value>✅ Провёл {0}, {1}</value>
+  </data>
+  <data name="approval.settled.corrected" xml:space="preserve">
+    <value>✏️ Исправил {0}, {1}</value>
+  </data>
+  <data name="approval.settled.rejected" xml:space="preserve">
+    <value>❌ Отклонил {0}, {1}</value>
+  </data>
+  <data name="approval.settled.cancelled" xml:space="preserve">
+    <value>Отменено автором.</value>
+  </data>
+  <data name="approval.settled.expired" xml:space="preserve">
+    <value>Время вышло.</value>
+  </data>
+  <data name="approval.settled.pending" xml:space="preserve">
+    <value>Ожидает решения.</value>
+  </data>
+  <data name="approval.role_summary" xml:space="preserve">
+    <value>Новое на согласование (#{0}); получателей слишком много ({1}) — откройте очередь.</value>
+  </data>
+  <data name="approval.stale.title" xml:space="preserve">
+    <value>🟡 Без решения: {0}</value>
+  </data>
+  <data name="approval.stale.line" xml:space="preserve">
+    <value>· {0} #{1} от {2}, {3} → {4}</value>
+  </data>
+  <data name="approval.stale.more" xml:space="preserve">
+    <value>· и ещё {0}</value>
+  </data>
+  <data name="notify.progress" xml:space="preserve">
+    <value>Обработка идёт дольше обычного — ещё минутку.</value>
+  </data>
+  <data name="notify.comment" xml:space="preserve">
+    <value>💬 {0}</value>
+  </data>
+  <data name="notify.more" xml:space="preserve">
+    <value>…и ещё {0} — смотрите в приложении.</value>
+  </data>
+  <data name="notify.summary.title" xml:space="preserve">
+    <value>Ваши записи за {0}</value>
+  </data>
+  <data name="notify.summary.next" xml:space="preserve">
+    <value>Вопросы — пишите администратору.</value>
+  </data>
+  <data name="notify.next.received" xml:space="preserve">
+    <value>Обрабатываю — результат пришлю сюда.</value>
+  </data>
+  <data name="notify.next.processing" xml:space="preserve">
+    <value>Обрабатываю — результат пришлю сюда.</value>
+  </data>
+  <data name="notify.next.needs_you" xml:space="preserve">
+    <value>Нужно ваше действие.</value>
+  </data>
+  <data name="notify.next.awaiting_office" xml:space="preserve">
+    <value>Сметчик проверит, и я сообщу.</value>
+  </data>
+  <data name="notify.next.in_progress" xml:space="preserve">
+    <value>Сообщу, как только будет движение.</value>
+  </data>
+  <data name="notify.next.done" xml:space="preserve">
+    <value>Готово, ничего делать не нужно.</value>
+  </data>
+  <data name="notify.next.rejected" xml:space="preserve">
+    <value>Исправьте и отправьте ещё раз.</value>
+  </data>
+  <data name="notify.next.failed" xml:space="preserve">
+    <value>Мы уже знаем; попробуем ещё раз.</value>
+  </data>
+  <data name="notify.next.cancelled" xml:space="preserve">
+    <value>Отменено — ничего делать не нужно.</value>
+  </data>
+  <data name="service.ai.degraded" xml:space="preserve">
+    <value>🤖 Распознавание временно недоступно — сметчик внесёт данные вручную, я сообщу.</value>
+  </data>
+  <data name="service.drive.degraded" xml:space="preserve">
+    <value>📁 Файл сохранён в боте; в хранилище перенесём, как только оно ответит.</value>
+  </data>
+  <data name="service.telegram.degraded" xml:space="preserve">
+    <value>📡 Telegram отвечает с перебоями — сообщения дойдут с задержкой.</value>
+  </data>
+  <data name="service.storage.degraded" xml:space="preserve">
+    <value>📦 Место на диске бота заканчивается — фото сейчас не принимаются; администратор уже знает.</value>
+  </data>
+  <data name="service.database.degraded" xml:space="preserve">
+    <value>⚠️ Работаем медленнее обычного — ничего не потеряется.</value>
+  </data>
+  <data name="report.menu" xml:space="preserve">
+    <value>📈 Отчёты</value>
+  </data>
+  <data name="report.title" xml:space="preserve">
+    <value>Отчёты</value>
+  </data>
+  <data name="report.none" xml:space="preserve">
+    <value>Для вашей роли отчётов пока нет.</value>
+  </data>
+  <data name="report.pick.what" xml:space="preserve">
+    <value>Какой отчёт?</value>
+  </data>
+  <data name="report.pick.next" xml:space="preserve">
+    <value>Дальше — несколько вопросов о фильтрах.</value>
+  </data>
+  <data name="report.pick.hint" xml:space="preserve">
+    <value>Выберите отчёт кнопкой 👇</value>
+  </data>
+  <data name="report.date.what" xml:space="preserve">
+    <value>За какой день? Кнопкой или текстом в формате дд.мм.</value>
+  </data>
+  <data name="report.date.next" xml:space="preserve">
+    <value>Дальше — остальные фильтры.</value>
+  </data>
+  <data name="report.from.what" xml:space="preserve">
+    <value>С какой даты? Кнопкой или текстом в формате дд.мм.</value>
+  </data>
+  <data name="report.from.next" xml:space="preserve">
+    <value>Пресет заполняет сразу обе даты.</value>
+  </data>
+  <data name="report.to.what" xml:space="preserve">
+    <value>До какой даты?</value>
+  </data>
+  <data name="report.to.next" xml:space="preserve">
+    <value>Дальше — остальные фильтры.</value>
+  </data>
+  <data name="report.to.before" xml:space="preserve">
+    <value>Конец периода раньше начала.</value>
+  </data>
+  <data name="report.preset.today" xml:space="preserve">
+    <value>📅 Сегодня {0}</value>
+  </data>
+  <data name="report.preset.month" xml:space="preserve">
+    <value>📅 Этот месяц</value>
+  </data>
+  <data name="report.preset.last_month" xml:space="preserve">
+    <value>📅 Прошлый месяц</value>
+  </data>
+  <data name="report.preset.first" xml:space="preserve">
+    <value>📅 От первой записи ({0})</value>
+  </data>
+  <data name="report.preset.last" xml:space="preserve">
+    <value>📅 До последней ({0})</value>
+  </data>
+  <data name="report.objects.what" xml:space="preserve">
+    <value>По каким объектам? Отметьте нужные или «Все».</value>
+  </data>
+  <data name="report.objects.none" xml:space="preserve">
+    <value>Доступных вам объектов нет.</value>
+  </data>
+  <data name="report.foremen.what" xml:space="preserve">
+    <value>По каким прорабам? Отметьте нужных или «Все».</value>
+  </data>
+  <data name="report.foremen.none" xml:space="preserve">
+    <value>Прорабов по этим объектам нет.</value>
+  </data>
+  <data name="report.multi.next" xml:space="preserve">
+    <value>«Все» — без фильтра; «Готово» — с отмеченными.</value>
+  </data>
+  <data name="report.multi.hint" xml:space="preserve">
+    <value>Отметьте кнопкой или нажмите «Все».</value>
+  </data>
+  <data name="report.all" xml:space="preserve">
+    <value>🌐 Все</value>
+  </data>
+  <data name="report.done" xml:space="preserve">
+    <value>▶ Готово ({0})</value>
+  </data>
+  <data name="report.page.back" xml:space="preserve">
+    <value>⬅️</value>
+  </data>
+  <data name="report.page.next" xml:space="preserve">
+    <value>➡️</value>
+  </data>
+  <data name="report.choice.what" xml:space="preserve">
+    <value>Выберите значение:</value>
+  </data>
+  <data name="report.choice.next" xml:space="preserve">
+    <value>Дальше — остальные фильтры.</value>
+  </data>
+  <data name="report.choice.hint" xml:space="preserve">
+    <value>Выберите кнопкой 👇</value>
+  </data>
+  <data name="report.yesno.what" xml:space="preserve">
+    <value>Да или нет?</value>
+  </data>
+  <data name="report.yesno.hint" xml:space="preserve">
+    <value>Выберите «Да» или «Нет».</value>
+  </data>
+  <data name="report.yes" xml:space="preserve">
+    <value>✅ Да</value>
+  </data>
+  <data name="report.no" xml:space="preserve">
+    <value>❌ Нет</value>
+  </data>
+  <data name="report.number.what" xml:space="preserve">
+    <value>Введите число.</value>
+  </data>
+  <data name="report.number.hint" xml:space="preserve">
+    <value>Нужно число, например 100 или 12.5.</value>
+  </data>
+  <data name="report.text.what" xml:space="preserve">
+    <value>Введите текст для поиска.</value>
+  </data>
+  <data name="report.text.hint" xml:space="preserve">
+    <value>Нужен текст до 200 символов.</value>
+  </data>
+  <data name="report.incident.what" xml:space="preserve">
+    <value>Введите код инцидента, например EX-3F7K.</value>
+  </data>
+  <data name="report.incident.hint" xml:space="preserve">
+    <value>Код выглядит как EX-3F7K.</value>
+  </data>
+  <data name="report.skip" xml:space="preserve">
+    <value>⏭ Пропустить</value>
+  </data>
+  <data name="report.summary.what" xml:space="preserve">
+    <value>Проверьте фильтры:</value>
+  </data>
+  <data name="report.summary.next" xml:space="preserve">
+    <value>▶ — формирую · ✏️ — изменить · ❌ — отменить.</value>
+  </data>
+  <data name="report.summary.hint" xml:space="preserve">
+    <value>Выберите кнопкой: ▶, ✏️ или ❌.</value>
+  </data>
+  <data name="report.run" xml:space="preserve">
+    <value>▶ Сформировать</value>
+  </data>
+  <data name="report.edit" xml:space="preserve">
+    <value>✏️ Изменить</value>
+  </data>
+  <data name="report.cancel" xml:space="preserve">
+    <value>❌ Отменить</value>
+  </data>
+  <data name="report.cancelled" xml:space="preserve">
+    <value>Отменено — отчёт не формировался.</value>
+  </data>
+  <data name="report.empty" xml:space="preserve">
+    <value>По этим фильтрам записей нет. Изменить период или объекты?</value>
+  </data>
+  <data name="report.failed" xml:space="preserve">
+    <value>Отчёт не сформировался. Администратор уже знает.</value>
+  </data>
+  <data name="report.timeout" xml:space="preserve">
+    <value>Отчёт считался слишком долго. Попробуйте более узкий период.</value>
+  </data>
+  <data name="report.forbidden" xml:space="preserve">
+    <value>Этот отчёт больше не доступен вашей роли.</value>
+  </data>
+  <data name="report.gone" xml:space="preserve">
+    <value>Этот отчёт больше не доступен.</value>
+  </data>
+  <data name="report.done.next" xml:space="preserve">
+    <value>📄 PDF · 📊 Excel · 🔁 — повторить с теми же фильтрами.</value>
+  </data>
+  <data name="report.rows" xml:space="preserve">
+    <value>Строк: {0}</value>
+  </data>
+  <data name="report.rows.truncated" xml:space="preserve">
+    <value>Строк: {0} (первые, дальше обрезано)</value>
+  </data>
+  <data name="report.more" xml:space="preserve">
+    <value>… и ещё {0}</value>
+  </data>
+  <data name="report.preparing" xml:space="preserve">
+    <value>Готовлю файл — пришлю через минуту.</value>
+  </data>
+  <data name="report.format_unavailable" xml:space="preserve">
+    <value>Этот формат сейчас недоступен.</value>
+  </data>
+  <data name="report.filter.any_day" xml:space="preserve">
+    <value>за любой день</value>
+  </data>
+  <data name="report.filter.all_time" xml:space="preserve">
+    <value>за всё время</value>
+  </data>
+  <data name="report.filter.from" xml:space="preserve">
+    <value>с {0}</value>
+  </data>
+  <data name="report.filter.to" xml:space="preserve">
+    <value>до {0}</value>
+  </data>
+  <data name="report.filter.all_objects" xml:space="preserve">
+    <value>все объекты</value>
+  </data>
+  <data name="report.filter.objects" xml:space="preserve">
+    <value>{0} объектов</value>
+  </data>
+  <data name="report.filter.all_foremen" xml:space="preserve">
+    <value>все прорабы</value>
+  </data>
+  <data name="report.filter.foremen" xml:space="preserve">
+    <value>{0} прорабов</value>
+  </data>
+  <data name="core.report.incident" xml:space="preserve">
+    <value>🔎 Инцидент по коду</value>
+  </data>
+  <data name="core.report.incident.about" xml:space="preserve">
+    <value>Один код ошибки и вся цепочка событий вокруг него.</value>
+  </data>
+  <data name="core.report.incident.code" xml:space="preserve">
+    <value>Введите код из сообщения, например EX-3F7K.</value>
+  </data>
+  <data name="core.report.records_by_day" xml:space="preserve">
+    <value>📆 Записи по дням</value>
+  </data>
+  <data name="core.report.records_by_day.about" xml:space="preserve">
+    <value>Сколько каждый модуль записал за день, сколько людей и объектов, сколько проблем.</value>
+  </data>
+  <data name="core.report.drafts" xml:space="preserve">
+    <value>✍️ Незавершённые диалоги</value>
+  </data>
+  <data name="core.report.drafts.about" xml:space="preserve">
+    <value>Кто сейчас посреди разговора с ботом и сколько уже стоит.</value>
+  </data>
+  <data name="app.home.title" xml:space="preserve">
+    <value>Кабинет</value>
+  </data>
+  <data name="app.home.lead" xml:space="preserve">
+    <value>{0}, вот что можно открыть здесь.</value>
+  </data>
+  <data name="app.home.nothing" xml:space="preserve">
+    <value>Пока здесь для вас ничего нет — всё работает в чате.</value>
+  </data>
+  <data name="app.back.chat" xml:space="preserve">
+    <value>◀️ Назад в чат</value>
+  </data>
+  <data name="app.report.title" xml:space="preserve">
+    <value>Таблица</value>
+  </data>
+  <data name="app.report.pick" xml:space="preserve">
+    <value>Выберите отчёт в чате и нажмите «🗂 Таблица» под результатом.</value>
+  </data>
+  <data name="app.report.gone" xml:space="preserve">
+    <value>Этот отчёт больше недоступен. Сформируйте его в чате заново.</value>
+  </data>
+  <data name="app.report.empty" xml:space="preserve">
+    <value>По этим фильтрам записей нет.</value>
+  </data>
+  <data name="app.report.truncated" xml:space="preserve">
+    <value>Показано не всё: отчёт обрезан на границе строк.</value>
+  </data>
+  <data name="report.table" xml:space="preserve">
+    <value>🗂 Таблица</value>
+  </data>
+  <data name="list.previous" xml:space="preserve">
+    <value>⬅️ Назад</value>
+  </data>
+  <data name="list.next" xml:space="preserve">
+    <value>➡️ Дальше</value>
+  </data>
+  <data name="select.all" xml:space="preserve">
+    <value>Все</value>
+  </data>
+  <data name="select.done" xml:space="preserve">
+    <value>✅ Готово ({0})</value>
+  </data>
+  <data name="select.empty" xml:space="preserve">
+    <value>Здесь пока пусто.</value>
+  </data>
+  <data name="select.too_few" xml:space="preserve">
+    <value>Выберите хотя бы {0}.</value>
+  </data>
+  <data name="invite.accepted" xml:space="preserve">
+    <value>✅ {0} присоединился к боту — ваше приглашение принято.</value>
+  </data>
+  <data name="event.core.backup_done" xml:space="preserve">
+    <value>Резервная копия создана.</value>
+  </data>
+  <data name="event.core.backup_done.next" xml:space="preserve">
+    <value>Ничего делать не нужно — это служебное сообщение.</value>
+  </data>
+  <data name="monitoring.core.backup_done" xml:space="preserve">
+    <value>Резервная копия базы</value>
+  </data>
+  <data name="event.core.backup_failed" xml:space="preserve">
+    <value>Не удалось создать резервную копию базы.</value>
+  </data>
+  <data name="event.core.backup_failed.next" xml:space="preserve">
+    <value>Это уже видит администратор; сообщите ему, если повторяется.</value>
+  </data>
+  <data name="monitoring.core.backup_failed" xml:space="preserve">
+    <value>pg_dump не сработал — копии за эту ночь нет, проверьте место на диске и доступ к базе</value>
+  </data>
+  <data name="chatid.what" xml:space="preserve">
+    <value>Идентификатор этого чата:</value>
+  </data>
+  <data name="chatid.next" xml:space="preserve">
+    <value>Скопируйте его в Bots__Instances__main__MonitoringChatId в .env и перезапустите бота.</value>
+  </data>
+  <data name="event.core.bot_conflict" xml:space="preserve">
+    <value>Бот временно недоступен.</value>
+  </data>
+  <data name="event.core.bot_conflict.next" xml:space="preserve">
+    <value>Это уже видит администратор — попробуйте через несколько минут.</value>
+  </data>
+  <data name="monitoring.core.bot_conflict" xml:space="preserve">
+    <value>Telegram ответил 409: этот же токен опрашивает ещё один процесс. Если это переход — остановите старый контейнер, новый подхватит сам</value>
+  </data>
+  <data name="flow.cannot_start" xml:space="preserve">
+    <value>Сейчас это действие открыть не удалось — остаюсь на этом экране.</value>
+  </data>
+  <data name="monitoring.invite" xml:space="preserve">
+    <value>Вас добавили администратором. Присоединитесь к группе мониторинга — туда приходят ошибки и ежедневная сводка:
+{0}
+Ссылка одноразовая и действует 7 дней.</value>
+  </data>
+  <data name="setting.draft.idle_minutes.description" xml:space="preserve">
+    <value>Через сколько минут без ответа незавершённый черновик отменяется, а человеку показывается меню с одной строкой о том, что было сброшено.</value>
+  </data>
+  <data name="setting.clarification.reminder_minutes.description" xml:space="preserve">
+    <value>Через сколько минут бот один раз повторяет вопрос, на который не ответили. Только один раз.</value>
+  </data>
+  <data name="setting.objects.per_page.description" xml:space="preserve">
+    <value>Сколько объектов показывать на одной странице выбора объекта (от 2 до 10). Остальные — за кнопкой «▾ Ещё…».</value>
+  </data>
+  <data name="setting.admin.contact_user_ids.description" xml:space="preserve">
+    <value>JSON-список id пользователей системы (не Telegram), которых бот советует незнакомцу с неизвестным номером, до трёх. Пустой список — все администраторы, привязанные к Telegram.</value>
+  </data>
+  <data name="setting.confirm.expense_text.description" xml:space="preserve">
+    <value>Показывать ли прорабу карточку подтверждения перед записью расхода, поданного текстом. Можно выключить для отдельного объекта или человека.</value>
+  </data>
+  <data name="setting.confirm.expense_photo.description" xml:space="preserve">
+    <value>Показывать ли прорабу карточку подтверждения перед записью расхода по фото чека. Можно выключить для отдельного объекта или человека.</value>
+  </data>
+  <data name="setting.confirm.staffing.description" xml:space="preserve">
+    <value>Показывать ли прорабу карточку подтверждения перед подачей отчёта о людях на объекте. Можно выключить для отдельного объекта или человека.</value>
+  </data>
+  <data name="setting.confirm.request.description" xml:space="preserve">
+    <value>Показывать ли прорабу карточку подтверждения перед отправкой заявки на материалы сметчику. Можно выключить для отдельного объекта или человека.</value>
+  </data>
+  <data name="setting.confirm.invoice.description" xml:space="preserve">
+    <value>Показывать ли прорабу карточку подтверждения перед отправкой поставки без документа («✍️ Без документа») сметчику; фото накладной отправляется кнопкой ✅ Отправить. Можно выключить для отдельного объекта или человека.</value>
+  </data>
+  <data name="setting.access.module.expenses.description" xml:space="preserve">
+    <value>Доступен ли прорабам модуль 🧾 Расходы. Выключено для человека — исчезает из его меню; выключено для объекта — объект исчезает из выбора в этом модуле. Настройка человека сильнее настройки объекта.</value>
+  </data>
+  <data name="setting.access.module.staffing.description" xml:space="preserve">
+    <value>Доступен ли прорабам модуль 👷 Люди на объекте. Выключено для человека — исчезает из его меню; выключено для объекта — объект исчезает из выбора в этом модуле. Настройка человека сильнее настройки объекта.</value>
+  </data>
+  <data name="setting.access.module.materials.description" xml:space="preserve">
+    <value>Доступен ли прорабам модуль 📦 Материалы. Выключено для человека — исчезает из его меню; выключено для объекта — объект исчезает из выбора в этом модуле. Настройка человека сильнее настройки объекта.</value>
+  </data>
+  <data name="setting.expenses.auto_write_confidence.description" xml:space="preserve">
+    <value>Уверенность распознавания чека (от 0 до 1), начиная с которой расход записывается без подтверждения. Ниже — прораб подтверждает.</value>
+  </data>
+  <data name="setting.expenses.confirmation_margin.description" xml:space="preserve">
+    <value>Запас над порогом уверенности: результат, который выше порога меньше чем на это число, всё равно считается сомнительным и идёт на подтверждение.</value>
+  </data>
+  <data name="setting.expenses.confirm_above_amount_kop.description" xml:space="preserve">
+    <value>Сумма в копейках, выше которой расход всегда идёт на подтверждение, какой бы ни была уверенность распознавания (5000000 = 50 000 грн).</value>
+  </data>
+  <data name="setting.expenses.total_mismatch_percent.description" xml:space="preserve">
+    <value>На сколько процентов сумма позиций чека может отличаться от напечатанного итога, прежде чем чек считается сомнительным.</value>
+  </data>
+  <data name="setting.expenses.cancel_window_minutes.description" xml:space="preserve">
+    <value>Сколько минут после записи прораб может сам отменить свой расход кнопкой «↩️ Отменить». Можно изменить для отдельного объекта или человека.</value>
+  </data>
+  <data name="setting.receipt.duplicate_window_days.description" xml:space="preserve">
+    <value>За сколько последних дней искать такой же чек, чтобы не записать одну покупку дважды.</value>
+  </data>
+  <data name="setting.staffing.max_backdate_days.description" xml:space="preserve">
+    <value>На сколько дней назад прораб может подать отчёт о людях на объекте (0 — только за сегодня). Можно изменить для отдельного объекта или человека.</value>
+  </data>
+  <data name="setting.staffing.cancel_window_minutes.description" xml:space="preserve">
+    <value>Сколько минут после подачи прораб может сам отменить свой отчёт о людях. Можно изменить для отдельного объекта или человека.</value>
+  </data>
+  <data name="setting.materials.allow_unrequested.description" xml:space="preserve">
+    <value>Принимать ли накладную с позициями, которых никто не заказывал. Выключено — такие позиции отклоняются с пояснением. Можно изменить для отдельного объекта или человека.</value>
+  </data>
+  <data name="setting.materials.match_threshold.description" xml:space="preserve">
+    <value>Насколько похожими (от 0 до 1) должны быть название в накладной и позиция заявки, чтобы бот сопоставил их сам, не спрашивая сметчика.</value>
+  </data>
+  <data name="setting.office.auto_post.description" xml:space="preserve">
+    <value>Проводить ли поставку без расхождений сразу после распознавания, не дожидаясь сметчика. Выключено — каждую поставку проводит сметчик.</value>
+  </data>
+  <data name="setting.office.allow_post_without_price.description" xml:space="preserve">
+    <value>Может ли сметчик провести поставку, в которой есть позиции без цены.</value>
+  </data>
+  <data name="setting.module.max_handlers.description" xml:space="preserve">
+    <value>Сколько сообщений один модуль может обрабатывать одновременно. Остальные ждут в очереди.</value>
+  </data>
+  <data name="setting.module.max_heavy_ops.description" xml:space="preserve">
+    <value>Сколько тяжёлых операций (распознавание фото, документов) один модуль может выполнять одновременно. Следующая ждёт.</value>
+  </data>
+  <data name="setting.dispatcher.max_handlers_total.description" xml:space="preserve">
+    <value>Сколько сообщений все модули вместе могут обрабатывать одновременно.</value>
+  </data>
+  <data name="setting.flood.updates_per_10s.description" xml:space="preserve">
+    <value>Сколько сообщений за 10 секунд от одного человека бот принимает; сверх этого — просит подождать.</value>
+  </data>
+  <data name="setting.flood.photos_per_minute.description" xml:space="preserve">
+    <value>Сколько фото в минуту от одного человека бот принимает; сверх этого — просит подождать.</value>
+  </data>
+  <data name="setting.flood.pending_heavy_per_user.description" xml:space="preserve">
+    <value>Сколько фото или документов одного человека могут быть в обработке одновременно; следующее отклоняется с просьбой дождаться предыдущих.</value>
+  </data>
+  <data name="setting.limits.photo_max_mb.description" xml:space="preserve">
+    <value>Наибольший размер фото в мегабайтах, которое бот принимает.</value>
+  </data>
+  <data name="setting.limits.photo_max_megapixels.description" xml:space="preserve">
+    <value>Наибольший размер фото в мегапикселях, которое бот принимает для распознавания.</value>
+  </data>
+  <data name="setting.limits.document_max_mb.description" xml:space="preserve">
+    <value>Наибольший размер документа (PDF, XLSX) в мегабайтах, который бот принимает.</value>
+  </data>
+  <data name="setting.limits.xlsx_max_rows.description" xml:space="preserve">
+    <value>Наибольшее количество строк в ведомости ресурсов (XLSX), которую бот импортирует; более длинный файл отклоняется.</value>
+  </data>
+  <data name="setting.notify.progress_after_seconds.description" xml:space="preserve">
+    <value>Через сколько секунд после приёма фото или документа бот пишет «ещё работаю», если результата пока нет.</value>
+  </data>
+  <data name="setting.notify.coalesce_seconds.description" xml:space="preserve">
+    <value>Сколько секунд события об одной записи ждут друг друга, чтобы прийти одним сообщением (например, отклонение вместе с причиной).</value>
+  </data>
+  <data name="setting.notify.daily_summary.description" xml:space="preserve">
+    <value>Присылать ли человеку вечером итог его записей за день. Можно включить для отдельного человека или объекта.</value>
+  </data>
+  <data name="setting.notify.daily_summary_time.description" xml:space="preserve">
+    <value>В котором часу (по Киеву) отправляется вечерний итог.</value>
+  </data>
+  <data name="setting.notify.admin_direct_errors.description" xml:space="preserve">
+    <value>Присылать ли 🔴 ошибки ещё и лично каждому администратору, кроме группы мониторинга.</value>
+  </data>
+  <data name="setting.approvals.stale_hours.description" xml:space="preserve">
+    <value>Через сколько часов без решения заявка или накладная считается залежавшейся: о ней напоминают тем, кто должен решить, и сообщают в группу мониторинга.</value>
+  </data>
+  <data name="setting.approvals.role_chat.office.description" xml:space="preserve">
+    <value>Id группового чата сметчиков. Когда решения ждут больше 10 человек, карточки отправляются не каждому, а одним итогом в этот чат. Пусто — каждому лично.</value>
+  </data>
+  <data name="setting.files.buffer_keep_days.description" xml:space="preserve">
+    <value>Сколько дней локальная копия фото хранится на сервере после того, как файл попал на Google Drive.</value>
+  </data>
+  <data name="setting.storage.min_free_mb_for_photos.description" xml:space="preserve">
+    <value>Сколько мегабайт должно оставаться свободными на диске сервера, чтобы бот принимал новые фото. Меньше — фото отклоняются, а группа мониторинга узнаёт.</value>
+  </data>
+  <data name="setting.log.retention_days.description" xml:space="preserve">
+    <value>Сколько дней хранится журнал событий (📜 Логи). Более старые записи удаляются каждую ночь.</value>
+  </data>
+  <data name="setting.tg_updates.retention_days.description" xml:space="preserve">
+    <value>Сколько дней хранятся принятые от Telegram обновления (технический журнал).</value>
+  </data>
+  <data name="setting.jobs.retention_days.description" xml:space="preserve">
+    <value>Сколько дней хранится история фоновых заданий.</value>
+  </data>
+  <data name="setting.jobs.max_parallel.description" xml:space="preserve">
+    <value>Сколько фоновых заданий могут выполняться одновременно.</value>
+  </data>
+  <data name="setting.notifications.retention_days.description" xml:space="preserve">
+    <value>Сколько дней хранятся отправленные сообщения в исходящей очереди.</value>
+  </data>
+  <data name="setting.monitoring.level.description" xml:space="preserve">
+    <value>Что приходит в группу мониторинга: errors — только 🔴 ошибки; standard — ошибки, предупреждения и основные события; verbose — всё.</value>
+  </data>
+  <data name="setting.monitoring.digest_time.description" xml:space="preserve">
+    <value>В котором часу (по Киеву) в группу мониторинга приходит ежедневный итог.</value>
+  </data>
+  <data name="setting.ai.budget_usd.global.description" xml:space="preserve">
+    <value>Месячный лимит расходов на распознавание (Claude) для всех модулей вместе, в долларах. 0 — только учёт, без ограничения.</value>
+  </data>
+  <data name="setting.ai.budget_usd.expenses.description" xml:space="preserve">
+    <value>Месячный лимит расходов на распознавание чеков (Claude) для модуля Расходы, в долларах. 0 — только учёт, без ограничения.</value>
+  </data>
+  <data name="setting.ai.budget_usd.materials.description" xml:space="preserve">
+    <value>Месячный лимит расходов на распознавание накладных (Claude) для модуля Материалы, в долларах. 0 — только учёт, без ограничения.</value>
+  </data>
+  <data name="setting.monitoring.chat_id.description" xml:space="preserve">
+    <value>Id группы мониторинга в Telegram, куда приходят ошибки и ежедневный итог. Берётся из .env (Bots__Instances__main__MonitoringChatId) при каждом старте — меняйте там. Узнать: добавить бота в группу и написать там /chatid. -1 = группы ещё нет.</value>
+  </data>
+  <data name="setting.materials.invoice_max_pages.description" xml:space="preserve">
+    <value>Сколько фото прораб может отправить в одной накладной (или нескольких накладных к одной заявке) за раз.</value>
+  </data>
+  <data name="setting.materials.foreman_sees_prices.description" xml:space="preserve">
+    <value>Видит ли прораб цены из ведомости на карточке заявки.</value>
+  </data>
+  <data name="setting.materials.request_limit_kop.description" xml:space="preserve">
+    <value>Лимит одной заявки на материалы в копейках по ценам ведомости; 0 — без лимита. Для объекта задаёт сметчик (💰 Лимит заявки); заявку сверх лимита сметчик видит с пометкой ⚠️.</value>
+  </data>
+  <data name="app.reports.title" xml:space="preserve">
+    <value>📊 Отчёты</value>
+  </data>
+  <data name="app.reports.lead" xml:space="preserve">
+    <value>Выберите отчёт.</value>
+  </data>
+  <data name="app.reports.nothing" xml:space="preserve">
+    <value>Для вас здесь пока нет отчётов.</value>
+  </data>
+  <data name="app.search.placeholder" xml:space="preserve">
+    <value>Поиск в таблице</value>
+  </data>
+  <data name="app.search.all" xml:space="preserve">
+    <value>Все поля</value>
+  </data>
+  <data name="app.search.found" xml:space="preserve">
+    <value>Найдено {0} из {1}</value>
+  </data>
+  <data name="app.search.page" xml:space="preserve">
+    <value>Поиск — в текущей странице таблицы.</value>
+  </data>
+</root>

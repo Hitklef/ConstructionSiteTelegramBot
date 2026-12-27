@@ -1,0 +1,20 @@
+# Development overlay: build the image from this checkout and publish the ports on localhost only.
+# The database passwords are compose variables of the base file, so they come from the environment or from deploy/.env —
+# `build.ps1` / `build.sh` export development values before calling compose, so a fresh clone needs no .env for the gate:
+#   docker compose -f deploy/docker-compose.yml -f deploy/docker-compose.override.yml up -d db
+#   docker compose -f deploy/docker-compose.yml -f deploy/docker-compose.override.yml up --build
+services:
+  db:
+    # Only in development: the gate, the tests and `dotnet run` reach PostgreSQL from the host.
+    ports:
+      - "127.0.0.1:5432:5432"
+
+  app:
+    build:
+      context: ..
+      dockerfile: Dockerfile
+    image: ibk-bots:local
+    environment:
+      ASPNETCORE_ENVIRONMENT: Development
+    ports:
+      - "127.0.0.1:8080:8080"
